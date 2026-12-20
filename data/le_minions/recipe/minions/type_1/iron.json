@@ -3,20 +3,22 @@
     "group": "minion.iron",
     "category": "redstone",
     "pattern": [
-        "bob",
-        "opo",
-        "bob"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:iron_block"
         ],
-        "o": [
-            "minecraft:iron_ore",
-            "minecraft:deepslate_iron_ore"
+        "b": [
+            "minecraft:blast_furnace"
         ],
-        "p": [
-            "minecraft:iron_pickaxe"
+        "c": [
+            "minecraft:piston"
+        ],
+        "d": [
+            "minecraft:diamond_pickaxe"
         ]
     },
     "result": {
@@ -32,16 +34,20 @@
                     "spawn_egg": "minecraft:elder_guardian_spawn_egg",
                     "type": "1",
                     "material": "iron",
-                    "time_action": "1200"
+                    "time_action": "1200",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aIron Minion",
+            "minecraft:item_name": "§eIron Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oDeep down, it never stops.",
+                " ",
+                "§7Mines: §fIron Ore",
+                "§7Stores: §fRaw Iron",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

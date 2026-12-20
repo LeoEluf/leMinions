@@ -1,58 +1,72 @@
 {
     "display": {
         "icon": {
-            "id": "minecraft:cave_spider_spawn_egg"
+            "id": "minecraft:ancient_debris"
         },
         "title": "Netherite Minion",
-        "description": "Collect §b4x ancient debris§a, §b3x netherite scrap§a, §b1x netherite pickaxe§a and §b1x nether star§a",
+        "description": [
+            "",
+            {
+                "text": "Gather ",
+                "color": "gray"
+            },
+            {
+                "text": "4x ",
+                "color": "gray"
+            },
+            {
+                "text": "Ancient Debris",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "3x ",
+                "color": "gray"
+            },
+            {
+                "text": "Netherite Scrap",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "1x ",
+                "color": "gray"
+            },
+            {
+                "text": "Netherite Pickaxe",
+                "color": "aqua"
+            },
+            {
+                "text": " and ",
+                "color": "gray"
+            },
+            {
+                "text": "1x ",
+                "color": "gray"
+            },
+            {
+                "text": "Nether Star",
+                "color": "aqua"
+            }
+        ],
         "frame": "task",
         "show_toast": false,
         "announce_to_chat": false
     },
-    "parent": "le_minions:minions/pickaxe",
+    "parent": "le_minions:minions/ores",
     "criteria": {
-        "item1": {
+        "material": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
-                        "items": "minecraft:ancient_debris",
-                        "count": {
-                            "min": 4
-                        }
-                    }
-                ]
-            }
-        },
-        "item2": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:netherite_scrap",
-                        "count": {
-                            "min": 3
-                        }
-                    }
-                ]
-            }
-        },
-        "tool": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:netherite_pickaxe"
-                    }
-                ]
-            }
-        },
-        "star": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:nether_star"
+                        "items": "minecraft:ancient_debris"
                     }
                 ]
             }
@@ -60,16 +74,7 @@
     },
     "requirements": [
         [
-            "item1"
-        ],
-        [
-            "item2"
-        ],
-        [
-            "tool"
-        ],
-        [
-            "star"
+            "material"
         ]
     ],
     "rewards": {

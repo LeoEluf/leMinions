@@ -1,24 +1,26 @@
 # Create item
-$data merge storage le_minions:ui {head_item:{Slot:5b, id:"stick",count:1,components:{"item_model":"player_head","minecraft:custom_data":{leMinions:{empty:1b}},"lore":[$(layout),'','§7Time For Action: §b$(time_action_txt)s§r','§7Max Storage: §b$(max_storage)/960§r']}}}
+$data merge storage le_minions:ui {head_item:{Slot:4b, id:"stick",count:1,components:{"item_model":"player_head","minecraft:custom_data":{leMinions:{empty:1b}},"lore":['$(tag)',' ']}}}
 data modify storage le_minions:ui head_item.components.profile set from entity @s data.leMinions.stats.profile
 $data modify storage le_minions:ui head_item.components.item_name set value '§b$(name) Minion§r'
 
-$execute if data entity @s data.leMinions.efficiency unless data entity @s data.leMinions{efficiency:0} run data modify storage le_minions:ui head_item.components.lore[-2] set value '§7Time For Action: §b$(time_action_txt)s (-$(efficiency)%)§r'
+# Two views, switched by clicking the head.
+execute unless data entity @s data.leMinions.ui{help:1b} run function le_minions:minions/ui/pages/root/models/minion_head/view_stats
+execute if data entity @s data.leMinions.ui{help:1b} run function le_minions:minions/ui/pages/root/models/minion_head/view_help with storage le_minions:ui head
 
-# Present only status values that actually exist on this minion.
-execute if data entity @s data.leMinions.stats.level run data modify storage le_minions:ui head_item.components.lore append value '§7Level: §b?'
-execute if data entity @s data.leMinions.stats.level store result score #head_level leMinions.temp run data get entity @s data.leMinions.stats.level 1
-execute if data entity @s data.leMinions.stats.level store result storage le_minions:ui head.level int 1 run scoreboard players get #head_level leMinions.temp
-execute if data entity @s data.leMinions.stats.level run function le_minions:minions/ui/pages/root/models/minion_head/head_level with storage le_minions:ui head
+# Level block
+data modify storage le_minions:ui level_text set value {}
+data modify storage le_minions:ui level_text.name set from storage le_minions:ui head.name
+function le_minions:minions/level/menu/head
 
-# Seed control only for crops with a distinct seed resource.
-execute if data entity @s data.leMinions.stats.seed_item run function le_minions:minions/ui/pages/root/models/minion_head/seeds
-execute if data entity @s data.leMinions{type:"3",material:"wheat"} unless data entity @s data.leMinions.stats.seed_item run function le_minions:minions/ui/pages/root/models/minion_head/seeds
+# Click hint and command
+execute unless data entity @s data.leMinions.ui{help:1b} run data modify storage le_minions:ui head_item.components.lore append value '§e▶ §7Click: help'
+execute if data entity @s data.leMinions.ui{help:1b} run data modify storage le_minions:ui head_item.components.lore append value '§e▶ §7Click: stats'
+data modify storage le_minions:ui head_item.components."minecraft:custom_data".leMinions.cmd set value "function le_minions:minions/ui/action/toggle_help"
 
 # Set item
-data modify storage le_minions:ui mask[{Slot:5b}] set from storage le_minions:ui head_item
+data modify storage le_minions:ui mask[{Slot:4b}] set from storage le_minions:ui head_item
 
 # Clean up
 data remove storage le_minions:ui head
 data remove storage le_minions:ui head_item
-scoreboard players reset #time_action leMinions.temp
+scoreboard players reset #time_action leMinions.temp

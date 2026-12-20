@@ -1,0 +1,59 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.pig",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:cooked_porkchop"
+        ],
+        "b": [
+            "minecraft:golden_carrot"
+        ],
+        "c": [
+            "minecraft:saddle"
+        ],
+        "d": [
+            "minecraft:diamond_sword"
+        ]
+    },
+    "result": {
+        "id": "minecraft:pig_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:pig_spawn_egg",
+                    "type": "5",
+                    "material": "pig",
+                    "time_action": "500",
+                    "level_schema": "1"
+                }
+            },
+            "minecraft:item_name": "§bPig Minion",
+            "minecraft:lore": [
+                "§8⚔ MOB MINION",
+                " ",
+                "§8§oDinner is in the making.",
+                " ",
+                "§7Hunts: §fPig",
+                "§7Stores: §fRaw Porkchop",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Hit the mob to hunt it early",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

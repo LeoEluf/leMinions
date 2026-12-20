@@ -1,0 +1,85 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:ender_pearl"
+        },
+        "title": "Enderman Minion",
+        "description": [
+            "",
+            {
+                "text": "Gather ",
+                "color": "gray"
+            },
+            {
+                "text": "4x ",
+                "color": "gray"
+            },
+            {
+                "text": "Eye of Ender",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Dragon's Breath",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "End Crystal",
+                "color": "aqua"
+            },
+            {
+                "text": " and ",
+                "color": "gray"
+            },
+            {
+                "text": "1x ",
+                "color": "gray"
+            },
+            {
+                "text": "Diamond Sword",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false
+    },
+    "parent": "le_minions:minions/mobs",
+    "criteria": {
+        "material": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:ender_eye"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "material"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "le_minions:minions/type_5/enderman"
+        ]
+    }
+}

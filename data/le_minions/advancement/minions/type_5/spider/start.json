@@ -1,0 +1,85 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:string"
+        },
+        "title": "Spider Minion",
+        "description": [
+            "",
+            {
+                "text": "Gather ",
+                "color": "gray"
+            },
+            {
+                "text": "4x ",
+                "color": "gray"
+            },
+            {
+                "text": "Cobweb",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Fermented Spider Eye",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "String",
+                "color": "aqua"
+            },
+            {
+                "text": " and ",
+                "color": "gray"
+            },
+            {
+                "text": "1x ",
+                "color": "gray"
+            },
+            {
+                "text": "Diamond Sword",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false
+    },
+    "parent": "le_minions:minions/mobs",
+    "criteria": {
+        "material": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:cobweb"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "material"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "le_minions:minions/type_5/spider"
+        ]
+    }
+}

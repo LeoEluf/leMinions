@@ -1,4 +1,33 @@
-# Changelog provisório
+# Changelog
+
+## v1.6 — 2026-12-20
+
+Para Minecraft Java 26.4. Mudanças desde a v1.5 (inclui o que saiu na v1.51 pre-release).
+
+### Novidades
+
+- 10 minions de árvores e 12 minions de mobs: o catálogo passa a 68 minions.
+- Minions de mobs com drops das loot tables vanilla, abate pelo minion ou pelo jogador, simulação quando não há jogador perto e pausa dos hostis no Pacífico.
+- Níveis 1 a 5 por minion, mantidos no ovo.
+- 7 upgrades: descarte de sementes e mudas, corte completo, compactador, fundição, Fortuna, Toque Suave e área 7×7.
+- Botão de ligar e desligar, planta holográfica da área de trabalho e eventos raros de produção.
+- Aba de advancements de progresso e abas por família.
+- Menu de administração em janela, só para operadores.
+
+### Correções
+
+- Entrada, coleta e devolução de itens e upgrades revisadas, inclusive com inventário cheio e funis.
+- Recuperação de entidades visuais deslocadas e ovos devolvidos voltam a empilhar.
+- O minion de Neve ganhou cabeça própria.
+
+### Compatibilidade
+
+- Minions já colocados migram ao carregar, mantendo o estoque, e passam ao nível 4.
+- Menu reorganizado numa página de 27 slots, com dois slots de armazenamento, dois de combustível e dois de upgrade.
+- Todas as receitas mudaram para grades 3×3 de meio e fim de jogo. Minions e ovos existentes não mudam.
+- Tempos, rendimentos, capacidade e valores de combustível e armazenamento foram rebalanceados.
+- Os minions de mineração e de blocos com gravidade alternam entre preparar e colher.
+- O clique para ignorar sementes foi substituído pelo upgrade de descarte.
 
 ## v1.51 pre-release — 2026-12-16
 

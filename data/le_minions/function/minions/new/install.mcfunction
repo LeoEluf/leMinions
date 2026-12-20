@@ -18,7 +18,7 @@ scoreboard players add .global leMinions.id 1
 scoreboard players operation @e[tag=leMinions.new_minion,limit=3,sort=nearest] leMinions.id = .global leMinions.id
 
 #text
-execute as @e[tag=leMinions.new_minion,limit=1,sort=nearest,type=marker] at @s run function le_minions:minions/display/time {text: "§aHello ;)", time: "100"}
+execute as @e[tag=leMinions.new_minion,limit=1,sort=nearest,type=marker] at @s run function le_minions:minions/display/time {text: "§a✔ Ready to work", time: "100"}
 
 #marker data
 data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions merge from entity @s data
@@ -26,8 +26,11 @@ data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinio
 execute if data entity @s data{type:"1"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value -1
 execute if data entity @s data{type:"2"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value -1
 execute if data entity @s data{type:"3"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value 0
-# Wood minions start with the north planting side; the menu button in slot 23 changes it.
+# Wood minions start with the north planting side; the menu button in slot 13 changes it.
 execute if data entity @s data{type:"4"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.wood set value {dir:"north"}
+
+# Mob minions: the tag lets the tick find them without reading NBT.
+execute if data entity @s data{type:"5"} run tag @e[tag=leMinions.new_minion,limit=1,type=marker] add leMinions.hunter
 
 data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.dp_version set from storage le_minions:stats dp_version.version
 $data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.stats set from storage le_minions:stats $(type).$(material)
@@ -37,6 +40,13 @@ $execute if data storage le_minions:stats $(type).$(material).layout run data mo
 $scoreboard players set @e[tag=leMinions.new_minion,limit=1,type=marker] leMinions.time_action $(time_action)
 $data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.time_action set value $(time_action)
 $data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.stats.time_action set value $(time_action)
+
+# Mob minions: empty mob list; the Peaceful epoch starts at the current one.
+execute if data entity @s data{type:"5"} run scoreboard players operation @e[tag=leMinions.new_minion,limit=1,type=marker] leMinions.peace_seen = #peace_epoch leMinions.temp
+execute if data entity @s data{type:"5"} as @e[tag=leMinions.new_minion,limit=1,type=marker] at @s run function le_minions:minions/work/hunt/init
+
+# Level and XP came with the egg data; capacity and time follow them.
+execute as @e[tag=leMinions.new_minion,limit=1,type=marker] at @s run function le_minions:minions/level/init
 
 scoreboard players set @e[tag=leMinions.new_minion,limit=1,sort=nearest,type=marker] leMinions.timer 100
 
@@ -49,6 +59,12 @@ data remove storage le_minions:stats temp
 #start menu
 execute as @e[tag=leMinions.new_minion,limit=1,sort=nearest,type=marker] at @s run function le_minions:minions/ui/pages/root/open
 execute as @e[tag=leMinions.new_minion,limit=1,sort=nearest,type=marker] at @s positioned ~ ~-1 ~ run function le_minions:minions/ui/refresh
+
+#advancement: only here, after every entity and the menu exist
+execute if score @s leMinions.actor matches 1.. run function le_minions:progress/actor {adv:"ready_to_work"}
+
+#sound
+function le_minions:sound/install
 
 #finish
 tag @e[tag=leMinions.new_minion,distance=..2] remove leMinions.new_minion

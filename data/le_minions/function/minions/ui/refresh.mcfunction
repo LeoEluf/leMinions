@@ -1,5 +1,5 @@
 # Never replace real stacks with a menu mask.
-function le_minions:minions/ui/read_input
+function le_minions:minions/ui/input/read_input
 execute if data storage le_minions:ui in[0] run return fail
 
 data modify storage le_minions:ui mask set from storage le_minions:ui current

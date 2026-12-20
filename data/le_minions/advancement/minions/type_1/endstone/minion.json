@@ -5,7 +5,7 @@
             "components": {
                 "minecraft:profile": {
                     "id": [
-                        -1931489775,
+                        1931489775,
                         -1382396134,
                         -1866437059,
                         -878079370
@@ -17,12 +17,25 @@
                         }
                     ]
                 }
-            },
-            "count": 1
+            }
         },
         "title": "First End Stone Minion",
-        "description": "Craft your first end stone minion",
-        "frame": "task",
+        "description": [
+            "",
+            {
+                "text": "Craft your first ",
+                "color": "gray"
+            },
+            {
+                "text": "End Stone",
+                "color": "aqua"
+            },
+            {
+                "text": " Minion",
+                "color": "gray"
+            }
+        ],
+        "frame": "goal",
         "show_toast": true,
         "announce_to_chat": true
     },
@@ -39,5 +52,8 @@
         [
             "craft_minion"
         ]
-    ]
+    ],
+    "rewards": {
+        "function": "le_minions:sound/craft_minion"
+    }
 }

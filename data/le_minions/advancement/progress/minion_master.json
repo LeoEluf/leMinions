@@ -1,0 +1,73 @@
+{
+    "parent": "le_minions:progress/four_crafts",
+    "display": {
+        "icon": {
+            "id": "minecraft:nether_star"
+        },
+        "title": "Minion Master",
+        "description": [
+            "",
+            {
+                "text": "Complete the ",
+                "color": "gray"
+            },
+            {
+                "text": "seven milestones",
+                "color": "aqua"
+            },
+            {
+                "text": " before this one.",
+                "color": "gray"
+            }
+        ],
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "first_helper": {
+            "trigger": "minecraft:impossible"
+        },
+        "ready_to_work": {
+            "trigger": "minecraft:impossible"
+        },
+        "more_space": {
+            "trigger": "minecraft:impossible"
+        },
+        "faster_pace": {
+            "trigger": "minecraft:impossible"
+        },
+        "custom_fit": {
+            "trigger": "minecraft:impossible"
+        },
+        "double_upgrade": {
+            "trigger": "minecraft:impossible"
+        },
+        "four_crafts": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "requirements": [
+        [
+            "first_helper"
+        ],
+        [
+            "ready_to_work"
+        ],
+        [
+            "more_space"
+        ],
+        [
+            "faster_pace"
+        ],
+        [
+            "custom_fit"
+        ],
+        [
+            "double_upgrade"
+        ],
+        [
+            "four_crafts"
+        ]
+    ]
+}

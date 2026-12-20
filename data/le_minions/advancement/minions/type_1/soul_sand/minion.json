@@ -5,7 +5,7 @@
             "components": {
                 "minecraft:profile": {
                     "id": [
-                        1227496872,
+                        -1227496872,
                         565526913,
                         -1422775906,
                         1965740548
@@ -17,12 +17,25 @@
                         }
                     ]
                 }
-            },
-            "count": 1
+            }
         },
         "title": "First Soul Sand Minion",
-        "description": "Craft your first soul sand minion",
-        "frame": "task",
+        "description": [
+            "",
+            {
+                "text": "Craft your first ",
+                "color": "gray"
+            },
+            {
+                "text": "Soul Sand",
+                "color": "aqua"
+            },
+            {
+                "text": " Minion",
+                "color": "gray"
+            }
+        ],
+        "frame": "goal",
         "show_toast": true,
         "announce_to_chat": true
     },
@@ -39,5 +52,8 @@
         [
             "craft_minion"
         ]
-    ]
+    ],
+    "rewards": {
+        "function": "le_minions:sound/craft_minion"
+    }
 }

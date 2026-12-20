@@ -4,46 +4,69 @@
             "id": "minecraft:nether_wart"
         },
         "title": "Nether Wart Minion",
-        "description": "Collect 4x nether_wart_block, 4x nether_wart and 1x iron hoe",
+        "description": [
+            "",
+            {
+                "text": "Gather ",
+                "color": "gray"
+            },
+            {
+                "text": "4x ",
+                "color": "gray"
+            },
+            {
+                "text": "Nether Wart Block",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Brewing Stand",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Soul Sand",
+                "color": "aqua"
+            },
+            {
+                "text": " and ",
+                "color": "gray"
+            },
+            {
+                "text": "1x ",
+                "color": "gray"
+            },
+            {
+                "text": "Diamond Hoe",
+                "color": "aqua"
+            }
+        ],
         "frame": "task",
         "show_toast": false,
         "announce_to_chat": false
     },
-    "parent": "le_minions:minions/hoe",
+    "parent": "le_minions:minions/farm",
     "criteria": {
-        "item1": {
+        "material": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
-                        "items": "minecraft:nether_wart_block",
-                        "count": {
-                            "min": 4
-                        }
-                    }
-                ]
-            }
-        },
-        "item2": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:nether_wart",
-                        "count": {
-                            "min": 4
-                        }
-                    }
-                ]
-            }
-        },
-        "tool": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:iron_hoe",
-                        "count": 1
+                        "items": "minecraft:nether_wart_block"
                     }
                 ]
             }
@@ -51,13 +74,7 @@
     },
     "requirements": [
         [
-            "item1"
-        ],
-        [
-            "item2"
-        ],
-        [
-            "tool"
+            "material"
         ]
     ],
     "rewards": {

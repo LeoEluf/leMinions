@@ -3,19 +3,22 @@
     "group": "minion.cherry",
     "category": "redstone",
     "pattern": [
-        "lsl",
-        "sas",
-        "lsl"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "l": [
-            "minecraft:cherry_log"
+        "a": [
+            "minecraft:stripped_cherry_log"
         ],
-        "s": [
+        "b": [
             "minecraft:cherry_sapling"
         ],
-        "a": [
-            "minecraft:iron_axe"
+        "c": [
+            "minecraft:bone_block"
+        ],
+        "d": [
+            "minecraft:diamond_axe"
         ]
     },
     "result": {
@@ -31,13 +34,21 @@
                     "spawn_egg": "minecraft:bee_spawn_egg",
                     "type": "4",
                     "material": "cherry",
-                    "time_action": "240"
+                    "time_action": "240",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aCherry Minion",
+            "minecraft:item_name": "§bCherry Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
-                "§7It grows and chops a small cherry tree on the side chosen in its menu.",
+                "§8♣ TREE MINION",
+                " ",
+                "§8§oPetals on the wind.",
+                " ",
+                "§7Grows: §fa small Cherry tree",
+                "§7Stores: §fCherry Logs §7and §fSaplings",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Pick the tree side in its menu",
                 " ",
                 "§9§lLEMINIONS"
             ]
@@ -45,4 +56,4 @@
         "count": 1
     },
     "show_notification": true
-}
+}

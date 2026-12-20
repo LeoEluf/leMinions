@@ -1,0 +1,59 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.chicken",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:feather"
+        ],
+        "b": [
+            "minecraft:hay_block"
+        ],
+        "c": [
+            "minecraft:egg"
+        ],
+        "d": [
+            "minecraft:diamond_sword"
+        ]
+    },
+    "result": {
+        "id": "minecraft:chicken_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:chicken_spawn_egg",
+                    "type": "5",
+                    "material": "chicken",
+                    "time_action": "500",
+                    "level_schema": "1"
+                }
+            },
+            "minecraft:item_name": "§bChicken Minion",
+            "minecraft:lore": [
+                "§8⚔ MOB MINION",
+                " ",
+                "§8§oFeathers, and then some.",
+                " ",
+                "§7Hunts: §fChicken",
+                "§7Stores: §fFeathers §7and §fRaw Chicken",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Hit the mob to hunt it early",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

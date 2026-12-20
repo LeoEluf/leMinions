@@ -5,7 +5,7 @@
             "components": {
                 "minecraft:profile": {
                     "id": [
-                        179913475,
+                        -179913475,
                         -335461343,
                         -1225947364,
                         1674420365
@@ -17,12 +17,25 @@
                         }
                     ]
                 }
-            },
-            "count": 1
+            }
         },
         "title": "First Gravel Minion",
-        "description": "Craft your first gravel minion",
-        "frame": "task",
+        "description": [
+            "",
+            {
+                "text": "Craft your first ",
+                "color": "gray"
+            },
+            {
+                "text": "Gravel",
+                "color": "aqua"
+            },
+            {
+                "text": " Minion",
+                "color": "gray"
+            }
+        ],
+        "frame": "goal",
         "show_toast": true,
         "announce_to_chat": true
     },
@@ -39,5 +52,8 @@
         [
             "craft_minion"
         ]
-    ]
+    ],
+    "rewards": {
+        "function": "le_minions:sound/craft_minion"
+    }
 }

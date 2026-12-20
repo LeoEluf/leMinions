@@ -12,7 +12,7 @@ data modify storage le_minions:stats tree_args.leaves set from entity @s data.le
 # The leaf block drawn for this cycle (poplar) wins over the catalog default. Cycles from before 2026-12-15 17:30 have none.
 execute if data entity @s data.leMinions.tree.leaves run data modify storage le_minions:stats tree_args.leaves set from entity @s data.leMinions.tree.leaves
 
-execute unless data entity @s data.leMinions.tree run return run function le_minions:minions/work/tree/plant
+execute unless data entity @s data.leMinions.tree run return run function le_minions:minions/work/tree/planting/plant
 execute if data entity @s data.leMinions.tree{state:"sapling"} run return run function le_minions:minions/work/tree/sapling with storage le_minions:stats tree_args
 execute if data entity @s data.leMinions.tree{state:"tree"} run return run function le_minions:minions/work/tree/chop with storage le_minions:stats tree_args
 # Unknown state: release this minion's claim; the next action starts a clean cycle. No block is touched.

@@ -1,0 +1,48 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "bcb",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:honeycomb_block"
+        ],
+        "b": [
+            "minecraft:amethyst_block"
+        ],
+        "c": [
+            "minecraft:golden_pickaxe"
+        ]
+    },
+    "result": {
+        "id": "minecraft:poisonous_potato",
+        "count": 1,
+        "components": {
+            "minecraft:item_name": "§d✦ Silk Touch",
+            "minecraft:lore": [
+                "§8✦ MINION UPGRADE",
+                " ",
+                "§8§oGentle hands, whole blocks.",
+                " ",
+                "§7Stores the block itself,",
+                "§7one per action.",
+                " ",
+                "§a✔ §7Ore, Glowstone, Clay",
+                "§7and Amethyst minions",
+                "§c✖ §7Not with Fortune or Smelter",
+                " ",
+                "§e▶ §7Put in an upgrade slot",
+                " ",
+                "§9§lLEMINIONS"
+            ],
+            "minecraft:item_model": "minecraft:feather",
+            "minecraft:custom_data": "{le_minions_upgrade:{id:\"silk_touch\",schema:1}}",
+            "minecraft:enchantment_glint_override": true,
+            "!minecraft:food": {},
+            "!minecraft:consumable": {}
+        }
+    }
+}

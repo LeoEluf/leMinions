@@ -4,46 +4,69 @@
             "id": "minecraft:packed_ice"
         },
         "title": "Packed Ice Minion",
-        "description": "Collect 4x packed_ice, 4x ice and 1x iron pickaxe",
+        "description": [
+            "",
+            {
+                "text": "Gather ",
+                "color": "gray"
+            },
+            {
+                "text": "4x ",
+                "color": "gray"
+            },
+            {
+                "text": "Packed Ice",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Goat Horn",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Powder Snow Bucket",
+                "color": "aqua"
+            },
+            {
+                "text": " and ",
+                "color": "gray"
+            },
+            {
+                "text": "1x ",
+                "color": "gray"
+            },
+            {
+                "text": "Diamond Pickaxe",
+                "color": "aqua"
+            }
+        ],
         "frame": "task",
         "show_toast": false,
         "announce_to_chat": false
     },
-    "parent": "le_minions:minions/pickaxe",
+    "parent": "le_minions:minions/stones",
     "criteria": {
-        "item1": {
+        "material": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
-                        "items": "minecraft:packed_ice",
-                        "count": {
-                            "min": 4
-                        }
-                    }
-                ]
-            }
-        },
-        "item2": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:ice",
-                        "count": {
-                            "min": 4
-                        }
-                    }
-                ]
-            }
-        },
-        "tool": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:iron_pickaxe",
-                        "count": 1
+                        "items": "minecraft:packed_ice"
                     }
                 ]
             }
@@ -51,13 +74,7 @@
     },
     "requirements": [
         [
-            "item1"
-        ],
-        [
-            "item2"
-        ],
-        [
-            "tool"
+            "material"
         ]
     ],
     "rewards": {

@@ -1,0 +1,59 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.sheep",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:white_wool"
+        ],
+        "b": [
+            "minecraft:hay_block"
+        ],
+        "c": [
+            "minecraft:shears"
+        ],
+        "d": [
+            "minecraft:diamond_sword"
+        ]
+    },
+    "result": {
+        "id": "minecraft:sheep_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:sheep_spawn_egg",
+                    "type": "5",
+                    "material": "sheep",
+                    "time_action": "600",
+                    "level_schema": "1"
+                }
+            },
+            "minecraft:item_name": "§bSheep Minion",
+            "minecraft:lore": [
+                "§8⚔ MOB MINION",
+                " ",
+                "§8§oWool without the shears.",
+                " ",
+                "§7Hunts: §fSheep",
+                "§7Stores: §fWhite Wool §7and §fRaw Mutton",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Hit the mob to hunt it early",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

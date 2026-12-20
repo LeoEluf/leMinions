@@ -13,5 +13,6 @@ execute if score #tree_stage leMinions.temp >= #tree_grow leMinions.temp run ret
 
 execute store result entity @s data.leMinions.tree.stage int 1 run scoreboard players get #tree_stage leMinions.temp
 function le_minions:minions/work/tree/claim/grow_display with storage le_minions:stats tree_args
-function le_minions:minions/work/tree/clear_wait
+function le_minions:minions/work/tree/waiting/clear_wait
+function le_minions:minions/level/effort
 $return run function le_minions:minions/work/tree/feedback {sound:"tree_plant",animation:"place",x:$(x),y:0,z:$(z)}

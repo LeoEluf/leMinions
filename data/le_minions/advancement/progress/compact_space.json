@@ -1,0 +1,32 @@
+{
+    "parent": "le_minions:progress/root",
+    "display": {
+        "icon": {
+            "id": "minecraft:piston"
+        },
+        "title": "Space Well Used",
+        "description": [
+            "",
+            {
+                "text": "See a ",
+                "color": "gray"
+            },
+            {
+                "text": "Compactor",
+                "color": "aqua"
+            },
+            {
+                "text": " pack items into a block.",
+                "color": "gray"
+            }
+        ],
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "done": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

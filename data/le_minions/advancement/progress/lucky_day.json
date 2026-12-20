@@ -1,0 +1,32 @@
+{
+    "parent": "le_minions:progress/orchard",
+    "display": {
+        "icon": {
+            "id": "minecraft:rabbit_foot"
+        },
+        "title": "Lucky Day",
+        "description": [
+            "",
+            {
+                "text": "Be within 16 blocks of a ",
+                "color": "gray"
+            },
+            {
+                "text": "rare work event",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
+                "color": "gray"
+            }
+        ],
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "done": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

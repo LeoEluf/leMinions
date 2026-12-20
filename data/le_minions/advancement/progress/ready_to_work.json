@@ -1,0 +1,35 @@
+{
+    "parent": "le_minions:progress/first_helper",
+    "display": {
+        "icon": {
+            "id": "minecraft:barrel"
+        },
+        "title": "Ready to Work",
+        "description": [
+            "",
+            {
+                "text": "Place a ",
+                "color": "gray"
+            },
+            {
+                "text": "minion",
+                "color": "aqua"
+            },
+            {
+                "text": " on a barrel.",
+                "color": "gray"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "done": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "rewards": {
+        "function": "le_minions:progress/master/ready_to_work"
+    }
+}

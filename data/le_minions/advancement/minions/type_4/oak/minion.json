@@ -13,16 +13,29 @@
                     "properties": [
                         {
                             "name": "textures",
-                            "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjljMzhmZTRmYzk4YTI0ODA3OWNkMDRjNjViNmJmZjliNDUwMTdmMTY0NjBkYWIzYzM0YzE3YmZjM2VlMWQyZiJ9fX0="
+                            "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzIzZTBiYmYwN2FmZGE0OGYyMmM3OWJjZDYyNDk0MWY0YWI3ZmJlZjE5NWI0MjFkOWFjNDJhNWY4MjExYTk0MiJ9fX0="
                         }
                     ]
                 }
-            },
-            "count": 1
+            }
         },
         "title": "First Oak Minion",
-        "description": "Craft your first oak minion",
-        "frame": "task",
+        "description": [
+            "",
+            {
+                "text": "Craft your first ",
+                "color": "gray"
+            },
+            {
+                "text": "Oak",
+                "color": "aqua"
+            },
+            {
+                "text": " Minion",
+                "color": "gray"
+            }
+        ],
+        "frame": "goal",
         "show_toast": true,
         "announce_to_chat": true
     },
@@ -39,5 +52,8 @@
         [
             "craft_minion"
         ]
-    ]
+    ],
+    "rewards": {
+        "function": "le_minions:sound/craft_minion"
+    }
 }

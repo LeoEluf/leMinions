@@ -1,0 +1,60 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.creeper",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:tnt"
+        ],
+        "b": [
+            "minecraft:lightning_rod"
+        ],
+        "c": [
+            "minecraft:firework_star"
+        ],
+        "d": [
+            "minecraft:diamond_sword"
+        ]
+    },
+    "result": {
+        "id": "minecraft:creeper_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:creeper_spawn_egg",
+                    "type": "5",
+                    "material": "creeper",
+                    "time_action": "900",
+                    "level_schema": "1"
+                }
+            },
+            "minecraft:item_name": "§bCreeper Minion",
+            "minecraft:lore": [
+                "§8⚔ MOB MINION",
+                " ",
+                "§8§oHandle with care.",
+                " ",
+                "§7Hunts: §fCreeper",
+                "§7Stores: §fGunpowder",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Hit the mobs to hunt them early",
+                "§c‖ §7Pauses in Peaceful",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

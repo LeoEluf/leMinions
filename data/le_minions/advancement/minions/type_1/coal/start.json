@@ -1,51 +1,72 @@
 {
     "display": {
         "icon": {
-            "id": "minecraft:endermite_spawn_egg"
+            "id": "minecraft:coal"
         },
         "title": "Coal Minion",
-        "description": "Collect §b4x coal ores§a, §b4x coal blocks§a and §b1x stone pickaxe§a",
+        "description": [
+            "",
+            {
+                "text": "Gather ",
+                "color": "gray"
+            },
+            {
+                "text": "4x ",
+                "color": "gray"
+            },
+            {
+                "text": "Block of Coal",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Blast Furnace",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Campfire",
+                "color": "aqua"
+            },
+            {
+                "text": " and ",
+                "color": "gray"
+            },
+            {
+                "text": "1x ",
+                "color": "gray"
+            },
+            {
+                "text": "Diamond Pickaxe",
+                "color": "aqua"
+            }
+        ],
         "frame": "task",
         "show_toast": false,
         "announce_to_chat": false
     },
-    "parent": "le_minions:minions/pickaxe",
+    "parent": "le_minions:minions/ores",
     "criteria": {
-        "item1": {
+        "material": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
-                        "items": "#minecraft:coal_ores",
-                        "count": {
-                          "min": 4
-                        }
-                    }
-                ]
-            }
-        },
-        "item2": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:coal_block",
-                        "count": {
-                          "min": 4
-                        }
-                    }
-                ]
-            }
-        },
-        "tool": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:stone_pickaxe",
-                        "count": {
-                          "min": 1
-                        }
+                        "items": "minecraft:coal_block"
                     }
                 ]
             }
@@ -53,13 +74,7 @@
     },
     "requirements": [
         [
-            "item1"
-        ],
-        [
-            "item2"
-        ],
-        [
-            "tool"
+            "material"
         ]
     ],
     "rewards": {

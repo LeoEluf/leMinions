@@ -1,0 +1,434 @@
+{
+    "parent": "le_minions:progress/double_upgrade",
+    "display": {
+        "icon": {
+            "id": "minecraft:crafting_table"
+        },
+        "title": "Four Trades",
+        "description": [
+            "",
+            {
+                "text": "Craft a ",
+                "color": "gray"
+            },
+            {
+                "text": "mining, sand, farming and tree",
+                "color": "aqua"
+            },
+            {
+                "text": " minion.",
+                "color": "gray"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "basalt": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/basalt"
+            }
+        },
+        "blackstone": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/blackstone"
+            }
+        },
+        "calcite": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/calcite"
+            }
+        },
+        "clay": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/clay"
+            }
+        },
+        "coal": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/coal"
+            }
+        },
+        "cobblestone": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/cobblestone"
+            }
+        },
+        "copper": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/copper"
+            }
+        },
+        "crying_obsidian": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/crying_obsidian"
+            }
+        },
+        "diamond": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/diamond"
+            }
+        },
+        "dirt": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/dirt"
+            }
+        },
+        "dripstone": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/dripstone"
+            }
+        },
+        "emerald": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/emerald"
+            }
+        },
+        "endstone": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/endstone"
+            }
+        },
+        "glowstone": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/glowstone"
+            }
+        },
+        "gold": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/gold"
+            }
+        },
+        "iron": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/iron"
+            }
+        },
+        "lapis": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/lapis"
+            }
+        },
+        "magma": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/magma"
+            }
+        },
+        "moss": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/moss"
+            }
+        },
+        "mud": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/mud"
+            }
+        },
+        "mycelium": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/mycelium"
+            }
+        },
+        "netherite": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/netherite"
+            }
+        },
+        "netherrack": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/netherrack"
+            }
+        },
+        "obsidian": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/obsidian"
+            }
+        },
+        "packed_ice": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/packed_ice"
+            }
+        },
+        "pale_moss": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/pale_moss"
+            }
+        },
+        "podzol": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/podzol"
+            }
+        },
+        "prismarine": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/prismarine"
+            }
+        },
+        "quartz": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/quartz"
+            }
+        },
+        "redstone": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/redstone"
+            }
+        },
+        "snow": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/snow"
+            }
+        },
+        "soul_sand": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/soul_sand"
+            }
+        },
+        "soul_soil": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/soul_soil"
+            }
+        },
+        "terracotta": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/terracotta"
+            }
+        },
+        "tuff": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_1/tuff"
+            }
+        },
+        "gravel": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_2/gravel"
+            }
+        },
+        "red_sand": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_2/red_sand"
+            }
+        },
+        "sand": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_2/sand"
+            }
+        },
+        "amethyst": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_3/amethyst"
+            }
+        },
+        "beetroot": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_3/beetroot"
+            }
+        },
+        "carrot": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_3/carrot"
+            }
+        },
+        "chorus_fruit": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_3/chorus_fruit"
+            }
+        },
+        "nether_wart": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_3/nether_wart"
+            }
+        },
+        "potato": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_3/potato"
+            }
+        },
+        "sweet_berries": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_3/sweet_berries"
+            }
+        },
+        "wheat": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_3/wheat"
+            }
+        },
+        "acacia": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_4/acacia"
+            }
+        },
+        "birch": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_4/birch"
+            }
+        },
+        "cherry": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_4/cherry"
+            }
+        },
+        "dark_oak": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_4/dark_oak"
+            }
+        },
+        "jungle": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_4/jungle"
+            }
+        },
+        "mangrove": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_4/mangrove"
+            }
+        },
+        "oak": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_4/oak"
+            }
+        },
+        "pale_oak": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_4/pale_oak"
+            }
+        },
+        "poplar": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_4/poplar"
+            }
+        },
+        "spruce": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_4/spruce"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "basalt",
+            "blackstone",
+            "calcite",
+            "clay",
+            "coal",
+            "cobblestone",
+            "copper",
+            "crying_obsidian",
+            "diamond",
+            "dirt",
+            "dripstone",
+            "emerald",
+            "endstone",
+            "glowstone",
+            "gold",
+            "iron",
+            "lapis",
+            "magma",
+            "moss",
+            "mud",
+            "mycelium",
+            "netherite",
+            "netherrack",
+            "obsidian",
+            "packed_ice",
+            "pale_moss",
+            "podzol",
+            "prismarine",
+            "quartz",
+            "redstone",
+            "snow",
+            "soul_sand",
+            "soul_soil",
+            "terracotta",
+            "tuff"
+        ],
+        [
+            "gravel",
+            "red_sand",
+            "sand"
+        ],
+        [
+            "amethyst",
+            "beetroot",
+            "carrot",
+            "chorus_fruit",
+            "nether_wart",
+            "potato",
+            "sweet_berries",
+            "wheat"
+        ],
+        [
+            "acacia",
+            "birch",
+            "cherry",
+            "dark_oak",
+            "jungle",
+            "mangrove",
+            "oak",
+            "pale_oak",
+            "poplar",
+            "spruce"
+        ]
+    ],
+    "rewards": {
+        "function": "le_minions:progress/master/four_crafts"
+    }
+}

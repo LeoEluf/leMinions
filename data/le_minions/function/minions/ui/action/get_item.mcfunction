@@ -1,4 +1,4 @@
-execute as @p[tag=this_player] at @s run playsound minecraft:block.ender_chest.open master @s ~ ~ ~ 1 1.5 1
+execute as @p[tag=this_player] at @s run function le_minions:sound/take_item
 
 # A stale icon may request more than remains; use the current stock.
 execute unless entity @p[tag=this_player] run return 0
@@ -20,4 +20,6 @@ execute store result storage le_minions:ui stock_delivery.take int 1 run scorebo
 execute store result score #given leMinions.temp run function le_minions:minions/ui/action/deliver_item with storage le_minions:ui stock_delivery
 execute unless score #given leMinions.temp matches 1.. run return fail
 execute if score #inv_cached leMinions.temp matches 1 run scoreboard players operation #inv_free leMinions.temp -= #to_take leMinions.temp
+# The player collected: the next full storage may alert again.
+tag @s remove leMinions.full_alerted
 return run scoreboard players get #to_take leMinions.temp

@@ -3,19 +3,22 @@
     "group": "minion.mangrove",
     "category": "redstone",
     "pattern": [
-        "lsl",
-        "sas",
-        "lsl"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "l": [
-            "minecraft:mangrove_log"
+        "a": [
+            "minecraft:stripped_mangrove_log"
         ],
-        "s": [
+        "b": [
             "minecraft:mangrove_propagule"
         ],
-        "a": [
-            "minecraft:iron_axe"
+        "c": [
+            "minecraft:bone_block"
+        ],
+        "d": [
+            "minecraft:diamond_axe"
         ]
     },
     "result": {
@@ -31,13 +34,21 @@
                     "spawn_egg": "minecraft:frog_spawn_egg",
                     "type": "4",
                     "material": "mangrove",
-                    "time_action": "200"
+                    "time_action": "200",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aMangrove Minion",
+            "minecraft:item_name": "§bMangrove Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
-                "§7It grows and chops a small mangrove tree on the side chosen in its menu.",
+                "§8♣ TREE MINION",
+                " ",
+                "§8§oRoots in the swamp.",
+                " ",
+                "§7Grows: §fa small Mangrove tree",
+                "§7Stores: §fMangrove Logs §7and §fPropagules",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Pick the tree side in its menu",
                 " ",
                 "§9§lLEMINIONS"
             ]

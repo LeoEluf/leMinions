@@ -1,49 +1,72 @@
 {
     "display": {
         "icon": {
-            "id": "minecraft:cod_spawn_egg"
+            "id": "minecraft:glowstone_dust"
         },
         "title": "Glowstone Minion",
-        "description": "Collect §b4x glowstone§a, §b4x glowstone dust§a and §b1x golden pickaxe§a",
+        "description": [
+            "",
+            {
+                "text": "Gather ",
+                "color": "gray"
+            },
+            {
+                "text": "4x ",
+                "color": "gray"
+            },
+            {
+                "text": "Shroomlight",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Ochre Froglight",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Glowstone",
+                "color": "aqua"
+            },
+            {
+                "text": " and ",
+                "color": "gray"
+            },
+            {
+                "text": "1x ",
+                "color": "gray"
+            },
+            {
+                "text": "Diamond Pickaxe",
+                "color": "aqua"
+            }
+        ],
         "frame": "task",
         "show_toast": false,
         "announce_to_chat": false
     },
-    "parent": "le_minions:minions/pickaxe",
+    "parent": "le_minions:minions/stones",
     "criteria": {
-        "item1": {
+        "material": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
-                        "items": "minecraft:glowstone",
-                        "count": {
-                          "min": 4
-                        }
-                    }
-                ]
-            }
-        },
-        "item2": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:glowstone_dust",
-                        "count": {
-                          "min": 4
-                        }
-                    }
-                ]
-            }
-        },
-        "tool": {
-            "trigger": "minecraft:inventory_changed",
-            "conditions": {
-                "items": [
-                    {
-                        "items": "minecraft:golden_pickaxe",
-                        "count": 1
+                        "items": "minecraft:shroomlight"
                     }
                 ]
             }
@@ -51,13 +74,7 @@
     },
     "requirements": [
         [
-            "item1"
-        ],
-        [
-            "item2"
-        ],
-        [
-            "tool"
+            "material"
         ]
     ],
     "rewards": {

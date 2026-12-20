@@ -1,0 +1,35 @@
+{
+    "parent": "le_minions:progress/ready_to_work",
+    "display": {
+        "icon": {
+            "id": "minecraft:chest"
+        },
+        "title": "More Room",
+        "description": [
+            "",
+            {
+                "text": "Install a ",
+                "color": "gray"
+            },
+            {
+                "text": "storage upgrade",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
+                "color": "gray"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "done": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "rewards": {
+        "function": "le_minions:progress/master/more_space"
+    }
+}

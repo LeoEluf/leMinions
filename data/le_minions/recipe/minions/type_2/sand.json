@@ -3,19 +3,22 @@
     "group": "minion.sand",
     "category": "redstone",
     "pattern": [
-        "bob",
-        "opo",
-        "bob"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
-            "minecraft:sand"
-        ],
-        "o": [
+        "a": [
             "minecraft:sandstone"
         ],
-        "p": [
-            "minecraft:wooden_shovel"
+        "b": [
+            "minecraft:tnt"
+        ],
+        "c": [
+            "minecraft:cactus"
+        ],
+        "d": [
+            "minecraft:diamond_shovel"
         ]
     },
     "result": {
@@ -31,12 +34,20 @@
                     "spawn_egg": "minecraft:camel_spawn_egg",
                     "type": "2",
                     "material": "sand",
-                    "time_action": "200"
+                    "time_action": "200",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aSand Minion",
+            "minecraft:item_name": "§bSand Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oGrain by grain.",
+                " ",
+                "§7Mines: §fSand",
+                "§7Stores: §fSand",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

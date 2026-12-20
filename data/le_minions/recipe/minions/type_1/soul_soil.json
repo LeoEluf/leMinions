@@ -3,19 +3,22 @@
     "group": "minion.soul_soil",
     "category": "redstone",
     "pattern": [
-        "bkb",
-        "kpk",
-        "bkb"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:soul_soil"
         ],
-        "k": [
-            "minecraft:soul_sand"
+        "b": [
+            "minecraft:soul_campfire"
         ],
-        "p": [
-            "minecraft:stone_shovel"
+        "c": [
+            "minecraft:bone_block"
+        ],
+        "d": [
+            "minecraft:diamond_shovel"
         ]
     },
     "result": {
@@ -31,16 +34,20 @@
                     "spawn_egg": "minecraft:hoglin_spawn_egg",
                     "type": "1",
                     "material": "soul_soil",
-                    "time_action": "300"
+                    "time_action": "300",
+                    "level_schema": "1"
                 }
             },
             "minecraft:item_name": "§2Soul Soil Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oWhere blue fire sleeps.",
+                " ",
+                "§7Mines: §fSoul Soil",
+                "§7Stores: §fSoul Soil",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

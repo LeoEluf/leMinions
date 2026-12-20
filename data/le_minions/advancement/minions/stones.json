@@ -1,0 +1,38 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:chiseled_stone_bricks",
+            "components": {
+                "minecraft:enchantment_glint_override": true
+            }
+        },
+        "title": {
+            "text": "Stone Minions",
+            "color": "white",
+            "bold": true
+        },
+        "description": [
+            "",
+            {
+                "text": "Quarry the ",
+                "color": "gray"
+            },
+            {
+                "text": "rocks and crystals",
+                "color": "aqua"
+            },
+            {
+                "text": " with 15 minions.",
+                "color": "gray"
+            }
+        ],
+        "background": "minecraft:block/stone_bricks",
+        "show_toast": false,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "tick": {
+            "trigger": "minecraft:tick"
+        }
+    }
+}

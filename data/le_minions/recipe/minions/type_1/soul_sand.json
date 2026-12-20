@@ -3,19 +3,22 @@
     "group": "minion.soul_sand",
     "category": "redstone",
     "pattern": [
-        "bob",
-        "opo",
-        "bob"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:soul_sand"
         ],
-        "o": [
-            "minecraft:soul_soil"
+        "b": [
+            "minecraft:wither_rose"
         ],
-        "p": [
-            "minecraft:golden_shovel"
+        "c": [
+            "minecraft:ghast_tear"
+        ],
+        "d": [
+            "minecraft:diamond_shovel"
         ]
     },
     "result": {
@@ -31,16 +34,20 @@
                     "spawn_egg": "minecraft:tadpole_spawn_egg",
                     "type": "1",
                     "material": "soul_sand",
-                    "time_action": "200"
+                    "time_action": "200",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aSoul Sand Minion",
+            "minecraft:item_name": "§2Soul Sand Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oWhispers under every scoop.",
+                " ",
+                "§7Mines: §fSoul Sand",
+                "§7Stores: §fSoul Sand",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

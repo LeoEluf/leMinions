@@ -1,0 +1,60 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.slime",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:slime_block"
+        ],
+        "b": [
+            "minecraft:sticky_piston"
+        ],
+        "c": [
+            "minecraft:lead"
+        ],
+        "d": [
+            "minecraft:diamond_sword"
+        ]
+    },
+    "result": {
+        "id": "minecraft:slime_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:slime_spawn_egg",
+                    "type": "5",
+                    "material": "slime",
+                    "time_action": "900",
+                    "level_schema": "1"
+                }
+            },
+            "minecraft:item_name": "§bSlime Minion",
+            "minecraft:lore": [
+                "§8⚔ MOB MINION",
+                " ",
+                "§8§oBouncy business.",
+                " ",
+                "§7Hunts: §fSlime",
+                "§7Stores: §fSlimeballs",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Hit the mobs to hunt them early",
+                "§c‖ §7Pauses in Peaceful",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

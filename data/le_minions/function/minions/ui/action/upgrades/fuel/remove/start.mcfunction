@@ -1,5 +1,5 @@
 #sound
-execute as @a[tag=this_player] at @s run playsound minecraft:block.note_block.pling master @s ~ ~ ~ 1 1 1
+execute as @a[tag=this_player] at @s run function le_minions:sound/upgrade_remove
 
 scoreboard players set #delivery_result leMinions.temp 0
 $execute store result score #delivery_result leMinions.temp run function le_minions:minions/ui/action/upgrades/return_upgrade {slot:"$(slot)"}

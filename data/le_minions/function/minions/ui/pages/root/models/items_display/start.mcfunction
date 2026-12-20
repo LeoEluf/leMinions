@@ -1,5 +1,5 @@
 # The primary product comes first; wheat seeds come second when present.
-data modify storage le_minions:ui stock_display set value {slots:[13,14,15],entries:[],remaining:[]}
+data modify storage le_minions:ui stock_display set value {slots:[7,16,25],entries:[],remaining:[]}
 data modify storage le_minions:ui stock_display.remaining set from entity @s data.leMinions.stock
 data modify storage le_minions:ui stock_display.item set from entity @s data.leMinions.stats.item
 function le_minions:minions/ui/pages/root/models/items_display/primary with storage le_minions:ui stock_display
@@ -14,4 +14,7 @@ execute if data entity @s data.leMinions{type:"3",material:"wheat"} unless data 
 execute if data entity @s data.leMinions{type:"3",material:"wheat"} unless data entity @s data.leMinions.stats.seed_item run function le_minions:minions/ui/pages/root/models/items_display/primary with storage le_minions:ui stock_display
 function le_minions:minions/ui/pages/root/models/items_display/remaining
 function le_minions:minions/ui/pages/root/models/items_display/loop
+# Three slots are always shown. More types than that: slot 17 lists the rest; fewer: the free ones say so.
+execute if data storage le_minions:ui stock_display.entries[0] run function le_minions:minions/ui/pages/root/models/items_display/more
+function le_minions:minions/ui/pages/root/models/items_display/empty
 data remove storage le_minions:ui stock_display

@@ -1,0 +1,24 @@
+{
+    "criteria": {
+        "material": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:scaffolding"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/area_7x7"
+        ]
+    },
+    "requirements": [
+        [
+            "material"
+        ]
+    ]
+}

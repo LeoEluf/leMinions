@@ -3,19 +3,22 @@
     "group": "minion.amethyst",
     "category": "redstone",
     "pattern": [
-        "bkb",
-        "kpk",
-        "bkb"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:amethyst_block"
         ],
-        "k": [
-            "minecraft:amethyst_shard"
+        "b": [
+            "minecraft:calibrated_sculk_sensor"
         ],
-        "p": [
-            "minecraft:iron_pickaxe"
+        "c": [
+            "minecraft:calcite"
+        ],
+        "d": [
+            "minecraft:diamond_pickaxe"
         ]
     },
     "result": {
@@ -31,12 +34,20 @@
                     "spawn_egg": "minecraft:allay_spawn_egg",
                     "type": "3",
                     "material": "amethyst",
-                    "time_action": "600"
+                    "time_action": "600",
+                    "level_schema": "1"
                 }
             },
             "minecraft:item_name": "§5Amethyst Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
+                "§8✿ FARMING MINION",
+                " ",
+                "§8§oIt listens to the chimes.",
+                " ",
+                "§7Grows: §fAmethyst",
+                "§7Stores: §fAmethyst Shard",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

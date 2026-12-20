@@ -1,0 +1,8 @@
+{
+    "parent": "le_minions:progress/minion_master",
+    "criteria": {
+        "tick": {
+            "trigger": "minecraft:tick"
+        }
+    }
+}

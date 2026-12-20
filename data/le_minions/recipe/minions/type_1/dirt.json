@@ -3,19 +3,22 @@
     "group": "minion.dirt",
     "category": "redstone",
     "pattern": [
-        "bkb",
-        "kpk",
-        "bkb"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
-            "minecraft:dirt"
-        ],
-        "k": [
+        "a": [
             "minecraft:grass_block"
         ],
-        "p": [
-            "minecraft:wooden_shovel"
+        "b": [
+            "minecraft:bone_block"
+        ],
+        "c": [
+            "minecraft:composter"
+        ],
+        "d": [
+            "minecraft:diamond_shovel"
         ]
     },
     "result": {
@@ -31,16 +34,20 @@
                     "spawn_egg": "minecraft:pig_spawn_egg",
                     "type": "1",
                     "material": "dirt",
-                    "time_action": "200"
+                    "time_action": "200",
+                    "level_schema": "1"
                 }
             },
             "minecraft:item_name": "§bDirt Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oHumble, but never idle.",
+                " ",
+                "§7Mines: §fDirt",
+                "§7Stores: §fDirt",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

@@ -3,18 +3,21 @@
     "group": "minion.chorus_fruit",
     "category": "redstone",
     "pattern": [
-        "bkb",
-        "kpk",
-        "bkb"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
+        "a": [
+            "minecraft:purpur_block"
+        ],
         "b": [
-            "minecraft:end_stone"
+            "minecraft:dragon_breath"
         ],
-        "k": [
-            "minecraft:chorus_fruit"
+        "c": [
+            "minecraft:chorus_flower"
         ],
-        "p": [
+        "d": [
             "minecraft:diamond_hoe"
         ]
     },
@@ -31,12 +34,20 @@
                     "spawn_egg": "minecraft:shulker_spawn_egg",
                     "type": "3",
                     "material": "chorus_fruit",
-                    "time_action": "1200"
+                    "time_action": "1200",
+                    "level_schema": "1"
                 }
             },
             "minecraft:item_name": "§5Chorus Fruit Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
+                "§8✿ FARMING MINION",
+                " ",
+                "§8§oA taste of the End.",
+                " ",
+                "§7Grows: §fChorus Fruit",
+                "§7Stores: §fChorus Fruit",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

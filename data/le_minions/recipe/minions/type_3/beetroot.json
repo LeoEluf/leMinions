@@ -3,19 +3,22 @@
     "group": "minion.beetroot",
     "category": "redstone",
     "pattern": [
-        "bkb",
-        "kpk",
-        "bkb"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:beetroot"
         ],
-        "k": [
-            "minecraft:beetroot_seeds"
+        "b": [
+            "minecraft:bone_block"
         ],
-        "p": [
-            "minecraft:iron_hoe"
+        "c": [
+            "minecraft:red_dye"
+        ],
+        "d": [
+            "minecraft:diamond_hoe"
         ]
     },
     "result": {
@@ -31,12 +34,20 @@
                     "spawn_egg": "minecraft:rabbit_spawn_egg",
                     "type": "3",
                     "material": "beetroot",
-                    "time_action": "300"
+                    "time_action": "300",
+                    "level_schema": "1"
                 }
             },
             "minecraft:item_name": "§bBeetroot Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
+                "§8✿ FARMING MINION",
+                " ",
+                "§8§oRed roots, patient hands.",
+                " ",
+                "§7Grows: §fBeetroot",
+                "§7Stores: §fBeetroot §7and §fSeeds",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

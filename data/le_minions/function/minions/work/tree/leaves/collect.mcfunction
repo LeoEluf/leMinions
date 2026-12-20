@@ -3,6 +3,8 @@
 # Saplings go to the stock as their own product, up to the free space (max_storage - item_count). The stock is
 # changed first (storage/change); only after it succeeds are the same units removed from the item entities.
 # Sticks, apples and the saplings that do not fit stay on the ground as normal drops.
+# Upgrade: saplings are not stored; the item entities stay on the ground as normal drops.
+execute if function le_minions:minions/upgrades/effects/discard_seeds_saplings/active run return 0
 scoreboard players set #leaf_total leMinions.temp 0
 $execute as @e[type=item,tag=leMinions.leaf_drop] if items entity @s contents $(sapling) run function le_minions:minions/work/tree/leaves/count
 execute unless score #leaf_total leMinions.temp matches 1.. run return 0

@@ -1,0 +1,19 @@
+{
+    "values": [
+        "#le_minions:mob_space",
+        "minecraft:water",
+        "minecraft:lava",
+        "minecraft:fire",
+        "minecraft:soul_fire",
+        "minecraft:cobweb",
+        "#minecraft:flowers",
+        "#minecraft:saplings",
+        "#minecraft:crops",
+        "minecraft:torch",
+        "minecraft:wall_torch",
+        "#minecraft:rails",
+        "#minecraft:buttons",
+        "#minecraft:pressure_plates",
+        "#minecraft:all_signs"
+    ]
+}

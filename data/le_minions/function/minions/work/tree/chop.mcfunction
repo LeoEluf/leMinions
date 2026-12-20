@@ -13,4 +13,6 @@ $execute if score #tree_next leMinions.temp matches 0.. positioned ~$(x) ~ ~$(z)
 execute unless score #tree_found leMinions.temp matches 1 run return run function le_minions:minions/work/tree/end_cycle
 
 execute store result storage le_minions:stats tree_args.next int 1 run scoreboard players get #tree_next leMinions.temp
+# Upgrade: cut every log that fits in this one action.
+execute if function le_minions:minions/upgrades/effects/full_tree_cut/active run return run function le_minions:minions/upgrades/effects/full_tree_cut/run with storage le_minions:stats tree_args
 return run function le_minions:minions/work/tree/cut with storage le_minions:stats tree_args

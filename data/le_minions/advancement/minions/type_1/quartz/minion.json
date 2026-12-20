@@ -17,12 +17,25 @@
                         }
                     ]
                 }
-            },
-            "count": 1
+            }
         },
         "title": "First Quartz Minion",
-        "description": "Craft your first quartz minion",
-        "frame": "task",
+        "description": [
+            "",
+            {
+                "text": "Craft your first ",
+                "color": "gray"
+            },
+            {
+                "text": "Quartz",
+                "color": "aqua"
+            },
+            {
+                "text": " Minion",
+                "color": "gray"
+            }
+        ],
+        "frame": "goal",
         "show_toast": true,
         "announce_to_chat": true
     },
@@ -39,5 +52,8 @@
         [
             "craft_minion"
         ]
-    ]
+    ],
+    "rewards": {
+        "function": "le_minions:sound/craft_minion"
+    }
 }

@@ -3,20 +3,22 @@
     "group": "minion.lapis",
     "category": "redstone",
     "pattern": [
-        "bob",
-        "opo",
-        "bob"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:lapis_block"
         ],
-        "o": [
-            "minecraft:lapis_ore",
-            "minecraft:deepslate_lapis_ore"
+        "b": [
+            "minecraft:experience_bottle"
         ],
-        "p": [
-            "minecraft:golden_pickaxe"
+        "c": [
+            "minecraft:enchanting_table"
+        ],
+        "d": [
+            "minecraft:diamond_pickaxe"
         ]
     },
     "result": {
@@ -32,16 +34,20 @@
                     "spawn_egg": "minecraft:squid_spawn_egg",
                     "type": "1",
                     "material": "lapis",
-                    "time_action": "1800"
+                    "time_action": "1800",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aLapis Minion",
+            "minecraft:item_name": "§5Lapis Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oBlue treasure from below.",
+                " ",
+                "§7Mines: §fLapis Ore",
+                "§7Stores: §fLapis Lazuli",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]
@@ -49,4 +55,4 @@
         "count": 1
     },
     "show_notification": true
-}
+}

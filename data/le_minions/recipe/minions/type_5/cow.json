@@ -1,0 +1,59 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.cow",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:leather"
+        ],
+        "b": [
+            "minecraft:hay_block"
+        ],
+        "c": [
+            "minecraft:milk_bucket"
+        ],
+        "d": [
+            "minecraft:diamond_sword"
+        ]
+    },
+    "result": {
+        "id": "minecraft:cow_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:cow_spawn_egg",
+                    "type": "5",
+                    "material": "cow",
+                    "time_action": "600",
+                    "level_schema": "1"
+                }
+            },
+            "minecraft:item_name": "§bCow Minion",
+            "minecraft:lore": [
+                "§8⚔ MOB MINION",
+                " ",
+                "§8§oRaised one at a time.",
+                " ",
+                "§7Hunts: §fCow",
+                "§7Stores: §fRaw Beef §7and §fLeather",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Hit the mob to hunt it early",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

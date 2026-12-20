@@ -1,0 +1,24 @@
+{
+    "criteria": {
+        "material": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:iron_block"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/compactor"
+        ]
+    },
+    "requirements": [
+        [
+            "material"
+        ]
+    ]
+}

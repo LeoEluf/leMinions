@@ -1,6 +1,3 @@
-# Reverse stage order prevents multiple growth stages in one action.
-$execute positioned ~$(x) ~$(y) ~$(z) unless block ~ ~-1 ~ $(soil) run return 0
-$execute if block ~$(x) ~$(y) ~$(z) $(grow3) run return run setblock ~$(x) ~$(y) ~$(z) $(ready)
-$execute if block ~$(x) ~$(y) ~$(z) $(grow2) run return run setblock ~$(x) ~$(y) ~$(z) $(grow3)
-$execute if block ~$(x) ~$(y) ~$(z) $(block) run return run setblock ~$(x) ~$(y) ~$(z) $(grow2)
-return 0
+scoreboard players set #prep leMinions.temp 0
+execute store result score #prep leMinions.temp run function le_minions:minions/work/finish/grow_apply with storage le_minions:stats final_block
+execute if score #prep leMinions.temp matches 1.. run function le_minions:minions/level/effort

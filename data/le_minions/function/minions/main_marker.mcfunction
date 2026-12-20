@@ -25,6 +25,10 @@ execute unless entity @s[tag=leMinions.working] run return 0
 execute if entity @s[tag=leMinions.minion_setup] run function le_minions:minions/while_setup
 
 execute unless score @s leMinions.capacity matches 0..1 run function le_minions:minions/storage/check
+# Hostile mob minions stop in Peaceful, before any work this tick.
+execute if entity @s[tag=leMinions.hostile] run function le_minions:minions/work/hunt/peace_check
+# Mob minions: show or hide the mob (also when off or full, so it is removed). The distance check runs every 8 ticks.
+execute if entity @s[tag=leMinions.hunter] if score @s leMinions.maintenance = #maintenance leMinions.temp run function le_minions:minions/work/hunt/body
 # A turned-off minion (tag leMinions.power_off, ui/action/power/) skips animation, work and export; the timer stays frozen.
 execute if entity @s[tag=!leMinions.power_off] if score @s leMinions.animation matches 1.. run function le_minions:minions/animation/frame
 execute if entity @s[tag=!leMinions.power_off] if score @s leMinions.capacity matches 1 run function le_minions:minions/can_work

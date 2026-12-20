@@ -1,6 +1,6 @@
 tag @a[tag=this_player] remove this_player
-function le_minions:minions/ui/read_input
-execute if data storage le_minions:ui in[0] run return run function le_minions:minions/ui/on_input
+function le_minions:minions/ui/input/read_input
+execute if data storage le_minions:ui in[0] run return run function le_minions:minions/ui/input/on_input
 data remove entity @s data.leMinions.ui.input_ambiguous
 tag @s remove leMinions.ui_ambiguous
 

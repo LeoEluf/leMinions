@@ -3,18 +3,21 @@
     "group": "minion.endstone",
     "category": "redstone",
     "pattern": [
-        "bob",
-        "opo",
-        "bob"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
+        "a": [
+            "minecraft:end_stone_bricks"
+        ],
         "b": [
-            "minecraft:end_stone"
+            "minecraft:dragon_breath"
         ],
-        "o": [
-            "minecraft:chorus_fruit"
+        "c": [
+            "minecraft:purpur_block"
         ],
-        "p": [
+        "d": [
             "minecraft:diamond_pickaxe"
         ]
     },
@@ -31,16 +34,20 @@
                     "spawn_egg": "minecraft:piglin_spawn_egg",
                     "type": "1",
                     "material": "endstone",
-                    "time_action": "300"
+                    "time_action": "300",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aEnd Stone Minion",
+            "minecraft:item_name": "§eEnd Stone Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oFar from home, still working.",
+                " ",
+                "§7Mines: §fEnd Stone",
+                "§7Stores: §fEnd Stone",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]
@@ -48,4 +55,4 @@
         "count": 1
     },
     "show_notification": true
-}
+}

@@ -1,0 +1,54 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:scaffolding"
+        ],
+        "b": [
+            "minecraft:spyglass"
+        ],
+        "c": [
+            "minecraft:ender_eye"
+        ],
+        "d": [
+            "minecraft:beacon"
+        ]
+    },
+    "result": {
+        "id": "minecraft:poisonous_potato",
+        "count": 1,
+        "components": {
+            "minecraft:item_name": "§d✦ Wider Area",
+            "minecraft:lore": [
+                "§8✦ MINION UPGRADE",
+                " ",
+                "§8§oThink bigger.",
+                " ",
+                "§7Work area: §f7×7",
+                "§7Time between actions: §f-5%",
+                "§7Mob minions: §f5 mobs§7, §f-20%",
+                " ",
+                "§a✔ §7Mining, farming and mob",
+                "§7minions. §cNot §7for trees.",
+                " ",
+                "§c! §7Clear the new edge first:",
+                "§7matching blocks are mined.",
+                " ",
+                "§e▶ §7Put in an upgrade slot",
+                " ",
+                "§9§lLEMINIONS"
+            ],
+            "minecraft:item_model": "minecraft:map",
+            "minecraft:custom_data": "{le_minions_upgrade:{id:\"area_7x7\",schema:1}}",
+            "minecraft:enchantment_glint_override": true,
+            "!minecraft:food": {},
+            "!minecraft:consumable": {}
+        }
+    }
+}

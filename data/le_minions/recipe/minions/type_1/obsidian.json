@@ -3,18 +3,21 @@
     "group": "minion.coal",
     "category": "redstone",
     "pattern": [
-        "bob",
-        "opo",
-        "bob"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:obsidian"
         ],
-        "o": [
-            "minecraft:crying_obsidian"
+        "b": [
+            "minecraft:respawn_anchor"
         ],
-        "p": [
+        "c": [
+            "minecraft:end_crystal"
+        ],
+        "d": [
             "minecraft:diamond_pickaxe"
         ]
     },
@@ -31,16 +34,20 @@
                     "spawn_egg": "minecraft:enderman_spawn_egg",
                     "type": "1",
                     "material": "obsidian",
-                    "time_action": "600"
+                    "time_action": "600",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aObsidian Minion",
+            "minecraft:item_name": "§eObsidian Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oSlow work, solid results.",
+                " ",
+                "§7Mines: §fObsidian",
+                "§7Stores: §fObsidian",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

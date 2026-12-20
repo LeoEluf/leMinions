@@ -2,7 +2,8 @@
 function le_minions:minions/stats/get_stats
 $execute store result score #upgrade leMinions.temp run data get entity @s data.leMinions.ui.upgrades.$(slot).storage 1
 scoreboard players operation #max_storage leMinions.temp -= #upgrade leMinions.temp
-execute if score #items leMinions.temp > #max_storage leMinions.temp run tellraw @p[tag=this_player] {text:"Collect stored items before removing this storage upgrade.",color:"red"}
+execute if score #items leMinions.temp > #max_storage leMinions.temp run tellraw @p[tag=this_player] {text:"✖ Collect stored items before removing this upgrade.",color:"red"}
+execute if score #items leMinions.temp > #max_storage leMinions.temp as @p[tag=this_player] at @s run function le_minions:sound/deny
 execute if score #items leMinions.temp > #max_storage leMinions.temp run return fail
 
 scoreboard players set #delivery_result leMinions.temp 0
@@ -12,5 +13,5 @@ execute store result entity @s data.leMinions.max_storage int 1 run scoreboard p
 scoreboard players reset @s leMinions.capacity
 $data remove entity @s data.leMinions.ui.upgrades.$(slot)
 tag @s add leMinions.ui_dirty
-execute as @a[tag=this_player] at @s run playsound minecraft:block.note_block.pling master @s ~ ~ ~ 1 1 1
+execute as @a[tag=this_player] at @s run function le_minions:sound/upgrade_remove
 return 1

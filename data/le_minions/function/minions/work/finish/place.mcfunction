@@ -3,3 +3,4 @@ $execute if data entity @s data.leMinions{type:"2"} positioned ~$(x) ~$(y) ~$(z)
 $execute store success score #block_changed leMinions.temp run setblock ~$(x) ~$(y) ~$(z) $(block)
 execute unless score #block_changed leMinions.temp matches 1 run return fail
 $data modify entity @s data.leMinions.last_work set value {x:$(x),z:$(z)}
+function le_minions:minions/level/effort

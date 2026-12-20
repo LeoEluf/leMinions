@@ -1,0 +1,60 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.spider",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:cobweb"
+        ],
+        "b": [
+            "minecraft:fermented_spider_eye"
+        ],
+        "c": [
+            "minecraft:string"
+        ],
+        "d": [
+            "minecraft:diamond_sword"
+        ]
+    },
+    "result": {
+        "id": "minecraft:spider_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:spider_spawn_egg",
+                    "type": "5",
+                    "material": "spider",
+                    "time_action": "700",
+                    "level_schema": "1"
+                }
+            },
+            "minecraft:item_name": "§bSpider Minion",
+            "minecraft:lore": [
+                "§8⚔ MOB MINION",
+                " ",
+                "§8§oEight legs in the dark.",
+                " ",
+                "§7Hunts: §fSpider",
+                "§7Stores: §fString §7and §fSpider Eyes",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Hit the mobs to hunt them early",
+                "§c‖ §7Pauses in Peaceful",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

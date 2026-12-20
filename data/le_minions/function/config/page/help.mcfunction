@@ -16,4 +16,4 @@ tellraw @s ["   ",{"text": "📃 Datapack Page on PlanetMinecraft", "color": "#C
 #home
 tellraw @s ["\n   ", {"text": "Home ☜","color": "#FF7F50", "hover_event":{"action":"show_text", "value":"§eClick to open"}, "click_event": {"action": "run_command", "command": "/trigger leMinions.config set 1"}},"\n"]
 
-playsound block.note_block.hat
+function le_minions:sound/menu_page

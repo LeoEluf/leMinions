@@ -1,0 +1,60 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.zombie",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:rotten_flesh"
+        ],
+        "b": [
+            "minecraft:golden_apple"
+        ],
+        "c": [
+            "minecraft:iron_block"
+        ],
+        "d": [
+            "minecraft:diamond_sword"
+        ]
+    },
+    "result": {
+        "id": "minecraft:zombie_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:zombie_spawn_egg",
+                    "type": "5",
+                    "material": "zombie",
+                    "time_action": "500",
+                    "level_schema": "1"
+                }
+            },
+            "minecraft:item_name": "§bZombie Minion",
+            "minecraft:lore": [
+                "§8⚔ MOB MINION",
+                " ",
+                "§8§oThey keep coming back.",
+                " ",
+                "§7Hunts: §fZombie",
+                "§7Stores: §fRotten Flesh",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Hit the mobs to hunt them early",
+                "§c‖ §7Pauses in Peaceful",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

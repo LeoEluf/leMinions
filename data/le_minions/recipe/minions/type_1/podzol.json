@@ -3,19 +3,22 @@
     "group": "minion.podzol",
     "category": "redstone",
     "pattern": [
-        "bkb",
-        "kpk",
-        "bkb"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:podzol"
         ],
-        "k": [
-            "minecraft:spruce_sapling"
+        "b": [
+            "minecraft:composter"
         ],
-        "p": [
-            "minecraft:stone_shovel"
+        "c": [
+            "minecraft:spruce_log"
+        ],
+        "d": [
+            "minecraft:diamond_shovel"
         ]
     },
     "result": {
@@ -31,16 +34,20 @@
                     "spawn_egg": "minecraft:fox_spawn_egg",
                     "type": "1",
                     "material": "podzol",
-                    "time_action": "600"
+                    "time_action": "600",
+                    "level_schema": "1"
                 }
             },
             "minecraft:item_name": "§2Podzol Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oSoil of the old taiga.",
+                " ",
+                "§7Mines: §fPodzol",
+                "§7Stores: §fPodzol",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

@@ -5,6 +5,6 @@ tag @s add leMinions.power_off
 function le_minions:minions/animation/reset
 function le_minions:minions/animation/idle
 function le_minions:minions/ui/action/power/off_display
-execute as @a[tag=this_player,limit=1] at @s run playsound minecraft:block.note_block.bass master @s ~ ~ ~ 1 0.8 1
+execute as @p[tag=this_player] at @s run function le_minions:sound/toggle_off
 tag @s add leMinions.ui_dirty
 return 1

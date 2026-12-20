@@ -3,16 +3,22 @@
     "group": "minion.carrot",
     "category": "redstone",
     "pattern": [
-        "bbb",
-        "bpb",
-        "bbb"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
-            "minecraft:carrot"
+        "a": [
+            "minecraft:golden_carrot"
         ],
-        "p": [
-            "minecraft:iron_hoe"
+        "b": [
+            "minecraft:bone_block"
+        ],
+        "c": [
+            "minecraft:water_bucket"
+        ],
+        "d": [
+            "minecraft:diamond_hoe"
         ]
     },
     "result": {
@@ -28,12 +34,20 @@
                     "spawn_egg": "minecraft:rabbit_spawn_egg",
                     "type": "3",
                     "material": "carrot",
-                    "time_action": "300"
+                    "time_action": "300",
+                    "level_schema": "1"
                 }
             },
             "minecraft:item_name": "§bCarrot Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
+                "§8✿ FARMING MINION",
+                " ",
+                "§8§oOrange rows, one by one.",
+                " ",
+                "§7Grows: §fCarrot",
+                "§7Stores: §fCarrot",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

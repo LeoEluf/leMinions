@@ -8,4 +8,4 @@ data modify storage le_minions:stats tree_args.log set from entity @s data.leMin
 data modify storage le_minions:stats tree_args.log_test set from entity @s data.leMinions.stats.log_test
 data modify storage le_minions:stats tree_args.leaves set from entity @s data.leMinions.stats.leaves
 tag @s add leMinions.ui_dirty
-return run function le_minions:minions/work/tree/plant
+return run function le_minions:minions/work/tree/planting/plant

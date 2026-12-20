@@ -1,0 +1,24 @@
+{
+    "criteria": {
+        "material": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:blaze_rod"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/smelter"
+        ]
+    },
+    "requirements": [
+        [
+            "material"
+        ]
+    ]
+}

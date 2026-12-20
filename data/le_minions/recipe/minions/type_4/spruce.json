@@ -3,19 +3,22 @@
     "group": "minion.spruce",
     "category": "redstone",
     "pattern": [
-        "lsl",
-        "sas",
-        "lsl"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "l": [
-            "minecraft:spruce_log"
+        "a": [
+            "minecraft:stripped_spruce_log"
         ],
-        "s": [
+        "b": [
             "minecraft:spruce_sapling"
         ],
-        "a": [
-            "minecraft:iron_axe"
+        "c": [
+            "minecraft:bone_block"
+        ],
+        "d": [
+            "minecraft:diamond_axe"
         ]
     },
     "result": {
@@ -31,13 +34,21 @@
                     "spawn_egg": "minecraft:wolf_spawn_egg",
                     "type": "4",
                     "material": "spruce",
-                    "time_action": "200"
+                    "time_action": "200",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aSpruce Minion",
+            "minecraft:item_name": "§bSpruce Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
-                "§7It grows and chops a small spruce tree on the side chosen in its menu.",
+                "§8♣ TREE MINION",
+                " ",
+                "§8§oBorn in the cold.",
+                " ",
+                "§7Grows: §fa small Spruce tree",
+                "§7Stores: §fSpruce Logs §7and §fSaplings",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Pick the tree side in its menu",
                 " ",
                 "§9§lLEMINIONS"
             ]

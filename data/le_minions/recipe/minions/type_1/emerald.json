@@ -3,19 +3,21 @@
     "group": "minion.emerald",
     "category": "redstone",
     "pattern": [
-        "bob",
-        "opo",
-        "bob"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:emerald_block"
         ],
-        "o": [
-            "minecraft:emerald_ore",
-            "minecraft:deepslate_emerald_ore"
+        "b": [
+            "minecraft:totem_of_undying"
         ],
-        "p": [
+        "c": [
+            "minecraft:bell"
+        ],
+        "d": [
             "minecraft:diamond_pickaxe"
         ]
     },
@@ -32,16 +34,20 @@
                     "spawn_egg": "minecraft:slime_spawn_egg",
                     "type": "1",
                     "material": "emerald",
-                    "time_action": "6000"
+                    "time_action": "6000",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aEmerald Minion",
+            "minecraft:item_name": "§6Emerald Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oRare, green and precious.",
+                " ",
+                "§7Mines: §fEmerald Ore",
+                "§7Stores: §fEmerald",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]
@@ -49,4 +55,4 @@
         "count": 1
     },
     "show_notification": true
-}
+}

@@ -3,20 +3,22 @@
     "group": "minion.copper",
     "category": "redstone",
     "pattern": [
-        "bob",
-        "opo",
-        "bob"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:copper_block"
         ],
-        "o": [
-            "minecraft:copper_ore",
-            "minecraft:deepslate_copper_ore"
+        "b": [
+            "minecraft:lightning_rod"
         ],
-        "p": [
-            "minecraft:iron_pickaxe"
+        "c": [
+            "minecraft:observer"
+        ],
+        "d": [
+            "minecraft:diamond_pickaxe"
         ]
     },
     "result": {
@@ -32,16 +34,20 @@
                     "spawn_egg": "minecraft:frog_spawn_egg",
                     "type": "1",
                     "material": "copper",
-                    "time_action": "900"
+                    "time_action": "900",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aCopper Minion",
+            "minecraft:item_name": "§eCopper Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oIt turns green with patience.",
+                " ",
+                "§7Mines: §fCopper Ore",
+                "§7Stores: §fRaw Copper",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

@@ -1,0 +1,1 @@
+$data modify storage le_minions:ui mask[{Slot:$(pos)b}] set value {Slot:$(pos)b,id:"minecraft:stick",components:{"minecraft:custom_data":{leMinions:{empty:1b}},"minecraft:item_model":"minecraft:lime_stained_glass_pane","minecraft:item_name":"§a＋ Empty Upgrade Slot","minecraft:lore":["§e▶ §7Click: place an upgrade"]}}

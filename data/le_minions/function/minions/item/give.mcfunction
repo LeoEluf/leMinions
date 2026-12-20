@@ -1,3 +1,4 @@
+data remove storage le_minions:stats egg_progress
 $function le_minions:minions/item/create {spawn_egg: "$(spawn_egg)", "type":"$(type)", "material": "$(material)", "time_action": "$(time_action)"}
 
 execute in overworld run loot give @s mine 99999 -64 99999 stick[minecraft:custom_data={drop_contents:1}]

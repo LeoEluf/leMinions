@@ -1,1 +1,1 @@
-return run function le_minions:minions/ui/return_unclaimed
+return run function le_minions:minions/ui/input/return_unclaimed

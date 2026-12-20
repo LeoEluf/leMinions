@@ -3,19 +3,22 @@
     "group": "minion.tuff",
     "category": "redstone",
     "pattern": [
-        "bkb",
-        "kpk",
-        "bkb"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:tuff"
         ],
-        "k": [
-            "minecraft:cobblestone"
+        "b": [
+            "minecraft:copper_bulb"
         ],
-        "p": [
-            "minecraft:stone_pickaxe"
+        "c": [
+            "minecraft:chiseled_tuff"
+        ],
+        "d": [
+            "minecraft:diamond_pickaxe"
         ]
     },
     "result": {
@@ -31,16 +34,20 @@
                     "spawn_egg": "minecraft:silverfish_spawn_egg",
                     "type": "1",
                     "material": "tuff",
-                    "time_action": "400"
+                    "time_action": "400",
+                    "level_schema": "1"
                 }
             },
             "minecraft:item_name": "§2Tuff Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oOld ash, new stone.",
+                " ",
+                "§7Mines: §fTuff",
+                "§7Stores: §fTuff",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

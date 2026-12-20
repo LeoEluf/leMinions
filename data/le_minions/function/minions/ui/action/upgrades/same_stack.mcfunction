@@ -1,10 +1,10 @@
-# Executor: minion marker, positioned at the barrel. Argument: slot.
+# Executor: minion marker, positioned at the barrel. Arguments: slot (upgrade key), pos (barrel slot).
 # Returns 1 when the stack placed in that slot is the same item as the installed upgrade: same id and same
 # components (name, enchantments, custom data...). Count and Slot are ignored. A legacy upgrade without a
 # saved stack is compared as a plain item with that id (a renamed copy counts as different).
 data remove storage le_minions:ui same_cmp
 scoreboard players set #same_diff leMinions.temp 0
-$data modify storage le_minions:ui same_cmp.new set from block ~ ~ ~ Items[{Slot:$(slot)b}]
+$data modify storage le_minions:ui same_cmp.new set from block ~ ~ ~ Items[{Slot:$(pos)b}]
 $execute if data entity @s data.leMinions.ui.upgrades.$(slot).stack run data modify storage le_minions:ui same_cmp.old set from entity @s data.leMinions.ui.upgrades.$(slot).stack
 $execute unless data entity @s data.leMinions.ui.upgrades.$(slot).stack run data modify storage le_minions:ui same_cmp.old.id set from entity @s data.leMinions.ui.upgrades.$(slot).id
 $execute unless data entity @s data.leMinions.ui.upgrades.$(slot).stack if data entity @s data.leMinions.ui.upgrades.$(slot).shulker_box_id run data modify storage le_minions:ui same_cmp.old.id set from entity @s data.leMinions.ui.upgrades.$(slot).shulker_box_id

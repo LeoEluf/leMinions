@@ -3,19 +3,22 @@
     "group": "minion.wheat",
     "category": "redstone",
     "pattern": [
-        "bkb",
-        "kpk",
-        "bkb"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
+        "a": [
+            "minecraft:hay_block"
+        ],
         "b": [
-            "minecraft:wheat"
+            "minecraft:bone_block"
         ],
-        "k": [
-            "minecraft:wheat_seeds"
+        "c": [
+            "minecraft:water_bucket"
         ],
-        "p": [
-            "minecraft:iron_hoe"
+        "d": [
+            "minecraft:diamond_hoe"
         ]
     },
     "result": {
@@ -31,12 +34,20 @@
                     "spawn_egg": "minecraft:ocelot_spawn_egg",
                     "type": "3",
                     "material": "wheat",
-                    "time_action": "300"
+                    "time_action": "300",
+                    "level_schema": "1"
                 }
             },
             "minecraft:item_name": "§bWheat Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
+                "§8✿ FARMING MINION",
+                " ",
+                "§8§oSows, waits and reaps.",
+                " ",
+                "§7Grows: §fWheat",
+                "§7Stores: §fWheat §7and §fSeeds",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

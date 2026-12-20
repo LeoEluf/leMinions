@@ -3,19 +3,22 @@
     "group": "minion.nether_wart",
     "category": "redstone",
     "pattern": [
-        "bkb",
-        "kpk",
-        "bkb"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:nether_wart_block"
         ],
-        "k": [
-            "minecraft:nether_wart"
+        "b": [
+            "minecraft:brewing_stand"
         ],
-        "p": [
-            "minecraft:iron_hoe"
+        "c": [
+            "minecraft:soul_sand"
+        ],
+        "d": [
+            "minecraft:diamond_hoe"
         ]
     },
     "result": {
@@ -31,12 +34,20 @@
                     "spawn_egg": "minecraft:blaze_spawn_egg",
                     "type": "3",
                     "material": "nether_wart",
-                    "time_action": "450"
+                    "time_action": "450",
+                    "level_schema": "1"
                 }
             },
             "minecraft:item_name": "§2Nether Wart Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
+                "§8✿ FARMING MINION",
+                " ",
+                "§8§oAlchemy starts here.",
+                " ",
+                "§7Grows: §fNether Wart",
+                "§7Stores: §fNether Wart",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]

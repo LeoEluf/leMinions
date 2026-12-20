@@ -1,0 +1,2 @@
+# Arguments: n (hidden types), id and take (first hidden type, taken by a click).
+$data modify storage le_minions:ui mask[{Slot:17b}] set value {Slot:17b,id:"minecraft:stick",count:$(n),components:{"minecraft:item_model":"minecraft:paper","minecraft:item_name":"§e+$(n) more","minecraft:lore":[],"minecraft:custom_data":{leMinions:{cmd:'function le_minions:minions/ui/action/take_item {item:"$(id)",count:$(take)}'}}}}

@@ -3,20 +3,22 @@
     "group": "minion.redstone",
     "category": "redstone",
     "pattern": [
-        "bob",
-        "opo",
-        "bob"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "b": [
+        "a": [
             "minecraft:redstone_block"
         ],
-        "o": [
-            "minecraft:redstone_ore",
-            "minecraft:deepslate_redstone_ore"
+        "b": [
+            "minecraft:observer"
         ],
-        "p": [
-            "minecraft:iron_pickaxe"
+        "c": [
+            "minecraft:piston"
+        ],
+        "d": [
+            "minecraft:diamond_pickaxe"
         ]
     },
     "result": {
@@ -32,16 +34,20 @@
                     "spawn_egg": "minecraft:spider_spawn_egg",
                     "type": "1",
                     "material": "redstone",
-                    "time_action": "1500"
+                    "time_action": "1500",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aRedstone Minion",
+            "minecraft:item_name": "§eRedstone Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§8⛏ MINING MINION",
+                " ",
+                "§8§oSparks in the dust.",
+                " ",
+                "§7Mines: §fRedstone Ore",
+                "§7Stores: §fRedstone",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
                 " ",
                 "§9§lLEMINIONS"
             ]
@@ -49,4 +55,4 @@
         "count": 1
     },
     "show_notification": true
-}
+}

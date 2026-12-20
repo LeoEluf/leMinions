@@ -1,0 +1,32 @@
+{
+    "parent": "le_minions:progress/root",
+    "display": {
+        "icon": {
+            "id": "minecraft:oak_sapling"
+        },
+        "title": "Private Orchard",
+        "description": [
+            "",
+            {
+                "text": "Set a tree minion to ",
+                "color": "gray"
+            },
+            {
+                "text": "All positions",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
+                "color": "gray"
+            }
+        ],
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "done": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

@@ -3,19 +3,22 @@
     "group": "minion.oak",
     "category": "redstone",
     "pattern": [
-        "lsl",
-        "sas",
-        "lsl"
+        "aba",
+        "cdc",
+        "aba"
     ],
     "key": {
-        "l": [
-            "minecraft:oak_log"
+        "a": [
+            "minecraft:stripped_oak_log"
         ],
-        "s": [
+        "b": [
             "minecraft:oak_sapling"
         ],
-        "a": [
-            "minecraft:iron_axe"
+        "c": [
+            "minecraft:bone_block"
+        ],
+        "d": [
+            "minecraft:diamond_axe"
         ]
     },
     "result": {
@@ -31,13 +34,21 @@
                     "spawn_egg": "minecraft:turtle_spawn_egg",
                     "type": "4",
                     "material": "oak",
-                    "time_action": "200"
+                    "time_action": "200",
+                    "level_schema": "1"
                 }
             },
-            "minecraft:item_name": "§aOak Minion",
+            "minecraft:item_name": "§bOak Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
-                "§7It grows and chops a small oak tree on the side chosen in its menu.",
+                "§8♣ TREE MINION",
+                " ",
+                "§8§oOne tree at a time.",
+                " ",
+                "§7Grows: §fa small Oak tree",
+                "§7Stores: §fOak Logs §7and §fSaplings",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                "§e▶ §7Pick the tree side in its menu",
                 " ",
                 "§9§lLEMINIONS"
             ]
