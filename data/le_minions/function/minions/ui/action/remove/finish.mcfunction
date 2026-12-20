@@ -34,6 +34,7 @@ data remove storage le_minions:stats pickup_egg
 # Egg, stock and upgrades are all back.
 function le_minions:progress/actor {adv:"back_in_bag"}
 
+function le_minions:panel/reg/leave
 # Mob minions: the mob and its hit box go too.
 execute if entity @s[tag=leMinions.hunter] run function le_minions:minions/work/hunt/despawn
 scoreboard players operation #minion_id leMinions.temp = @s leMinions.id

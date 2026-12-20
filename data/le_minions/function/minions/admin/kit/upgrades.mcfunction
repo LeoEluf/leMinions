@@ -39,6 +39,14 @@ data modify storage le_minions:stats admin_kit.box append value {slot:16}
 data modify storage le_minions:stats admin_kit.box[-1].item set from storage le_minions:stats admin.upg[16].item
 data modify storage le_minions:stats admin_kit.box append value {slot:17}
 data modify storage le_minions:stats admin_kit.box[-1].item set from storage le_minions:stats admin.upg[17].item
+data modify storage le_minions:stats admin_kit.box append value {slot:18}
+data modify storage le_minions:stats admin_kit.box[-1].item set from storage le_minions:stats admin.upg[19].item
+data modify storage le_minions:stats admin_kit.box append value {slot:19}
+data modify storage le_minions:stats admin_kit.box[-1].item set from storage le_minions:stats admin.upg[20].item
+data modify storage le_minions:stats admin_kit.box append value {slot:20}
+data modify storage le_minions:stats admin_kit.box[-1].item set from storage le_minions:stats admin.upg[21].item
+data modify storage le_minions:stats admin_kit.box append value {slot:21}
+data modify storage le_minions:stats admin_kit.box[-1].item set from storage le_minions:stats admin.upg[22].item
 function le_minions:minions/admin/kit/flush
 data modify storage le_minions:stats transfer_item set value {id:"minecraft:shulker_box",count:1,components:{"minecraft:custom_data":{le_minions_admin_kit:"loose"}}}
 function le_minions:minions/admin/deliver

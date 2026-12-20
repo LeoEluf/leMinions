@@ -1,0 +1,50 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:bricks"
+        ],
+        "b": [
+            "minecraft:smoker"
+        ],
+        "c": [
+            "minecraft:campfire"
+        ],
+        "d": [
+            "minecraft:flint_and_steel"
+        ]
+    },
+    "result": {
+        "id": "minecraft:poisonous_potato",
+        "count": 1,
+        "components": {
+            "minecraft:item_name": "§d✦ Kitchen",
+            "minecraft:lore": [
+                "§8✦ MINION UPGRADE",
+                " ",
+                "§8§oServed warm.",
+                " ",
+                "§7New raw meat is stored",
+                "§7cooked. Stored items stay.",
+                " ",
+                "§a✔ §7Cow, Sheep, Pig, Chicken",
+                "§7and Rabbit minions",
+                " ",
+                "§e▶ §7Put in an upgrade slot",
+                " ",
+                "§9§lLEMINIONS"
+            ],
+            "minecraft:item_model": "minecraft:smoker",
+            "minecraft:custom_data": "{le_minions_upgrade:{id:\"cooking\",schema:1}}",
+            "minecraft:enchantment_glint_override": true,
+            "!minecraft:food": {},
+            "!minecraft:consumable": {}
+        }
+    }
+}

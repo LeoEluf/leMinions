@@ -21,8 +21,8 @@ scoreboard players add #h_mid leMinions.temp 10
 scoreboard players operation #h_mid leMinions.temp /= #20 leMinions.temp
 scoreboard players add #h_final leMinions.temp 10
 scoreboard players operation #h_final leMinions.temp /= #20 leMinions.temp
-# Without the area upgrade the only modifier is fuel.
-execute unless data entity @s data.leMinions.area.time_pct run scoreboard players operation #h_mid leMinions.temp = #h_final leMinions.temp
+# Without an area or More Mobs upgrade the only modifier is fuel.
+execute unless data entity @s data.leMinions.area.time_pct unless function le_minions:minions/upgrades/effects/more_mobs/active run scoreboard players operation #h_mid leMinions.temp = #h_final leMinions.temp
 scoreboard players operation #h_fuel leMinions.temp = #h_base leMinions.temp
 scoreboard players operation #h_fuel leMinions.temp -= #h_mid leMinions.temp
 scoreboard players operation #h_area leMinions.temp = #h_mid leMinions.temp

@@ -1,0 +1,1 @@
+$data modify storage le_minions:ui mask[{Slot:$(slot)b}] set value {Slot:$(slot)b,id:"minecraft:stick",count:1,components:{"minecraft:custom_data":{leMinions:{cmd:'function le_minions:minions/ui/pantry/cycle {slot:"$(slot)",shown:""}'}},"minecraft:item_model":"minecraft:item_frame","minecraft:item_name":"§8Empty Product Slot","minecraft:lore":['§e▶ §7Click: pin a product']}}

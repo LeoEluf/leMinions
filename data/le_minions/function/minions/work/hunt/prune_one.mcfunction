@@ -1,3 +1,5 @@
+# Rolled loot waiting for room is never thrown away.
+$execute if data entity @s data.leMinions.hunt.mobs[{n:$(n)}].loot run return 0
 $scoreboard players set #hunt_x leMinions.temp $(x)
 $scoreboard players set #hunt_z leMinions.temp $(z)
 $execute unless score #hunt_x leMinions.temp >= #area_min leMinions.temp run return run function le_minions:minions/work/hunt/drop {n:$(n)}

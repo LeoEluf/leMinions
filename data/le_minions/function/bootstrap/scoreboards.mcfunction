@@ -19,6 +19,8 @@ scoreboard objectives add leMinions.reach dummy
 # Unused since the mobs have health.
 scoreboard objectives remove leMinions.hunt_hits
 scoreboard objectives add leMinions.hunt_n dummy
+# Per player: game time of the last accepted hit on a minion mob (cooldown).
+scoreboard objectives add leMinions.hit_last dummy
 scoreboard objectives add leMinions.peace_seen dummy
 scoreboard objectives add leMinions.holo dummy
 scoreboard objectives add leMinions.holo_view dummy
@@ -44,8 +46,11 @@ scoreboard players set #2 leMinions.temp 2
 scoreboard players set #event_chance leMinions.temp 100
 scoreboard players set #-1 leMinions.temp -1
 
+# Minimum ticks between accepted hits of one player on minion mobs (10 = 0.5 s; 0 turns the cooldown off).
+scoreboard players set #hit_cooldown leMinions.temp 10
+
 # Raise when a release adds a marker migration. Markers whose cached revision differs rerun minions/schema_gate.
-scoreboard players set #schema_rev leMinions.temp 15
+scoreboard players set #schema_rev leMinions.temp 18
 
 execute unless score #peace_epoch leMinions.temp matches -2147483648..2147483647 run scoreboard players set #peace_epoch leMinions.temp 0
 
@@ -55,3 +60,33 @@ execute unless score .sound leMinions.config matches -2147483648..2147483647 run
 execute unless score .animation leMinions.config matches -2147483648..2147483647 run scoreboard players set .animation leMinions.config 1
 execute unless score .rotation leMinions.config matches -2147483648..2147483647 run scoreboard players set .rotation leMinions.config 1
 execute unless score .text_display leMinions.config matches -2147483648..2147483647 run scoreboard players set .text_display leMinions.config 1
+
+# Panel: personal view state, alert queue, locate and per-marker sync.
+scoreboard objectives add leMinions.panel_rev dummy
+scoreboard objectives add leMinions.xstate dummy
+scoreboard objectives add leMinions.f_state dummy
+scoreboard objectives add leMinions.f_fam dummy
+scoreboard objectives add leMinions.f_page dummy
+scoreboard objectives add leMinions.pend dummy
+scoreboard objectives add leMinions.token dummy
+scoreboard objectives add leMinions.locate dummy
+scoreboard objectives add leMinions.loc_ticks dummy
+scoreboard objectives add leMinions.al_full dummy
+scoreboard objectives add leMinions.al_blk dummy
+scoreboard objectives add leMinions.al_exp dummy
+scoreboard objectives add leMinions.al_ev dummy
+scoreboard objectives add leMinions.al_next dummy
+# Panel: world options and pauses (kept across reloads).
+execute unless score .mob_detail leMinions.config matches -2147483648..2147483647 run scoreboard players set .mob_detail leMinions.config 1
+execute unless score .mob_dist leMinions.config matches -2147483648..2147483647 run scoreboard players set .mob_dist leMinions.config 1
+execute unless score .pause_all leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_all leMinions.config 0
+execute unless score .pause_f1 leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_f1 leMinions.config 0
+execute unless score .pause_f2 leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_f2 leMinions.config 0
+execute unless score .pause_f3 leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_f3 leMinions.config 0
+execute unless score .pause_f4 leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_f4 leMinions.config 0
+execute unless score .pause_f5 leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_f5 leMinions.config 0
+execute unless score .pause_hostile leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_hostile leMinions.config 0
+execute unless score .export_pause leMinions.config matches -2147483648..2147483647 run scoreboard players set .export_pause leMinions.config 0
+execute unless score .has_manager leMinions.config matches -2147483648..2147483647 run scoreboard players set .has_manager leMinions.config 0
+execute unless score .panel_rev leMinions.config matches -2147483648..2147483647 run scoreboard players set .panel_rev leMinions.config 1
+execute unless score #token leMinions.config matches -2147483648..2147483647 run scoreboard players set #token leMinions.config 0

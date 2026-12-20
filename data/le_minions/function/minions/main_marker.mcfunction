@@ -7,6 +7,10 @@ tag @s remove leMinions.player_near
 # Schema, legacy stock and flag mirrors are cached until #schema_rev changes (minions/schema_gate).
 execute unless score @s leMinions.schema_rev = #schema_rev leMinions.temp unless function le_minions:minions/schema_gate run return fail
 execute if entity @s[tag=leMinions.removing] run return run function le_minions:minions/ui/action/remove/finish
+# Panel: world pauses and visual options reach this minion when its revision differs (also after being unloaded).
+execute unless score @s leMinions.panel_rev = .panel_rev leMinions.config if score @s leMinions.maintenance = #maintenance leMinions.temp run function le_minions:panel/sync
+execute if entity @s[tag=leMinions.reg_dirty] if score @s leMinions.maintenance = #maintenance leMinions.temp run function le_minions:panel/reg/upsert
+execute if entity @s[tag=leMinions.located] run function le_minions:panel/locate/tick
 
 # Barrel protection also gives migration and UI refreshes a valid container.
 execute unless block ~ ~-1 ~ barrel[facing=up] run function le_minions:minions/barrel
@@ -34,7 +38,7 @@ execute if entity @s[tag=!leMinions.power_off] if score @s leMinions.animation m
 execute if entity @s[tag=!leMinions.power_off] if score @s leMinions.capacity matches 1 run function le_minions:minions/can_work
 
 # Each exporting minion uses its own maintenance phase, so exports spread across eight ticks.
-execute if entity @s[tag=leMinions.export,tag=!leMinions.power_off] if score @s leMinions.maintenance = #maintenance leMinions.temp positioned ~ ~-2 ~ run function le_minions:minions/storage/export/start
+execute if entity @s[tag=leMinions.export,tag=!leMinions.power_off] unless score .export_pause leMinions.config matches 1 if score @s leMinions.maintenance = #maintenance leMinions.temp positioned ~ ~-2 ~ run function le_minions:minions/storage/export/start
 
 # Rebuild the menu only while a player can reach it; the dirty tag waits otherwise.
 execute if score #nearby leMinions.temp matches 1 if entity @s[tag=leMinions.ui_dirty] positioned ~ ~-1 ~ run function le_minions:minions/ui/refresh

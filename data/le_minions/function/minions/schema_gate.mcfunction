@@ -18,11 +18,13 @@ tag @s remove leMinions.export
 execute if data entity @s data.leMinions{export_stock:1b} run tag @s add leMinions.export
 tag @s remove leMinions.power_off
 execute if data entity @s data.leMinions{power_off:1b} run tag @s add leMinions.power_off
+execute if entity @s[tag=leMinions.bulk_off] run tag @s add leMinions.power_off
 tag @s remove leMinions.ui_ambiguous
 execute if data entity @s data.leMinions.ui.input_ambiguous run tag @s add leMinions.ui_ambiguous
 # Rev 9: upgrades installed before the visual redesign get the new name and lore.
 function le_minions:minions/upgrades/item/refresh {slot:"19"}
 function le_minions:minions/upgrades/item/refresh {slot:"20"}
+execute if function le_minions:minions/upgrades/effects/more_mobs/active run function le_minions:minions/work/area/retime
 # Rebuild the menu once per schema revision, so new buttons (slot 5 power, rev 3; new layout, rev 12) reach menus built earlier.
 tag @s add leMinions.ui_dirty
 execute unless data entity @s data.leMinions.ui{page:"root"} positioned ~ ~-1 ~ run function le_minions:minions/check_player/is_far
@@ -35,6 +37,8 @@ execute if entity @s[tag=leMinions.hunter] unless data entity @s data.leMinions.
 execute if entity @s[tag=leMinions.hunter] at @s run function le_minions:minions/work/hunt/refresh
 # Rev 15: the Snow minion got its own head; only the texture changes.
 execute if data entity @s data.leMinions{type:"1",material:"snow"} run function le_minions:minions/head_refresh
+# Rev 18: work sounds copied into the marker gain the personal mute filter.
+execute unless entity @s[tag=leMinions.hunter] run function le_minions:panel/migrate_sounds with entity @s data.leMinions
 tag @s remove leMinions.migration_pending
 scoreboard players operation @s leMinions.schema_rev = #schema_rev leMinions.temp
 return 1

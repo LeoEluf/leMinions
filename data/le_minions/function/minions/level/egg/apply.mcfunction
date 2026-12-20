@@ -7,4 +7,6 @@ scoreboard players set #egg_xp leMinions.temp 0
 execute store result score #egg_xp leMinions.temp run data get storage le_minions:stats egg_progress.xp
 # No progress: identical to a crafted egg, so new eggs stack.
 execute if score #egg_xp leMinions.temp matches 1.. run function le_minions:minions/level/egg/progress
+# Pantry pins go back with the egg and return to the marker on install.
+execute if data storage le_minions:stats egg_progress.pantry in overworld run data modify block 99999 -64 99999 Items[0].components."minecraft:entity_data".data.pantry set from storage le_minions:stats egg_progress.pantry
 data remove storage le_minions:stats egg_progress

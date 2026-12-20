@@ -8,6 +8,8 @@ scoreboard players operation @e[tag=leMinions.hunt_new,distance=..1] leMinions.i
 $scoreboard players set @e[tag=leMinions.hunt_new,distance=..1] leMinions.hunt_n $(n)
 tag @e[type=!minecraft:interaction,tag=leMinions.hunt_new,distance=..1] add leMinions.hunt_named
 function le_minions:minions/work/hunt/label with storage le_minions:stats hunt_a
+# Minimal details: no name tag; the hit shows the health in the actionbar.
+execute if score .mob_detail leMinions.config matches -1 run data merge entity @e[type=!minecraft:interaction,tag=leMinions.hunt_named,distance=..1,limit=1] {CustomNameVisible:0b}
 tag @e[tag=leMinions.hunt_named,distance=..1] remove leMinions.hunt_named
-$execute if score .sound leMinions.config matches 1 run playsound $(spawn_sound) neutral @a[distance=..20] ~ ~ ~ 0.6 1
+$playsound $(spawn_sound) neutral @a[distance=..20,tag=!leMinions.mobs_off,tag=!leMinions.mobs_discreet] ~ ~ ~ 0.6 1
 tag @e[tag=leMinions.hunt_new,distance=..1] remove leMinions.hunt_new

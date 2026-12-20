@@ -1,3 +1,3 @@
-function le_minions:config/page/get
+function le_minions:panel/dispatch
 
 scoreboard players reset @s leMinions.config

@@ -4,6 +4,8 @@ $execute store result score #delivery_result leMinions.temp run function le_mini
 execute unless score #delivery_result leMinions.temp matches 1.. run return fail
 $data remove entity @s data.leMinions.ui.upgrades.$(slot)
 function le_minions:minions/work/area/sync
+execute if data entity @s data.leMinions{type:"5"} if data entity @s data.leMinions.hunt{v:2} run function le_minions:minions/work/hunt/retrim
+execute unless function le_minions:minions/upgrades/effects/pantry/active run data remove entity @s data.leMinions.ui.pantry_edit
 scoreboard players reset @s leMinions.capacity
 tag @s add leMinions.ui_dirty
 execute as @a[tag=this_player,limit=1] at @s run function le_minions:sound/upgrade_remove

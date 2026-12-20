@@ -1,0 +1,51 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:bone_block"
+        ],
+        "b": [
+            "minecraft:experience_bottle"
+        ],
+        "c": [
+            "minecraft:gold_block"
+        ],
+        "d": [
+            "minecraft:diamond_sword"
+        ]
+    },
+    "result": {
+        "id": "minecraft:poisonous_potato",
+        "count": 1,
+        "components": {
+            "minecraft:item_name": "§d✦ Looting",
+            "minecraft:lore": [
+                "§8✦ MINION UPGRADE",
+                " ",
+                "§8§oTake a little more.",
+                " ",
+                "§7Minion kills roll loot with",
+                "§7Looting II. Your own hits use",
+                "§7your weapon instead.",
+                "§7Player-only drops stay yours.",
+                " ",
+                "§a✔ §7Mob minions",
+                " ",
+                "§e▶ §7Put in an upgrade slot",
+                " ",
+                "§9§lLEMINIONS"
+            ],
+            "minecraft:item_model": "minecraft:golden_sword",
+            "minecraft:custom_data": "{le_minions_upgrade:{id:\"looting\",schema:1}}",
+            "minecraft:enchantment_glint_override": true,
+            "!minecraft:food": {},
+            "!minecraft:consumable": {}
+        }
+    }
+}

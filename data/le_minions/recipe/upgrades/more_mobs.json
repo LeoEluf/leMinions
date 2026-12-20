@@ -1,0 +1,49 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:hay_block"
+        ],
+        "b": [
+            "minecraft:golden_carrot"
+        ],
+        "c": [
+            "minecraft:golden_apple"
+        ],
+        "d": [
+            "minecraft:name_tag"
+        ]
+    },
+    "result": {
+        "id": "minecraft:poisonous_potato",
+        "count": 1,
+        "components": {
+            "minecraft:item_name": "§d✦ More Mobs",
+            "minecraft:lore": [
+                "§8✦ MINION UPGRADE",
+                " ",
+                "§8§oThe more the merrier.",
+                " ",
+                "§7Two more mobs alive at once.",
+                "§7Action time §f-15%§7.",
+                " ",
+                "§a✔ §7Mob minions",
+                " ",
+                "§e▶ §7Put in an upgrade slot",
+                " ",
+                "§9§lLEMINIONS"
+            ],
+            "minecraft:item_model": "minecraft:lead",
+            "minecraft:custom_data": "{le_minions_upgrade:{id:\"more_mobs\",schema:1}}",
+            "minecraft:enchantment_glint_override": true,
+            "!minecraft:food": {},
+            "!minecraft:consumable": {}
+        }
+    }
+}

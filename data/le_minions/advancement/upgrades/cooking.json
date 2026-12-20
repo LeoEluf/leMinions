@@ -1,0 +1,24 @@
+{
+    "criteria": {
+        "material": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:bricks"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/cooking"
+        ]
+    },
+    "requirements": [
+        [
+            "material"
+        ]
+    ]
+}

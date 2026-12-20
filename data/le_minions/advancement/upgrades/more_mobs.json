@@ -1,0 +1,24 @@
+{
+    "criteria": {
+        "material": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:hay_block"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/more_mobs"
+        ]
+    },
+    "requirements": [
+        [
+            "material"
+        ]
+    ]
+}

@@ -122,3 +122,15 @@ data modify storage le_minions:stats admin.upg append value {item:{id:"minecraft
 data modify storage le_minions:stats admin.upg append value {item:{id:"minecraft:trapped_chest",count:1}}
 data modify storage le_minions:stats admin.upg append value {item:{id:"minecraft:ender_chest",count:1}}
 data modify storage le_minions:stats admin.upg append value {item:{id:"minecraft:shulker_box",count:1}}
+data modify storage le_minions:stats admin.upg append value {}
+data modify storage le_minions:stats admin.upg[-1].item set from storage le_minions:stats upgrades.varied[{id:"looting"}].item
+data modify storage le_minions:stats admin.upg[-1].item.count set value 1
+data modify storage le_minions:stats admin.upg append value {}
+data modify storage le_minions:stats admin.upg[-1].item set from storage le_minions:stats upgrades.varied[{id:"cooking"}].item
+data modify storage le_minions:stats admin.upg[-1].item.count set value 1
+data modify storage le_minions:stats admin.upg append value {}
+data modify storage le_minions:stats admin.upg[-1].item set from storage le_minions:stats upgrades.varied[{id:"pantry"}].item
+data modify storage le_minions:stats admin.upg[-1].item.count set value 1
+data modify storage le_minions:stats admin.upg append value {}
+data modify storage le_minions:stats admin.upg[-1].item set from storage le_minions:stats upgrades.varied[{id:"more_mobs"}].item
+data modify storage le_minions:stats admin.upg[-1].item.count set value 1

@@ -1,0 +1,2 @@
+# Slot 5 while only a world pause holds the minion.
+data modify storage le_minions:ui mask[{Slot:5b}] set value {Slot:5b,id:"minecraft:stick",count:1,components:{"minecraft:item_model":"minecraft:yellow_dye","minecraft:item_name":'§6‖ Paused from the panel',"minecraft:lore":['§7Resume it in /trigger leMinions.config',' ','§e▶ §7Click: also turn this one off'],"minecraft:custom_data":{leMinions:{cmd:"execute positioned ~ ~1 ~ run function le_minions:minions/ui/action/toggle_power"}}}}

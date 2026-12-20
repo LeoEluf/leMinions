@@ -1,0 +1,50 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:barrel"
+        ],
+        "b": [
+            "minecraft:item_frame"
+        ],
+        "c": [
+            "minecraft:comparator"
+        ],
+        "d": [
+            "minecraft:ender_chest"
+        ]
+    },
+    "result": {
+        "id": "minecraft:poisonous_potato",
+        "count": 1,
+        "components": {
+            "minecraft:item_name": "§d✦ Pantry",
+            "minecraft:lore": [
+                "§8✦ MINION UPGRADE",
+                " ",
+                "§8§oEverything in its place.",
+                " ",
+                "§7Pin a product to each of the",
+                "§7three product slots.",
+                "§7Does not reserve space.",
+                " ",
+                "§a✔ §7Every minion",
+                " ",
+                "§e▶ §7Put in an upgrade slot",
+                " ",
+                "§9§lLEMINIONS"
+            ],
+            "minecraft:item_model": "minecraft:item_frame",
+            "minecraft:custom_data": "{le_minions_upgrade:{id:\"pantry\",schema:1}}",
+            "minecraft:enchantment_glint_override": true,
+            "!minecraft:food": {},
+            "!minecraft:consumable": {}
+        }
+    }
+}

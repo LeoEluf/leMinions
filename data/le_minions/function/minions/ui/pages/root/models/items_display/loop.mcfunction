@@ -9,6 +9,7 @@ execute if score #icon_count leMinions.temp matches 65.. run scoreboard players 
 execute store result storage le_minions:ui stock_icon.take int 1 run scoreboard players get #icon_count leMinions.temp
 
 function le_minions:minions/ui/pages/root/models/items_display/set_item with storage le_minions:ui stock_icon
+execute if data storage le_minions:ui pantry_edit run function le_minions:minions/ui/pantry/edit_icon with storage le_minions:ui stock_icon
 
 data remove storage le_minions:ui stock_display.entries[0]
 data remove storage le_minions:ui stock_display.slots[0]

@@ -3,7 +3,8 @@
 scoreboard players set #tree_cut leMinions.temp 0
 $execute positioned ~$(x) ~$(next) ~$(z) if block ~ ~ ~ $(log_test) store success score #tree_cut leMinions.temp run setblock ~ ~ ~ minecraft:air
 execute unless score #tree_cut leMinions.temp matches 1 run return 0
-$particle minecraft:block{block_state:"$(log_test)"} ~$(x) ~$(next).5 ~$(z) 0.3 0.3 0.3 0 20 normal
+$particle minecraft:block{block_state:"$(log_test)"} ~$(x) ~$(next).5 ~$(z) 0.3 0.3 0.3 0 20 normal @a[tag=!leMinions.part_off,tag=!leMinions.part_reduced]
+$particle minecraft:block{block_state:"$(log_test)"} ~$(x) ~$(next).5 ~$(z) 0.3 0.3 0.3 0 5 normal @a[tag=leMinions.part_reduced]
 function le_minions:minions/storage/reward
 
 # The next search starts one block lower; after the bottom log the cycle ends.

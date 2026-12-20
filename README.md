@@ -6,7 +6,7 @@
 
 **Little helpers that produce and collect resources in your Minecraft world.**
 
-[![Version](https://img.shields.io/badge/version-1.6-57c7b6)](https://github.com/LeoEluf/leMinion)
+[![Version](https://img.shields.io/badge/version-1.6-57c7b6)](https://github.com/LeoEluf/leMinions)
 ![Minecraft Java](https://img.shields.io/badge/Minecraft_Java-26.4-5f9d46)
 ![Minions](https://img.shields.io/badge/minions-68-7f67d5)
 [![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
@@ -21,8 +21,8 @@ Inspired by Hypixel SkyBlock, LeMinions adds craftable helpers for mining, gathe
 
 ## Installation
 
-1. Download the [current source archive](https://github.com/LeoEluf/leMinion/archive/refs/heads/main.zip) and extract it.
-2. Move the extracted `leMinion-main` folder into your world's `datapacks` folder. `pack.mcmeta` and `data/` must be directly inside that folder.
+1. Download the [current source archive](https://github.com/LeoEluf/leMinions/archive/refs/heads/main.zip) and extract it.
+2. Move the extracted `leMinions-main` folder into your world's `datapacks` folder. `pack.mcmeta` and `data/` must be directly inside that folder.
 3. Enter the world and run `/reload`. Use `/datapack list enabled` to confirm that LeMinions loaded.
 
 For an existing installation, make a world backup first and replace the old LeMinions folder. Keep only one copy of the datapack enabled.
@@ -67,8 +67,8 @@ Minions are mid and late game: every recipe asks for a diamond tool (or an equiv
 Twelve mob minions keep live mobs around them. Each recipe uses 4 of its main drop, two pairs of themed items and a diamond sword (the recipe book shows them).
 
 - **Area.** Mobs appear on random free cells of the 5×5 around the minion, on solid ground level with the barrel top or one block lower. Cows, sheep, pigs and spiders also need the four neighbouring blocks free.
-- **Rhythm.** The minion alternates between spawning and hunting, each step taking half its action time, and only hunts the oldest mob once the area is full (3 mobs). So it pays at most once per action time, and a mob stays for several steps before the minion takes it.
-- **Hunting it yourself.** Every mob shows its health. Bare hands deal 2, swords and axes 4 to 8. A kill goes to the minion storage, never to the ground or your inventory, and frees room for the next spawn. It does not make spawns come faster.
+- **Rhythm.** The minion alternates between spawning and hunting, each step taking half its action time, and only hunts the oldest mob once the area is full (3 mobs, more with upgrades). So it pays at most once per action time, and a mob stays for several steps before the minion takes it.
+- **Hunting it yourself.** Every mob shows its health. Bare hands deal 2, swords and axes 4 to 8. A kill goes to the minion storage, never to the ground or your inventory, and frees room for the next spawn. It does not make spawns come faster. After a hit lands, you wait half a second before your next one on any minion mob; clicks during the wait do nothing. Each player has their own wait.
 - **Wider Area.** 7×7, up to 5 mobs, and 20% shorter action time (25% more products).
 - **Safety.** The mobs have no AI and cannot be hurt by anything but your hits. No vanilla XP and no items on the ground.
 - **Drops.** Each kill asks the vanilla loot table of your game version. When the minion kills, it counts as a death without a player. When your hit kills, it counts as your kill: Looting and Fire Aspect of the held weapon apply and rare drops can happen. Blaze is the exception: the minion also gets 0 or 1 Blaze Rod, which vanilla only gives to players.
@@ -116,11 +116,11 @@ All controls fit on one shared 27-slot barrel page (slots are numbered 0–26, l
 | Slots | Control | What it does |
 |:--|:--|:--|
 | 0–1 | Storage upgrades | Insert, replace or remove capacity upgrades. A green pane is empty, iron bars are locked, a glint means equipped. |
-| 2, 11, 20 and 6, 15, 24 | Separators | Split the menu into upgrades, minion and products. |
+| 2, 11, 20 and 6, 15, 24 | Separators | Split the menu into upgrades, minion and products. With Pantry installed, slot 20 is its edit button. |
 | 3 | Holographic plan | Shows the work area with particles. |
 | 4 | Minion head | Shows action time and storage with their base and upgrade parts, work area, level and XP. Click to switch to the placement help. |
 | 5 | On/Off | Lime dye: on. Red dye: off. Off stops production, growth, chest export and work effects; the menu, collecting and pickup keep working. |
-| 7, 16, 25 | Products | Three resource types and their stored amounts. Click to take up to a stack. |
+| 7, 16, 25 | Products | Three resource types and their stored amounts. Click to take up to a stack. Pantry can pin which product each one shows. |
 | 8 | Collect all | Shows storage use and collects as many resources as fit in your inventory. |
 | 9–10 | Fuel | Speed upgrades; both bonuses apply, up to an 80% reduction. |
 | 13 | Planting side | Tree minions only: shows and rotates the tree side and the state of each tree. |
@@ -163,7 +163,7 @@ Placing a stack in an upgrade slot equips one item and gives the rest back: to y
 
 **Full Tree Cut** (Wood minions) is crafted from 4 blocks of redstone, 2 sticky pistons, 2 observers and a diamond axe. The minion cuts all logs that fit in one action, then rests for half of the time saved.
 
-**Compactor** is crafted from 4 blocks of iron, 2 pistons, 2 blocks of redstone and a crafter. It turns every 9 coal, diamonds, emeralds, lapis, redstone, raw iron, raw gold, raw copper or wheat in the minion stock into their block, including stock already held.
+**Compactor** is crafted from 4 blocks of iron, 2 pistons, 2 blocks of redstone and a crafter. It turns every 9 coal, diamonds, emeralds, lapis, redstone, raw iron, raw gold, raw copper, wheat or slime balls (Slime minion) in the minion stock into their block, including stock already held.
 
 **Smelter** is crafted from 4 blaze rods, 2 blast furnaces, 2 blocks of coal and a lava bucket. New cobblestone, raw iron, raw gold, raw copper and ancient debris go into storage already smelted, with no fuel cost. Items already stored are not converted.
 
@@ -173,7 +173,38 @@ Placing a stack in an upgrade slot equips one item and gives the rest back: to y
 
 **Wider Area** (mining, farming and mob minions, not trees) is crafted from 4 scaffolding, 2 spyglasses, 2 eyes of ender and a beacon. The work area grows from 5×5 to 7×7 around the minion and the time between actions is 5% shorter. After installing it the minion shows the plan and waits 8 seconds: clear the new edge, because blocks that match the minion are mined. Only one area upgrade per minion. Removing it restores 5×5 and the previous time; blocks and stock are kept.
 
-Open the global configuration menu with `/trigger leMinions.config`. Working minions have a 1% chance per productive action of a rare event that adds a small bonus to their stock; its on-screen message can be turned off with **Event Alerts**. Each minion also saves its own chest extraction and, where supported, seed collection setting.
+**Looting** (mob minions) is crafted from 4 bone blocks, 2 bottles o' enchanting, 2 blocks of gold and a diamond sword. Kills made by the minion roll the loot table with Looting II. Drops that need a player (rabbit foot, spider eye, the zombie's iron, carrot and potato) stay player-only, and your own hits use only your weapon. Extra drops need extra room, so a small storage fills sooner.
+
+**Kitchen** (Cow, Sheep, Pig, Chicken and Rabbit minions) is crafted from 4 bricks, 2 smokers, 2 campfires and a flint and steel. New beef, mutton, porkchop, chicken and rabbit are stored cooked. Meat already stored is not changed, and meat that already dropped cooked stays as it is.
+
+**Pantry** (every minion) is crafted from 4 barrels, 2 item frames, 2 comparators and an ender chest. Click an empty product slot to pin a product there; click again for the next one. A pinned product with nothing stored shows 0. To change a slot that holds items, turn on the edit button (slot 20). Products that are not pinned stay reachable through the other slots and **+N**. Pins stay with the minion after reload, pickup and reinstall. Removing the upgrade restores the automatic order. Pins reserve no space and filter nothing.
+
+**More Mobs** (mob minions) is crafted from 4 hay bales, 2 golden carrots, 2 golden apples and a name tag. Up to 2 more mobs are alive at once (5, or 7 with Wider Area) and the action time is 15% shorter, about 18% more products. It stacks with Wider Area (about 47% more than a plain 5×5). The first hunt after installing takes a little longer while the area fills.
+
+The new upgrades can be combined with each other and with the older ones, within the two upgrade slots.
+
+Working minions have a 1% chance per productive action of a rare event that adds a small bonus to their stock. Each minion also saves its own chest extraction and, where supported, seed collection setting.
+
+### Settings and control panel
+
+`/trigger leMinions.config` opens a panel in the chat. Every button explains its scope when you hover it.
+
+| Page | What it does |
+|---|---|
+| Home | A short index: Minions (Status, Minion list, Pause & export), Settings (Visual, Sounds & alerts) and More (Links, Help). |
+| Status | How many minions are installed, working, paused, full, blocked or failing to export. |
+| Minion list | Every registered minion, five per page, with filters by state and family, **Details** and **Locate**. |
+| Pause & export | Pause or resume all minions, hostile mob minions and chest export; **By family** has one row per family. Every action asks for confirmation first. |
+| Visual | Animations, rotation and text displays (for everyone), particles (only you), and a **Mobs & performance** page with mob details, distance and the Quality, Balanced and Light profiles. |
+| Sounds & alerts | Your own sounds (minion work, mobs, interface, warnings) and hotbar alerts. Discreet mob sounds skip the spawn sound and only play within 6 blocks; volume itself is not changed. |
+| Links | CurseForge, Modrinth, GitHub and bug reports. |
+| Help | How resuming and permissions work. |
+
+- **Pauses are a separate layer.** Resuming never turns on a minion you turned off at its barrel, or one paused by Peaceful.
+- **Unloaded chunks.** Nothing is force-loaded. Pauses apply when the chunk loads; The minion list shows the last known data and says so.
+- **Old worlds.** A minion placed before this version appears in the panel after its chunk has loaded once.
+- **Visual options never change production.** Speed, yield, loot, storage and progress stay the same.
+- **Who can change world options.** Everyone, until an operator runs `/function le_minions:admin`; from then on only operators who ran it (managers). `/function le_minions:panel/open_access` opens it again. Everyone can always view the panel, including minion positions.
 
 ### Admin menu
 
@@ -210,7 +241,9 @@ The project's original branding artwork, including the original visual elements 
 
 Older release archives may not yet include the license file; the full license is available in this repository.
 
-Found a problem or have an idea? [Open a GitHub issue](https://github.com/LeoEluf/leMinion/issues). Created by [LeoEluf](https://github.com/LeoEluf).
+Found a problem or have an idea? [Open a GitHub issue](https://github.com/LeoEluf/leMinions/issues). Created by [LeoEluf](https://github.com/LeoEluf).
+
+Official pages: [CurseForge](https://www.curseforge.com/minecraft/data-packs/leminions) · [Modrinth](https://modrinth.com/project/5Ssk6Kim) · [GitHub](https://github.com/LeoEluf/leMinions). In the game, open them from **Links** in the settings menu.
 
 ## Progress journey
 

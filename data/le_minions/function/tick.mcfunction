@@ -24,8 +24,12 @@ execute as @e[tag=leMinions.holo,type=marker] at @s run function le_minions:mini
 #display
 execute as @e[tag=leMinions.minion_display,type=text_display,scores={leMinions.timer=1..}] run function le_minions:minions/display/loop
 
+# Personal preferences of new players, and queued actionbar alerts.
+execute as @a[tag=!leMinions.prefs] run function le_minions:panel/prefs_init
+execute if score #al_pending leMinions.temp matches 1.. run function le_minions:panel/alerts/flush
+
 #config
-execute as @a[scores={leMinions.config=1..}] at @s run function le_minions:config/trigger
+execute as @a[scores={leMinions.config=1..},tag=!leMinions.panel_req] run function le_minions:panel/request
 
 
 #miscellaneous

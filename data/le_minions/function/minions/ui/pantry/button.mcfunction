@@ -1,0 +1,3 @@
+data modify storage le_minions:ui mask[{Slot:20b}] set value {Slot:20b,id:"minecraft:stick",count:1,components:{"minecraft:custom_data":{leMinions:{cmd:'function le_minions:minions/ui/pantry/toggle'}},"minecraft:item_model":"minecraft:writable_book","minecraft:item_name":"§dPantry: edit pins","minecraft:lore":['§7Off: product slots collect.',' ','§e▶ §7Click: edit pins']}}
+execute if data storage le_minions:ui pantry_edit run data modify storage le_minions:ui mask[{Slot:20b}].components."minecraft:lore" set value ['§a✔ Editing: clicking a product','§a  slot changes its pin.',' ','§e▶ §7Click: done']
+execute if data storage le_minions:ui pantry_edit run data modify storage le_minions:ui mask[{Slot:20b}].components."minecraft:enchantment_glint_override" set value true

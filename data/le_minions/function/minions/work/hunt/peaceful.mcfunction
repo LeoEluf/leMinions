@@ -2,7 +2,8 @@
 scoreboard players operation @s leMinions.peace_seen = #peace_epoch leMinions.temp
 execute if entity @s[tag=leMinions.removing] run return 0
 execute if function le_minions:minions/work/hunt/loaded run function le_minions:minions/work/hunt/despawn
-execute if entity @s[tag=leMinions.power_off] run return 0
+execute if data entity @s data.leMinions{power_off:1b} run return 0
+tag @s add leMinions.reg_dirty
 data modify entity @s data.leMinions.peace_paused set value 1b
 data modify entity @s data.leMinions.power_off set value 1b
 tag @s add leMinions.power_off

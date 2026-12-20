@@ -4,6 +4,9 @@ execute if entity @s[tag=leMinions.hostile] run scoreboard players operation @s 
 data remove entity @s data.leMinions.peace_paused
 tag @s remove leMinions.warned
 data remove entity @s data.leMinions.power_off
+tag @s add leMinions.reg_dirty
+execute if entity @s[tag=leMinions.bulk_off] run tag @s add leMinions.ui_dirty
+execute if entity @s[tag=leMinions.bulk_off] run return run title @a[tag=this_player] actionbar {text:"Still paused from the panel",color:"gold"}
 tag @s remove leMinions.power_off
 function le_minions:minions/animation/reset
 execute if data entity @s data.leMinions.display.storage_full run function le_minions:minions/animation/idle

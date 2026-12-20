@@ -3,6 +3,9 @@ scoreboard players set #struck leMinions.temp 0
 execute on attacker if entity @s[tag=leMinions.striker] run scoreboard players set #struck leMinions.temp 1
 execute if score #struck leMinions.temp matches 0 run return 0
 data remove entity @s attack
+# Cooldown, or this click already took a box: the attack is only forgotten, so it cannot count later.
+execute if score #hit_blocked leMinions.temp matches 1 run return 0
+scoreboard players set #hit_blocked leMinions.temp 1
 data modify storage le_minions:stats hunt_h set value {n:0}
 execute store result storage le_minions:stats hunt_h.n int 1 run scoreboard players get @s leMinions.hunt_n
 scoreboard players set #hunt_owner leMinions.temp 0

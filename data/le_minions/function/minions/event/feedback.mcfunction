@@ -12,8 +12,11 @@ execute store result score #event_count leMinions.temp run data get entity @s da
 execute store result entity @s data.leMinions.rare_events int 1 run scoreboard players add #event_count leMinions.temp 1
 
 function le_minions:progress/nearby {adv:"lucky_day"}
-execute at @s run particle minecraft:wax_on ~ ~1 ~ 0.5 0.5 0.5 2 25
-execute at @s run particle minecraft:happy_villager ~ ~1 ~ 0.4 0.5 0.4 0 15
-execute if score .sound leMinions.config matches 1 at @s run function le_minions:sound/rare_event
+execute at @s run particle minecraft:wax_on ~ ~1 ~ 0.5 0.5 0.5 2 25 normal @a[tag=!leMinions.part_off,tag=!leMinions.part_reduced]
+execute at @s run particle minecraft:wax_on ~ ~1 ~ 0.5 0.5 0.5 2 6 normal @a[tag=leMinions.part_reduced]
+execute at @s run particle minecraft:happy_villager ~ ~1 ~ 0.4 0.5 0.4 0 15 normal @a[tag=!leMinions.part_off,tag=!leMinions.part_reduced]
+execute at @s run particle minecraft:happy_villager ~ ~1 ~ 0.4 0.5 0.4 0 4 normal @a[tag=leMinions.part_reduced]
+execute at @s run function le_minions:sound/rare_event
 execute at @s run function le_minions:minions/event/display with storage le_minions:stats event
-execute if score .events leMinions.config matches 1 at @s run title @a[distance=..16] actionbar [{text:"✦ ",color:"gold"},{nbt:"event.label",storage:"le_minions:stats",interpret:true,color:"gold"},{text:"! ",color:"gold"},{nbt:"event.name",storage:"le_minions:stats",interpret:true},{text:" +",color:"yellow"},{score:{name:"#event_bonus",objective:"leMinions.temp"},color:"yellow"}]
+execute store result score #now leMinions.temp run time query gametime
+execute at @s as @a[distance=..16,tag=!leMinions.mute_a_event] run function le_minions:panel/alerts/event

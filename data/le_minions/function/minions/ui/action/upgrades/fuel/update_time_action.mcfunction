@@ -10,6 +10,8 @@ scoreboard players operation #calc leMinions.time_action /= #100 leMinions.temp
 scoreboard players operation @s leMinions.time_action -= #calc leMinions.time_action
 # Order: catalog base, level multiplier, fuel reduction, area upgrade. Always from the base, so no bonus stacks.
 execute if data entity @s data.leMinions.area.time_pct run function le_minions:minions/work/area/time
+# Upgrade: More Mobs hunts faster.
+execute if function le_minions:minions/upgrades/effects/more_mobs/active run function le_minions:minions/upgrades/effects/more_mobs/time
 execute store result entity @s data.leMinions.time_action float 0.1 run scoreboard players get @s leMinions.time_action
 scoreboard players operation @s leMinions.time_action /= #10 leMinions.temp
 # The running wait never exceeds the new interval; a two-block round keeps its longer limit.

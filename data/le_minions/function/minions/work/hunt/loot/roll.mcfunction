@@ -10,6 +10,8 @@ execute unless entity @e[tag=leMinions.loot_dummy,distance=..1] run return run f
 # Lethal hit of a player: player context. Otherwise the minion: no player in the context.
 scoreboard players set #loot_player leMinions.temp 0
 execute if entity @a[tag=leMinions.striker] run scoreboard players set #loot_player leMinions.temp 1
+execute if score #loot_player leMinions.temp matches 0 if function le_minions:minions/upgrades/effects/looting/active run scoreboard players set #loot_player leMinions.temp 2
+execute if score #loot_player leMinions.temp matches 2 run function le_minions:minions/upgrades/effects/looting/roll
 execute if score #loot_player leMinions.temp matches 1 as @a[tag=leMinions.striker,limit=1] run function le_minions:minions/work/hunt/loot/kill_table
 execute if score #loot_player leMinions.temp matches 0 if data storage le_minions:stats loot_mob.auto_table run function le_minions:minions/work/hunt/loot/auto_table with storage le_minions:stats loot_mob
 execute if score #loot_player leMinions.temp matches 0 unless data storage le_minions:stats loot_mob.auto_table run function le_minions:minions/work/hunt/loot/kill_table

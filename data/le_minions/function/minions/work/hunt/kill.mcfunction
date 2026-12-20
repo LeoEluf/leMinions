@@ -14,10 +14,16 @@ scoreboard players operation #loot_free leMinions.temp -= #stock_used leMinions.
 execute if score #loot_total leMinions.temp > #loot_free leMinions.temp run return run function le_minions:minions/work/hunt/loot/wait
 $data remove entity @s data.leMinions.hunt.mobs[{n:$(n)}]
 data remove entity @s data.leMinions.hunt.need
+# Upgrade: cooked meat. Counts do not change, so the space check above still holds.
+data modify storage le_minions:stats loot_event set from entity @s data.leMinions.stats
+execute if function le_minions:minions/upgrades/effects/cooking/active run function le_minions:minions/upgrades/effects/cooking/apply
 data modify storage le_minions:stats loot_queue set from storage le_minions:stats loot_all
 function le_minions:minions/work/hunt/loot/deposit
 function le_minions:minions/level/xp
-function le_minions:minions/work/hunt/loot/event with entity @s data.leMinions.stats
+function le_minions:minions/work/hunt/loot/event with storage le_minions:stats loot_event
+execute if function le_minions:minions/upgrades/effects/compactor/active run function le_minions:minions/upgrades/effects/compactor/run
 tag @s add leMinions.ui_dirty
 $execute if entity @s[tag=leMinions.hunt_body] run function le_minions:minions/work/hunt/gone {n:$(n),effect:1}
+# Read only by hunt/hit: this kill counts as an accepted hit.
+scoreboard players set #hit_accepted leMinions.temp 1
 return 1

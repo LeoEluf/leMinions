@@ -1,0 +1,1 @@
+$execute unless data storage le_minions:panel row{dim:"other"} in minecraft:$(dim) positioned $(x) $(y) $(z) if entity @a[distance=..32] unless entity @e[type=marker,tag=leMinions.minion,distance=..2] run data remove storage le_minions:registry list[{id:$(id)}]

@@ -1,3 +1,3 @@
-execute unless score .sound leMinions.config matches 1 run return fail
+# The catalog strings skip players who muted minion work (tag leMinions.mute_work).
 
 $$(sound)

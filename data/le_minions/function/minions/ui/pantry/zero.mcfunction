@@ -1,0 +1,2 @@
+# Pinned product with nothing stored.
+$data modify storage le_minions:ui mask[{Slot:$(slot)b}] set value {Slot:$(slot)b,id:"minecraft:stick",count:1,components:{"minecraft:custom_data":{leMinions:{cmd:'function le_minions:minions/ui/pantry/cycle {slot:"$(slot)",shown:""}'}},"minecraft:item_model":"minecraft:$(id)","minecraft:item_name":[{translate:"item.minecraft.$(id)",fallback:""},{translate:"block.minecraft.$(id)",fallback:""},{text:": 0"}],"minecraft:lore":['§7Stored: §f0','§8✔ Pinned here',' ','§e▶ §7Click: next product']}}
