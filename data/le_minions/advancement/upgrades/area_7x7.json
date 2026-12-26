@@ -1,4 +1,73 @@
 {
+    "display": {
+        "icon": {
+            "id": "minecraft:map"
+        },
+        "title": "Wider Area",
+        "description": [
+            "",
+            {
+                "text": "Work area grows to 7×7.\n",
+                "color": "gray"
+            },
+            {
+                "text": "Crafting table:",
+                "color": "gray"
+            },
+            {
+                "text": "\n4x ",
+                "color": "gray"
+            },
+            {
+                "text": "Scaffolding",
+                "color": "aqua"
+            },
+            {
+                "text": " (corners)",
+                "color": "gray"
+            },
+            {
+                "text": "\n2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Spyglass",
+                "color": "aqua"
+            },
+            {
+                "text": " (top and bottom)",
+                "color": "gray"
+            },
+            {
+                "text": "\n2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Eye of Ender",
+                "color": "aqua"
+            },
+            {
+                "text": " (sides)",
+                "color": "gray"
+            },
+            {
+                "text": "\n1x ",
+                "color": "gray"
+            },
+            {
+                "text": "Beacon",
+                "color": "aqua"
+            },
+            {
+                "text": " (center)",
+                "color": "gray"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "parent": "le_minions:upgrades/root",
     "criteria": {
         "material": {
             "trigger": "minecraft:inventory_changed",

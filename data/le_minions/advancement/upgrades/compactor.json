@@ -1,4 +1,73 @@
 {
+    "display": {
+        "icon": {
+            "id": "minecraft:piston"
+        },
+        "title": "Compactor",
+        "description": [
+            "",
+            {
+                "text": "Turns every 9 items into their block.\n",
+                "color": "gray"
+            },
+            {
+                "text": "Crafting table:",
+                "color": "gray"
+            },
+            {
+                "text": "\n4x ",
+                "color": "gray"
+            },
+            {
+                "text": "Block of Iron",
+                "color": "aqua"
+            },
+            {
+                "text": " (corners)",
+                "color": "gray"
+            },
+            {
+                "text": "\n2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Piston",
+                "color": "aqua"
+            },
+            {
+                "text": " (top and bottom)",
+                "color": "gray"
+            },
+            {
+                "text": "\n2x ",
+                "color": "gray"
+            },
+            {
+                "text": "Block of Redstone",
+                "color": "aqua"
+            },
+            {
+                "text": " (sides)",
+                "color": "gray"
+            },
+            {
+                "text": "\n1x ",
+                "color": "gray"
+            },
+            {
+                "text": "Crafter",
+                "color": "aqua"
+            },
+            {
+                "text": " (center)",
+                "color": "gray"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "parent": "le_minions:upgrades/root",
     "criteria": {
         "material": {
             "trigger": "minecraft:inventory_changed",

@@ -249,6 +249,8 @@ Official pages: [CurseForge](https://www.curseforge.com/minecraft/data-packs/lem
 
 The "LeMinions Journey" advancement tab has eight milestones and six optional goals. Actions done before updating do not count.
 
+The "Minion Upgrades" tab shows what each of the 11 upgrades does and how to craft it. Getting its main material unlocks the recipe in the recipe book. The recipe book cannot fill in worn, enchanted or renamed tools (a Minecraft rule); place them in the crafting grid by hand.
+
 ## Minion levels
 
 Minions earn XP when an action adds items to their storage: 1 XP per 10 seconds of base time of its successful actions; preparation (placing, tilling, planting, growing) is counted when the next item is stored. Total XP for levels 2 to 5: 30, 100, 260 and 650. The level multiplier is applied before fuel.

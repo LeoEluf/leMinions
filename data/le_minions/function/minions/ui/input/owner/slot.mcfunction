@@ -1,0 +1,5 @@
+# Arguments: minion_id, revision, menu_slot. The player holding the icon that was in this slot.
+$execute as @a[tag=leMinions.reacher,tag=!leMinions.ui_claim] if items entity @s player.cursor *[minecraft:custom_data~{leMinions:{minion_id:$(minion_id),revision:$(revision),menu_slot:$(menu_slot)}}] run tag @s add leMinions.ui_claim
+$execute as @a[tag=leMinions.reacher,tag=!leMinions.ui_claim] if items entity @s hotbar.* *[minecraft:custom_data~{leMinions:{minion_id:$(minion_id),revision:$(revision),menu_slot:$(menu_slot)}}] run tag @s add leMinions.ui_claim
+$execute as @a[tag=leMinions.reacher,tag=!leMinions.ui_claim] if items entity @s weapon.offhand *[minecraft:custom_data~{leMinions:{minion_id:$(minion_id),revision:$(revision),menu_slot:$(menu_slot)}}] run tag @s add leMinions.ui_claim
+$execute as @a[tag=leMinions.reacher,tag=!leMinions.ui_claim] if items entity @s inventory.* *[minecraft:custom_data~{leMinions:{minion_id:$(minion_id),revision:$(revision),menu_slot:$(menu_slot)}}] run tag @s add leMinions.ui_claim
