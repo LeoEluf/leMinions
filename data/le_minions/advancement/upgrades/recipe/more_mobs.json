@@ -1,0 +1,110 @@
+{
+    "parent": "le_minions:upgrades/guide/hunting",
+    "display": {
+        "icon": {
+            "id": "minecraft:name_tag"
+        },
+        "title": "Recipe: More Mobs",
+        "description": [
+            "",
+            {
+                "text": "Items to gather:",
+                "color": "gray"
+            },
+            {
+                "text": "\n4× ",
+                "color": "white"
+            },
+            {
+                "text": "Hay Bale",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Golden Carrot",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Golden Apple",
+                "color": "aqua"
+            },
+            {
+                "text": "\n1× ",
+                "color": "white"
+            },
+            {
+                "text": "Name Tag",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "place a ",
+                "color": "gray"
+            },
+            {
+                "text": "mob minion",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "hay_block": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:hay_block"
+                    }
+                ]
+            }
+        },
+        "golden_carrot": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:golden_carrot"
+                    }
+                ]
+            }
+        },
+        "golden_apple": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:golden_apple"
+                    }
+                ]
+            }
+        },
+        "name_tag": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:name_tag"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/more_mobs"
+        ]
+    }
+}

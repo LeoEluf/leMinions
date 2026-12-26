@@ -8,19 +8,27 @@
                 }
             }
         },
-        "title": "First Chicken Minion",
+        "title": "Chicken Minion",
         "description": [
             "",
             {
-                "text": "Craft your first ",
+                "text": "Craft a ",
                 "color": "gray"
             },
             {
-                "text": "Chicken",
+                "text": "Chicken Minion",
                 "color": "aqua"
             },
             {
-                "text": " Minion",
+                "text": " and place it on a ",
+                "color": "gray"
+            },
+            {
+                "text": "barrel",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
                 "color": "gray"
             }
         ],

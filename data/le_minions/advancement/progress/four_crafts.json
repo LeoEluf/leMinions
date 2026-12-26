@@ -12,7 +12,31 @@
                 "color": "gray"
             },
             {
-                "text": "mining, sand, farming and tree",
+                "text": "mining",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "sand",
+                "color": "aqua"
+            },
+            {
+                "text": ", ",
+                "color": "gray"
+            },
+            {
+                "text": "farming",
+                "color": "aqua"
+            },
+            {
+                "text": " and ",
+                "color": "gray"
+            },
+            {
+                "text": "tree",
                 "color": "aqua"
             },
             {

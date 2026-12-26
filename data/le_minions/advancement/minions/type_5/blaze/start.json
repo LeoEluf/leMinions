@@ -3,55 +3,55 @@
         "icon": {
             "id": "minecraft:blaze_rod"
         },
-        "title": "Blaze Minion",
+        "title": "Recipe: Blaze Minion",
         "description": [
             "",
             {
-                "text": "Gather ",
+                "text": "Items to gather:",
                 "color": "gray"
             },
             {
-                "text": "4x ",
-                "color": "gray"
+                "text": "\n4× ",
+                "color": "white"
             },
             {
                 "text": "Blaze Rod",
                 "color": "aqua"
             },
             {
-                "text": ", ",
-                "color": "gray"
-            },
-            {
-                "text": "2x ",
-                "color": "gray"
+                "text": "\n2× ",
+                "color": "white"
             },
             {
                 "text": "Eye of Ender",
                 "color": "aqua"
             },
             {
-                "text": ", ",
-                "color": "gray"
-            },
-            {
-                "text": "2x ",
-                "color": "gray"
+                "text": "\n2× ",
+                "color": "white"
             },
             {
                 "text": "Wither Skeleton Skull",
                 "color": "aqua"
             },
             {
-                "text": " and ",
-                "color": "gray"
-            },
-            {
-                "text": "1x ",
-                "color": "gray"
+                "text": "\n1× ",
+                "color": "white"
             },
             {
                 "text": "Diamond Sword",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "get ",
+                "color": "gray"
+            },
+            {
+                "text": "Blaze Rod",
                 "color": "aqua"
             }
         ],

@@ -3,55 +3,55 @@
         "icon": {
             "id": "minecraft:tuff"
         },
-        "title": "Tuff Minion",
+        "title": "Recipe: Tuff Minion",
         "description": [
             "",
             {
-                "text": "Gather ",
+                "text": "Items to gather:",
                 "color": "gray"
             },
             {
-                "text": "4x ",
-                "color": "gray"
+                "text": "\n4× ",
+                "color": "white"
             },
             {
                 "text": "Tuff",
                 "color": "aqua"
             },
             {
-                "text": ", ",
-                "color": "gray"
-            },
-            {
-                "text": "2x ",
-                "color": "gray"
+                "text": "\n2× ",
+                "color": "white"
             },
             {
                 "text": "Copper Bulb",
                 "color": "aqua"
             },
             {
-                "text": ", ",
-                "color": "gray"
-            },
-            {
-                "text": "2x ",
-                "color": "gray"
+                "text": "\n2× ",
+                "color": "white"
             },
             {
                 "text": "Chiseled Tuff",
                 "color": "aqua"
             },
             {
-                "text": " and ",
-                "color": "gray"
-            },
-            {
-                "text": "1x ",
-                "color": "gray"
+                "text": "\n1× ",
+                "color": "white"
             },
             {
                 "text": "Diamond Pickaxe",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "get ",
+                "color": "gray"
+            },
+            {
+                "text": "Tuff",
                 "color": "aqua"
             }
         ],

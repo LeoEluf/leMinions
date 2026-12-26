@@ -19,19 +19,27 @@
                 }
             }
         },
-        "title": "First Sweet Berries Minion",
+        "title": "Sweet Berries Minion",
         "description": [
             "",
             {
-                "text": "Craft your first ",
+                "text": "Craft a ",
                 "color": "gray"
             },
             {
-                "text": "Sweet Berries",
+                "text": "Sweet Berries Minion",
                 "color": "aqua"
             },
             {
-                "text": " Minion",
+                "text": " and place it on a ",
+                "color": "gray"
+            },
+            {
+                "text": "barrel",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
                 "color": "gray"
             }
         ],

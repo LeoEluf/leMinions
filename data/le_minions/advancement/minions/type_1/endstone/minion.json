@@ -19,19 +19,27 @@
                 }
             }
         },
-        "title": "First End Stone Minion",
+        "title": "End Stone Minion",
         "description": [
             "",
             {
-                "text": "Craft your first ",
+                "text": "Craft an ",
                 "color": "gray"
             },
             {
-                "text": "End Stone",
+                "text": "End Stone Minion",
                 "color": "aqua"
             },
             {
-                "text": " Minion",
+                "text": " and place it on a ",
+                "color": "gray"
+            },
+            {
+                "text": "barrel",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
                 "color": "gray"
             }
         ],

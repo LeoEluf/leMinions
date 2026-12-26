@@ -8,11 +8,11 @@
         "description": [
             "",
             {
-                "text": "Pick up a minion and get ",
+                "text": "Pick up a minion in its ",
                 "color": "gray"
             },
             {
-                "text": "everything back",
+                "text": "barrel menu",
                 "color": "aqua"
             },
             {

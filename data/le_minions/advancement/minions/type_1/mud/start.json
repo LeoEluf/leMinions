@@ -3,55 +3,55 @@
         "icon": {
             "id": "minecraft:mud"
         },
-        "title": "Mud Minion",
+        "title": "Recipe: Mud Minion",
         "description": [
             "",
             {
-                "text": "Gather ",
+                "text": "Items to gather:",
                 "color": "gray"
             },
             {
-                "text": "4x ",
-                "color": "gray"
+                "text": "\n4× ",
+                "color": "white"
             },
             {
                 "text": "Packed Mud",
                 "color": "aqua"
             },
             {
-                "text": ", ",
-                "color": "gray"
-            },
-            {
-                "text": "2x ",
-                "color": "gray"
+                "text": "\n2× ",
+                "color": "white"
             },
             {
                 "text": "Water Bucket",
                 "color": "aqua"
             },
             {
-                "text": ", ",
-                "color": "gray"
-            },
-            {
-                "text": "2x ",
-                "color": "gray"
+                "text": "\n2× ",
+                "color": "white"
             },
             {
                 "text": "Mangrove Roots",
                 "color": "aqua"
             },
             {
-                "text": " and ",
-                "color": "gray"
-            },
-            {
-                "text": "1x ",
-                "color": "gray"
+                "text": "\n1× ",
+                "color": "white"
             },
             {
                 "text": "Diamond Shovel",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "get ",
+                "color": "gray"
+            },
+            {
+                "text": "Packed Mud",
                 "color": "aqua"
             }
         ],

@@ -1,0 +1,110 @@
+{
+    "parent": "le_minions:upgrades/guide/workshop",
+    "display": {
+        "icon": {
+            "id": "minecraft:ender_chest"
+        },
+        "title": "Recipe: Pantry",
+        "description": [
+            "",
+            {
+                "text": "Items to gather:",
+                "color": "gray"
+            },
+            {
+                "text": "\n4× ",
+                "color": "white"
+            },
+            {
+                "text": "Barrel",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Item Frame",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Redstone Comparator",
+                "color": "aqua"
+            },
+            {
+                "text": "\n1× ",
+                "color": "white"
+            },
+            {
+                "text": "Ender Chest",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "place ",
+                "color": "gray"
+            },
+            {
+                "text": "any minion",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "barrel": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:barrel"
+                    }
+                ]
+            }
+        },
+        "item_frame": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:item_frame"
+                    }
+                ]
+            }
+        },
+        "comparator": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:comparator"
+                    }
+                ]
+            }
+        },
+        "ender_chest": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:ender_chest"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/pantry"
+        ]
+    }
+}

@@ -3,55 +3,55 @@
         "icon": {
             "id": "minecraft:raw_copper"
         },
-        "title": "Copper Minion",
+        "title": "Recipe: Copper Minion",
         "description": [
             "",
             {
-                "text": "Gather ",
+                "text": "Items to gather:",
                 "color": "gray"
             },
             {
-                "text": "4x ",
-                "color": "gray"
+                "text": "\n4× ",
+                "color": "white"
             },
             {
                 "text": "Block of Copper",
                 "color": "aqua"
             },
             {
-                "text": ", ",
-                "color": "gray"
-            },
-            {
-                "text": "2x ",
-                "color": "gray"
+                "text": "\n2× ",
+                "color": "white"
             },
             {
                 "text": "Lightning Rod",
                 "color": "aqua"
             },
             {
-                "text": ", ",
-                "color": "gray"
-            },
-            {
-                "text": "2x ",
-                "color": "gray"
+                "text": "\n2× ",
+                "color": "white"
             },
             {
                 "text": "Observer",
                 "color": "aqua"
             },
             {
-                "text": " and ",
-                "color": "gray"
-            },
-            {
-                "text": "1x ",
-                "color": "gray"
+                "text": "\n1× ",
+                "color": "white"
             },
             {
                 "text": "Diamond Pickaxe",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "get ",
+                "color": "gray"
+            },
+            {
+                "text": "Block of Copper",
                 "color": "aqua"
             }
         ],

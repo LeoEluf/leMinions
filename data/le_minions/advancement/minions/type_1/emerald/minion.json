@@ -19,19 +19,27 @@
                 }
             }
         },
-        "title": "First Emerald Minion",
+        "title": "Emerald Minion",
         "description": [
             "",
             {
-                "text": "Craft your first ",
+                "text": "Craft an ",
                 "color": "gray"
             },
             {
-                "text": "Emerald",
+                "text": "Emerald Minion",
                 "color": "aqua"
             },
             {
-                "text": " Minion",
+                "text": " and place it on a ",
+                "color": "gray"
+            },
+            {
+                "text": "barrel",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
                 "color": "gray"
             }
         ],

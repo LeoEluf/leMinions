@@ -26,6 +26,7 @@ data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinio
 execute if data entity @s data{type:"1"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value -1
 execute if data entity @s data{type:"2"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value -1
 execute if data entity @s data{type:"3"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value 0
+execute if data entity @s data{type:"6"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value -1
 # Wood minions start with the north planting side; the menu button in slot 13 changes it.
 execute if data entity @s data{type:"4"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.wood set value {dir:"north"}
 
@@ -55,6 +56,10 @@ data modify storage le_minions:stats temp set from entity @e[tag=leMinions.new_m
 function le_minions:minions/new/set_armorstand with storage le_minions:stats temp
 execute if data storage le_minions:stats temp.offhand run data modify entity @e[tag=leMinions.minion_as,tag=leMinions.new_minion,limit=1,type=armor_stand] equipment.offhand set from storage le_minions:stats temp.offhand
 data remove storage le_minions:stats temp
+# A look carried by the egg goes over the catalog clothes.
+execute as @e[tag=leMinions.new_minion,limit=1,type=marker] at @s if data entity @s data.leMinions.look run function le_minions:minions/look/apply
+# The hourly rate starts now; the total produced came with the egg.
+execute as @e[tag=leMinions.new_minion,limit=1,type=marker] run function le_minions:minions/stats/rate_start
 
 #start menu
 execute as @e[tag=leMinions.new_minion,limit=1,sort=nearest,type=marker] at @s run function le_minions:minions/ui/pages/root/open
@@ -62,6 +67,9 @@ execute as @e[tag=leMinions.new_minion,limit=1,sort=nearest,type=marker] at @s p
 
 #advancement: only here, after every entity and the menu exist
 execute if score @s leMinions.actor matches 1.. run function le_minions:progress/actor {adv:"ready_to_work"}
+execute if score @s leMinions.actor matches 1.. run scoreboard players operation #branch_actor leMinions.temp = @s leMinions.actor
+execute if score @s leMinions.actor matches 1.. as @a if score @s leMinions.player_id = #branch_actor leMinions.temp run tag @s add leMinions.branch
+execute if entity @a[tag=leMinions.branch] as @e[tag=leMinions.new_minion,limit=1,type=marker] run function le_minions:progress/upgrades/branch
 
 #sound
 function le_minions:sound/install

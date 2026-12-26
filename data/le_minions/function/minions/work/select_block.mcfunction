@@ -19,6 +19,7 @@ execute if data storage le_minions:stats final_block{work:"plant"} run data modi
 execute if data storage le_minions:stats final_block{work:"till"} run data modify storage le_minions:stats final_block.animation set value "break"
 execute if data storage le_minions:stats final_block{work:"harvest"} run data modify storage le_minions:stats final_block.animation set value "break"
 execute if data storage le_minions:stats final_block{work:"grow"} run data modify storage le_minions:stats final_block.animation set value "place"
+execute if data storage le_minions:stats final_block{work:"cast"} run data modify storage le_minions:stats final_block.animation set value "break"
 
 #finish
 function le_minions:minions/work/finish/choose with storage le_minions:stats final_block

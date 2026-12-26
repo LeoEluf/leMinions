@@ -13,6 +13,7 @@ execute if score @s leMinions.f_fam matches 2 run data modify storage le_minions
 execute if score @s leMinions.f_fam matches 3 run data modify storage le_minions:panel flt.f set value "Farming"
 execute if score @s leMinions.f_fam matches 4 run data modify storage le_minions:panel flt.f set value "Trees"
 execute if score @s leMinions.f_fam matches 5 run data modify storage le_minions:panel flt.f set value "Mobs"
+execute if score @s leMinions.f_fam matches 6 run data modify storage le_minions:panel flt.f set value "Fishing"
 tellraw @s ""
 tellraw @s ["",{"text":"LeMinions","color":"#9FE2BF","bold":true},{"text":"  |  ","color":"dark_gray"},{"text":"Minion list","color":"white","bold":true}]
 tellraw @s ""

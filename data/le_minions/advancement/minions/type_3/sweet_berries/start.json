@@ -3,55 +3,55 @@
         "icon": {
             "id": "minecraft:sweet_berries"
         },
-        "title": "Sweet Berries Minion",
+        "title": "Recipe: Sweet Berries Minion",
         "description": [
             "",
             {
-                "text": "Gather ",
+                "text": "Items to gather:",
                 "color": "gray"
             },
             {
-                "text": "4x ",
-                "color": "gray"
+                "text": "\n4× ",
+                "color": "white"
             },
             {
                 "text": "Sweet Berries",
                 "color": "aqua"
             },
             {
-                "text": ", ",
-                "color": "gray"
-            },
-            {
-                "text": "2x ",
-                "color": "gray"
+                "text": "\n2× ",
+                "color": "white"
             },
             {
                 "text": "Bone Block",
                 "color": "aqua"
             },
             {
-                "text": ", ",
-                "color": "gray"
-            },
-            {
-                "text": "2x ",
-                "color": "gray"
+                "text": "\n2× ",
+                "color": "white"
             },
             {
                 "text": "Spruce Leaves",
                 "color": "aqua"
             },
             {
-                "text": " and ",
-                "color": "gray"
-            },
-            {
-                "text": "1x ",
-                "color": "gray"
+                "text": "\n1× ",
+                "color": "white"
             },
             {
                 "text": "Diamond Hoe",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "get ",
+                "color": "gray"
+            },
+            {
+                "text": "Sweet Berries",
                 "color": "aqua"
             }
         ],

@@ -19,19 +19,27 @@
                 }
             }
         },
-        "title": "First Glowstone Minion",
+        "title": "Glowstone Minion",
         "description": [
             "",
             {
-                "text": "Craft your first ",
+                "text": "Craft a ",
                 "color": "gray"
             },
             {
-                "text": "Glowstone",
+                "text": "Glowstone Minion",
                 "color": "aqua"
             },
             {
-                "text": " Minion",
+                "text": " and place it on a ",
+                "color": "gray"
+            },
+            {
+                "text": "barrel",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
                 "color": "gray"
             }
         ],

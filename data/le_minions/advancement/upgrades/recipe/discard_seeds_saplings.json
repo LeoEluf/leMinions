@@ -1,0 +1,118 @@
+{
+    "parent": "le_minions:upgrades/guide/growing",
+    "display": {
+        "icon": {
+            "id": "minecraft:lava_bucket"
+        },
+        "title": "Recipe: Discard Seeds & Saplings",
+        "description": [
+            "",
+            {
+                "text": "Items to gather:",
+                "color": "gray"
+            },
+            {
+                "text": "\n4× ",
+                "color": "white"
+            },
+            {
+                "text": "Cactus",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Hopper",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Composter",
+                "color": "aqua"
+            },
+            {
+                "text": "\n1× ",
+                "color": "white"
+            },
+            {
+                "text": "Lava Bucket",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "place a ",
+                "color": "gray"
+            },
+            {
+                "text": "farming",
+                "color": "aqua"
+            },
+            {
+                "text": " or ",
+                "color": "gray"
+            },
+            {
+                "text": "tree minion",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "cactus": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:cactus"
+                    }
+                ]
+            }
+        },
+        "hopper": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:hopper"
+                    }
+                ]
+            }
+        },
+        "composter": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:composter"
+                    }
+                ]
+            }
+        },
+        "lava_bucket": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:lava_bucket"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/discard_seeds_saplings"
+        ]
+    }
+}

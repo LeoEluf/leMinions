@@ -11,6 +11,7 @@ execute if score .pause_f2 leMinions.config matches 1 if score #fam leMinions.te
 execute if score .pause_f3 leMinions.config matches 1 if score #fam leMinions.temp matches 3 run scoreboard players set #why leMinions.temp 2
 execute if score .pause_f4 leMinions.config matches 1 if score #fam leMinions.temp matches 4 run scoreboard players set #why leMinions.temp 2
 execute if score .pause_f5 leMinions.config matches 1 if score #fam leMinions.temp matches 5 run scoreboard players set #why leMinions.temp 2
+execute if score .pause_f6 leMinions.config matches 1 if score #fam leMinions.temp matches 6 run scoreboard players set #why leMinions.temp 2
 execute if score .pause_hostile leMinions.config matches 1 if data storage le_minions:panel row{hostile:1b} run scoreboard players set #why leMinions.temp 2
 execute if data storage le_minions:panel row{off:1b} run scoreboard players set #why leMinions.temp 1
 execute if data storage le_minions:panel row{peace:1b,off:1b} run scoreboard players set #why leMinions.temp 3

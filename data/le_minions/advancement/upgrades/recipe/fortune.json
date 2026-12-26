@@ -1,0 +1,110 @@
+{
+    "parent": "le_minions:upgrades/guide/mining",
+    "display": {
+        "icon": {
+            "id": "minecraft:netherite_pickaxe"
+        },
+        "title": "Recipe: Fortune",
+        "description": [
+            "",
+            {
+                "text": "Items to gather:",
+                "color": "gray"
+            },
+            {
+                "text": "\n4× ",
+                "color": "white"
+            },
+            {
+                "text": "Block of Emerald",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Totem of Undying",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Block of Lapis Lazuli",
+                "color": "aqua"
+            },
+            {
+                "text": "\n1× ",
+                "color": "white"
+            },
+            {
+                "text": "Netherite Pickaxe",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "place a ",
+                "color": "gray"
+            },
+            {
+                "text": "mining minion",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "emerald_block": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:emerald_block"
+                    }
+                ]
+            }
+        },
+        "totem_of_undying": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:totem_of_undying"
+                    }
+                ]
+            }
+        },
+        "lapis_block": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:lapis_block"
+                    }
+                ]
+            }
+        },
+        "netherite_pickaxe": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:netherite_pickaxe"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/fortune"
+        ]
+    }
+}

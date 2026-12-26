@@ -1,0 +1,110 @@
+{
+    "parent": "le_minions:upgrades/guide/workshop",
+    "display": {
+        "icon": {
+            "id": "minecraft:crafter"
+        },
+        "title": "Recipe: Compactor",
+        "description": [
+            "",
+            {
+                "text": "Items to gather:",
+                "color": "gray"
+            },
+            {
+                "text": "\n4× ",
+                "color": "white"
+            },
+            {
+                "text": "Block of Iron",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Piston",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Block of Redstone",
+                "color": "aqua"
+            },
+            {
+                "text": "\n1× ",
+                "color": "white"
+            },
+            {
+                "text": "Crafter",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "place ",
+                "color": "gray"
+            },
+            {
+                "text": "any minion",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "iron_block": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:iron_block"
+                    }
+                ]
+            }
+        },
+        "piston": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:piston"
+                    }
+                ]
+            }
+        },
+        "redstone_block": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:redstone_block"
+                    }
+                ]
+            }
+        },
+        "crafter": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:crafter"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/compactor"
+        ]
+    }
+}

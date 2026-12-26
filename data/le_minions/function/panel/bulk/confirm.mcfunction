@@ -16,6 +16,7 @@ execute if score #code leMinions.temp matches 401 run scoreboard players set .pa
 execute if score #code leMinions.temp matches 401 run scoreboard players set .pause_f3 leMinions.config 0
 execute if score #code leMinions.temp matches 401 run scoreboard players set .pause_f4 leMinions.config 0
 execute if score #code leMinions.temp matches 401 run scoreboard players set .pause_f5 leMinions.config 0
+execute if score #code leMinions.temp matches 401 run scoreboard players set .pause_f6 leMinions.config 0
 execute if score #code leMinions.temp matches 402 run scoreboard players set .pause_hostile leMinions.config 1
 execute if score #code leMinions.temp matches 403 run scoreboard players set .pause_hostile leMinions.config 0
 execute if score #code leMinions.temp matches 404 run scoreboard players set .export_pause leMinions.config 1
@@ -29,7 +30,9 @@ execute if score #code leMinions.temp matches 423 run scoreboard players set .pa
 execute if score #code leMinions.temp matches 414 run scoreboard players set .pause_f4 leMinions.config 1
 execute if score #code leMinions.temp matches 424 run scoreboard players set .pause_f4 leMinions.config 0
 execute if score #code leMinions.temp matches 415 run scoreboard players set .pause_f5 leMinions.config 1
+execute if score #code leMinions.temp matches 416 run scoreboard players set .pause_f6 leMinions.config 1
 execute if score #code leMinions.temp matches 425 run scoreboard players set .pause_f5 leMinions.config 0
+execute if score #code leMinions.temp matches 426 run scoreboard players set .pause_f6 leMinions.config 0
 function le_minions:panel/apply
 execute if score #code leMinions.temp matches 400 run scoreboard players operation #in_paused leMinions.temp = #in_live leMinions.temp
 execute if score #code leMinions.temp matches 402 run scoreboard players operation #in_paused leMinions.temp = #in_live leMinions.temp
@@ -38,6 +41,7 @@ execute if score #code leMinions.temp matches 412 run scoreboard players operati
 execute if score #code leMinions.temp matches 413 run scoreboard players operation #in_paused leMinions.temp = #in_live leMinions.temp
 execute if score #code leMinions.temp matches 414 run scoreboard players operation #in_paused leMinions.temp = #in_live leMinions.temp
 execute if score #code leMinions.temp matches 415 run scoreboard players operation #in_paused leMinions.temp = #in_live leMinions.temp
+execute if score #code leMinions.temp matches 416 run scoreboard players operation #in_paused leMinions.temp = #in_live leMinions.temp
 execute if score #code leMinions.temp matches 400 run scoreboard players operation #in_paused leMinions.temp += #in_far leMinions.temp
 execute if score #code leMinions.temp matches 402 run scoreboard players operation #in_paused leMinions.temp += #in_far leMinions.temp
 execute if score #code leMinions.temp matches 411 run scoreboard players operation #in_paused leMinions.temp += #in_far leMinions.temp
@@ -45,6 +49,7 @@ execute if score #code leMinions.temp matches 412 run scoreboard players operati
 execute if score #code leMinions.temp matches 413 run scoreboard players operation #in_paused leMinions.temp += #in_far leMinions.temp
 execute if score #code leMinions.temp matches 414 run scoreboard players operation #in_paused leMinions.temp += #in_far leMinions.temp
 execute if score #code leMinions.temp matches 415 run scoreboard players operation #in_paused leMinions.temp += #in_far leMinions.temp
+execute if score #code leMinions.temp matches 416 run scoreboard players operation #in_paused leMinions.temp += #in_far leMinions.temp
 execute if score #code leMinions.temp matches 401 run function le_minions:panel/bulk/scope
 execute if score #code leMinions.temp matches 403 run function le_minions:panel/bulk/scope
 execute if score #code leMinions.temp matches 421 run function le_minions:panel/bulk/scope
@@ -52,6 +57,7 @@ execute if score #code leMinions.temp matches 422 run function le_minions:panel/
 execute if score #code leMinions.temp matches 423 run function le_minions:panel/bulk/scope
 execute if score #code leMinions.temp matches 424 run function le_minions:panel/bulk/scope
 execute if score #code leMinions.temp matches 425 run function le_minions:panel/bulk/scope
+execute if score #code leMinions.temp matches 426 run function le_minions:panel/bulk/scope
 scoreboard players operation #total leMinions.temp = #in_live leMinions.temp
 scoreboard players operation #total leMinions.temp += #in_far leMinions.temp
 scoreboard players operation #changed leMinions.temp = #in_paused leMinions.temp
@@ -77,18 +83,20 @@ execute if score #code leMinions.temp matches 423 run tellraw @a ["",{"text":"[L
 execute if score #code leMinions.temp matches 414 run tellraw @a ["",{"text":"[LeMinions] ","color":"#9FE2BF"},{"selector":"@s"},{"text":": pause trees minions.","color":"gray"}]
 execute if score #code leMinions.temp matches 424 run tellraw @a ["",{"text":"[LeMinions] ","color":"#9FE2BF"},{"selector":"@s"},{"text":": resume trees minions.","color":"gray"}]
 execute if score #code leMinions.temp matches 415 run tellraw @a ["",{"text":"[LeMinions] ","color":"#9FE2BF"},{"selector":"@s"},{"text":": pause mobs minions.","color":"gray"}]
+execute if score #code leMinions.temp matches 416 run tellraw @a ["",{"text":"[LeMinions] ","color":"#9FE2BF"},{"selector":"@s"},{"text":": pause fishing minions.","color":"gray"}]
 execute if score #code leMinions.temp matches 425 run tellraw @a ["",{"text":"[LeMinions] ","color":"#9FE2BF"},{"selector":"@s"},{"text":": resume mobs minions.","color":"gray"}]
+execute if score #code leMinions.temp matches 426 run tellraw @a ["",{"text":"[LeMinions] ","color":"#9FE2BF"},{"selector":"@s"},{"text":": resume fishing minions.","color":"gray"}]
 tellraw @s ""
 tellraw @s ["",{"text":"LeMinions","color":"#9FE2BF","bold":true},{"text":"  |  ","color":"dark_gray"},{"text":"Done","color":"white","bold":true}]
 tellraw @s ""
 execute if score #code leMinions.temp matches 400 run tellraw @s ["",{"text":"  ","color":"gray"},{"score":{"name":"#changed","objective":"leMinions.temp"},"color":"green","bold":true},{"text":" changed, ","color":"gray"},{"score":{"name":"#same","objective":"leMinions.temp"},"color":"white","bold":true},{"text":" already so","color":"gray"}]
 execute if score #code leMinions.temp matches 402 run tellraw @s ["",{"text":"  ","color":"gray"},{"score":{"name":"#changed","objective":"leMinions.temp"},"color":"green","bold":true},{"text":" changed, ","color":"gray"},{"score":{"name":"#same","objective":"leMinions.temp"},"color":"white","bold":true},{"text":" already so","color":"gray"}]
 execute if score #code leMinions.temp matches 404..405 run tellraw @s ["",{"text":"  ","color":"gray"},{"score":{"name":"#changed","objective":"leMinions.temp"},"color":"green","bold":true},{"text":" changed, ","color":"gray"},{"score":{"name":"#same","objective":"leMinions.temp"},"color":"white","bold":true},{"text":" already so","color":"gray"}]
-execute if score #code leMinions.temp matches 411..415 run tellraw @s ["",{"text":"  ","color":"gray"},{"score":{"name":"#changed","objective":"leMinions.temp"},"color":"green","bold":true},{"text":" changed, ","color":"gray"},{"score":{"name":"#same","objective":"leMinions.temp"},"color":"white","bold":true},{"text":" already so","color":"gray"}]
+execute if score #code leMinions.temp matches 411..416 run tellraw @s ["",{"text":"  ","color":"gray"},{"score":{"name":"#changed","objective":"leMinions.temp"},"color":"green","bold":true},{"text":" changed, ","color":"gray"},{"score":{"name":"#same","objective":"leMinions.temp"},"color":"white","bold":true},{"text":" already so","color":"gray"}]
 execute if score #code leMinions.temp matches 401 run tellraw @s ["",{"text":"  ","color":"gray"},{"score":{"name":"#changed","objective":"leMinions.temp"},"color":"green","bold":true},{"text":" resumed, ","color":"gray"},{"score":{"name":"#same","objective":"leMinions.temp"},"color":"white","bold":true},{"text":" unchanged","color":"gray","underlined":true,"hover_event":{"action":"show_text","value":"Already running, turned off at the barrel, Peaceful, or held by another pause"}}]
 execute if score #code leMinions.temp matches 403 run tellraw @s ["",{"text":"  ","color":"gray"},{"score":{"name":"#changed","objective":"leMinions.temp"},"color":"green","bold":true},{"text":" resumed, ","color":"gray"},{"score":{"name":"#same","objective":"leMinions.temp"},"color":"white","bold":true},{"text":" unchanged","color":"gray","underlined":true,"hover_event":{"action":"show_text","value":"Already running, turned off at the barrel, Peaceful, or held by another pause"}}]
-execute if score #code leMinions.temp matches 421..425 run tellraw @s ["",{"text":"  ","color":"gray"},{"score":{"name":"#changed","objective":"leMinions.temp"},"color":"green","bold":true},{"text":" resumed, ","color":"gray"},{"score":{"name":"#same","objective":"leMinions.temp"},"color":"white","bold":true},{"text":" unchanged","color":"gray","underlined":true,"hover_event":{"action":"show_text","value":"Already running, turned off at the barrel, Peaceful, or held by another pause"}}]
+execute if score #code leMinions.temp matches 421..426 run tellraw @s ["",{"text":"  ","color":"gray"},{"score":{"name":"#changed","objective":"leMinions.temp"},"color":"green","bold":true},{"text":" resumed, ","color":"gray"},{"score":{"name":"#same","objective":"leMinions.temp"},"color":"white","bold":true},{"text":" unchanged","color":"gray","underlined":true,"hover_event":{"action":"show_text","value":"Already running, turned off at the barrel, Peaceful, or held by another pause"}}]
 tellraw @s ""
-execute if score #code leMinions.temp matches 411..425 run tellraw @s ["",{"text":"‹","color":"#FF7F50","bold":true,"hover_event":{"action":"show_text","value":"Back to Pause by family"},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 9"}},{"text":"   ","color":"gray"},{"text":"⌂","color":"#FF7F50","bold":true,"hover_event":{"action":"show_text","value":"Home: the main menu"},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 1"}}]
-execute unless score #code leMinions.temp matches 411..425 run tellraw @s ["",{"text":"‹","color":"#FF7F50","bold":true,"hover_event":{"action":"show_text","value":"Back to Pause & export"},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 3"}},{"text":"   ","color":"gray"},{"text":"⌂","color":"#FF7F50","bold":true,"hover_event":{"action":"show_text","value":"Home: the main menu"},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 1"}}]
+execute if score #code leMinions.temp matches 411..426 run tellraw @s ["",{"text":"‹","color":"#FF7F50","bold":true,"hover_event":{"action":"show_text","value":"Back to Pause by family"},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 9"}},{"text":"   ","color":"gray"},{"text":"⌂","color":"#FF7F50","bold":true,"hover_event":{"action":"show_text","value":"Home: the main menu"},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 1"}}]
+execute unless score #code leMinions.temp matches 411..426 run tellraw @s ["",{"text":"‹","color":"#FF7F50","bold":true,"hover_event":{"action":"show_text","value":"Back to Pause & export"},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 3"}},{"text":"   ","color":"gray"},{"text":"⌂","color":"#FF7F50","bold":true,"hover_event":{"action":"show_text","value":"Home: the main menu"},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 1"}}]
 function le_minions:sound/menu_page

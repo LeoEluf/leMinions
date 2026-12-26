@@ -1,0 +1,118 @@
+{
+    "parent": "le_minions:upgrades/guide/hunting",
+    "display": {
+        "icon": {
+            "id": "minecraft:flint_and_steel"
+        },
+        "title": "Recipe: Kitchen",
+        "description": [
+            "",
+            {
+                "text": "Items to gather:",
+                "color": "gray"
+            },
+            {
+                "text": "\n4× ",
+                "color": "white"
+            },
+            {
+                "text": "Bricks",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Smoker",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Campfire",
+                "color": "aqua"
+            },
+            {
+                "text": "\n1× ",
+                "color": "white"
+            },
+            {
+                "text": "Flint and Steel",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "place a ",
+                "color": "gray"
+            },
+            {
+                "text": "mob minion",
+                "color": "aqua"
+            },
+            {
+                "text": " or ",
+                "color": "gray"
+            },
+            {
+                "text": "Fisher",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "bricks": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:bricks"
+                    }
+                ]
+            }
+        },
+        "smoker": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:smoker"
+                    }
+                ]
+            }
+        },
+        "campfire": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:campfire"
+                    }
+                ]
+            }
+        },
+        "flint_and_steel": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:flint_and_steel"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/cooking"
+        ]
+    }
+}

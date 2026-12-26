@@ -1,0 +1,25 @@
+{
+    "type": "minecraft:chest",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "le_minions:fish/fish",
+                    "weight": 170
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "le_minions:fish/junk",
+                    "weight": 20
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "le_minions:fish/treasure",
+                    "weight": 4
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,67 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:player_head",
+            "components": {
+                "minecraft:profile": {
+                    "id": [
+                        1407848408,
+                        -1792746691,
+                        2050311312,
+                        1228112651
+                    ],
+                    "properties": [
+                        {
+                            "name": "textures",
+                            "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTNlYTBmZDg5NTI0ZGIzZDdhMzU0NDkwNDkzMzgzMGI0ZmM4ODk5ZWY2MGMxMTNkOTQ4YmIzYzRmZTdhYWJiMSJ9fX0="
+                        }
+                    ]
+                }
+            }
+        },
+        "title": "Fisher Minion",
+        "description": [
+            "",
+            {
+                "text": "Craft a ",
+                "color": "gray"
+            },
+            {
+                "text": "Fisher Minion",
+                "color": "aqua"
+            },
+            {
+                "text": " and place it on a ",
+                "color": "gray"
+            },
+            {
+                "text": "barrel",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
+                "color": "gray"
+            }
+        ],
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "parent": "le_minions:minions/type_6/fish/start",
+    "criteria": {
+        "craft_minion": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_6/fish"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "craft_minion"
+        ]
+    ],
+    "rewards": {
+        "function": "le_minions:sound/craft_minion"
+    }
+}

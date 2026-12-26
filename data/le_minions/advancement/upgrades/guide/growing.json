@@ -1,0 +1,62 @@
+{
+    "parent": "le_minions:upgrades/root",
+    "display": {
+        "icon": {
+            "id": "minecraft:oak_sapling"
+        },
+        "title": "Green Thumbs",
+        "description": [
+            "",
+            {
+                "text": "Place a ",
+                "color": "gray"
+            },
+            {
+                "text": "farming",
+                "color": "aqua"
+            },
+            {
+                "text": " or ",
+                "color": "gray"
+            },
+            {
+                "text": "tree minion",
+                "color": "aqua"
+            },
+            {
+                "text": " to unlock:",
+                "color": "gray"
+            },
+            {
+                "text": "\n• ",
+                "color": "white"
+            },
+            {
+                "text": "Discard Seeds & Saplings",
+                "color": "aqua"
+            },
+            {
+                "text": "\n• ",
+                "color": "white"
+            },
+            {
+                "text": "Full Tree Cut",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "done": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/discard_seeds_saplings",
+            "le_minions:upgrades/full_tree_cut"
+        ]
+    }
+}

@@ -22,7 +22,15 @@
                 "color": "aqua"
             },
             {
-                "text": " with 10 minions.",
+                "text": ".",
+                "color": "gray"
+            },
+            {
+                "text": "\nTo collect: ",
+                "color": "yellow"
+            },
+            {
+                "text": "10 minions",
                 "color": "gray"
             }
         ],

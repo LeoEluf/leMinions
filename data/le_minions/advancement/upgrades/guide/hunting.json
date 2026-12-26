@@ -1,0 +1,63 @@
+{
+    "parent": "le_minions:upgrades/root",
+    "display": {
+        "icon": {
+            "id": "minecraft:iron_sword"
+        },
+        "title": "Open Season",
+        "description": [
+            "",
+            {
+                "text": "Place a ",
+                "color": "gray"
+            },
+            {
+                "text": "mob minion",
+                "color": "aqua"
+            },
+            {
+                "text": " to unlock:",
+                "color": "gray"
+            },
+            {
+                "text": "\n• ",
+                "color": "white"
+            },
+            {
+                "text": "Kitchen",
+                "color": "aqua"
+            },
+            {
+                "text": "\n• ",
+                "color": "white"
+            },
+            {
+                "text": "Looting",
+                "color": "aqua"
+            },
+            {
+                "text": "\n• ",
+                "color": "white"
+            },
+            {
+                "text": "More Mobs",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "done": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/cooking",
+            "le_minions:upgrades/looting",
+            "le_minions:upgrades/more_mobs"
+        ]
+    }
+}

@@ -19,7 +19,9 @@ execute if score #code leMinions.temp matches 423 run scoreboard players set #ki
 execute if score #code leMinions.temp matches 414 run scoreboard players set #kind leMinions.temp 1
 execute if score #code leMinions.temp matches 424 run scoreboard players set #kind leMinions.temp 1
 execute if score #code leMinions.temp matches 415 run scoreboard players set #kind leMinions.temp 1
+execute if score #code leMinions.temp matches 416 run scoreboard players set #kind leMinions.temp 1
 execute if score #code leMinions.temp matches 425 run scoreboard players set #kind leMinions.temp 1
+execute if score #code leMinions.temp matches 426 run scoreboard players set #kind leMinions.temp 1
 execute if score #code leMinions.temp matches 411 run scoreboard players set #arg leMinions.temp 1
 execute if score #code leMinions.temp matches 421 run scoreboard players set #arg leMinions.temp 1
 execute if score #code leMinions.temp matches 412 run scoreboard players set #arg leMinions.temp 2
@@ -29,7 +31,9 @@ execute if score #code leMinions.temp matches 423 run scoreboard players set #ar
 execute if score #code leMinions.temp matches 414 run scoreboard players set #arg leMinions.temp 4
 execute if score #code leMinions.temp matches 424 run scoreboard players set #arg leMinions.temp 4
 execute if score #code leMinions.temp matches 415 run scoreboard players set #arg leMinions.temp 5
+execute if score #code leMinions.temp matches 416 run scoreboard players set #arg leMinions.temp 6
 execute if score #code leMinions.temp matches 425 run scoreboard players set #arg leMinions.temp 5
+execute if score #code leMinions.temp matches 426 run scoreboard players set #arg leMinions.temp 6
 data modify storage le_minions:panel walk set value []
 data modify storage le_minions:panel walk set from storage le_minions:registry list
 function le_minions:panel/bulk/scope_next

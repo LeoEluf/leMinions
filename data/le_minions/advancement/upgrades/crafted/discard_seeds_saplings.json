@@ -1,24 +1,30 @@
 {
+    "parent": "le_minions:upgrades/recipe/discard_seeds_saplings",
     "display": {
         "icon": {
-            "id": "minecraft:composter",
-            "components": {
-                "minecraft:enchantment_glint_override": true
-            }
+            "id": "minecraft:composter"
         },
-        "title": "First Discard Seeds & Saplings Upgrade",
+        "title": "Discard Seeds & Saplings",
         "description": [
             "",
             {
-                "text": "Craft your first ",
+                "text": "Keeps ",
                 "color": "gray"
             },
             {
-                "text": "Discard Seeds & Saplings",
+                "text": "seeds and saplings",
                 "color": "aqua"
             },
             {
-                "text": " upgrade",
+                "text": " out of storage.",
+                "color": "gray"
+            },
+            {
+                "text": "\nWorks with: ",
+                "color": "yellow"
+            },
+            {
+                "text": "trees, wheat and beetroot",
                 "color": "gray"
             }
         ],
@@ -26,7 +32,6 @@
         "show_toast": true,
         "announce_to_chat": true
     },
-    "parent": "le_minions:upgrades/discard_seeds_saplings",
     "criteria": {
         "craft_upgrade": {
             "trigger": "minecraft:recipe_crafted",
@@ -41,6 +46,6 @@
         ]
     ],
     "rewards": {
-        "function": "le_minions:sound/craft_minion"
+        "function": "le_minions:progress/upgrades/crafted"
     }
 }

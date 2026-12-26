@@ -4,4 +4,5 @@
 # by_id: varied upgrades with category "area". time_pct multiplies the time between actions.
 # mob_extra / mob_extra_time_pct: More Mobs upgrade (extra mobs; multiplies the action time, after the area).
 # mob_limit: mobs alive at once (mob minions); mob_time_pct replaces time_pct for them.
-data modify storage le_minions:stats areas set value {base_radius:2,max_radius:5,min_ticks:200,mob_limit:3,mob_extra:2,mob_extra_time_pct:85,by_id:{area_7x7:{radius:3,time_pct:95,mob_time_pct:80,mob_limit:5}}}
+# fish_time_pct: the same for the fishing minion.
+data modify storage le_minions:stats areas set value {base_radius:2,max_radius:5,min_ticks:200,mob_limit:3,mob_extra:2,mob_extra_time_pct:85,by_id:{area_7x7:{radius:3,time_pct:95,mob_time_pct:80,fish_time_pct:80,mob_limit:5}}}

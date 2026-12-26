@@ -19,19 +19,27 @@
                 }
             }
         },
-        "title": "First Snow Minion",
+        "title": "Snow Minion",
         "description": [
             "",
             {
-                "text": "Craft your first ",
+                "text": "Craft a ",
                 "color": "gray"
             },
             {
-                "text": "Snow",
+                "text": "Snow Minion",
                 "color": "aqua"
             },
             {
-                "text": " Minion",
+                "text": " and place it on a ",
+                "color": "gray"
+            },
+            {
+                "text": "barrel",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
                 "color": "gray"
             }
         ],

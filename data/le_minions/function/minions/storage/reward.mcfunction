@@ -1,5 +1,6 @@
 execute store result score #roll_max leMinions.temp run data get entity @s data.leMinions.max_storage 1
 execute store result score #stock_used leMinions.temp run data get entity @s data.leMinions.item_count 1
+scoreboard players operation #made_from leMinions.temp = #stock_used leMinions.temp
 scoreboard players operation #roll_max leMinions.temp -= #stock_used leMinions.temp
 # Seed producing crops reserve one slot so a small harvest still fits.
 scoreboard players set #seed_max leMinions.temp 0
@@ -40,9 +41,13 @@ execute store result score #event_bonus leMinions.temp run data get storage le_m
 execute store result storage le_minions:stats event.chance int 1 run scoreboard players get #event_chance leMinions.temp
 scoreboard players set #seed_applied leMinions.temp 1
 execute if score #seed_max leMinions.temp matches 1.. store result score #seed_applied leMinions.temp run function le_minions:minions/storage/reward/seed
+execute if score #seed_applied leMinions.temp matches 1 if data entity @s data.leMinions.stats.secondary_item run function le_minions:minions/storage/reward/secondary
+execute if score #seed_applied leMinions.temp matches 1 run function le_minions:minions/event/roll
+# Statistics: every unit credited above, before the Compactor.
+execute store result score #made leMinions.temp run data get entity @s data.leMinions.item_count
+scoreboard players operation #made leMinions.temp -= #made_from leMinions.temp
+function le_minions:minions/stats/made
 execute unless score #seed_applied leMinions.temp matches 1 run return fail
-execute if data entity @s data.leMinions.stats.secondary_item run function le_minions:minions/storage/reward/secondary
-function le_minions:minions/event/roll
 # Upgrade: pack complete groups into blocks.
 execute if function le_minions:minions/upgrades/effects/compactor/active run function le_minions:minions/upgrades/effects/compactor/run
 return 1

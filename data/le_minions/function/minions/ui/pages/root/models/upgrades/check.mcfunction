@@ -19,3 +19,6 @@ execute unless data entity @s data.leMinions.ui.upgrades.19 if data block ~ ~ ~ 
 execute if data entity @s data.leMinions.ui.upgrades.20 if data block ~ ~ ~ Items[{Slot:19b}] unless data block ~ ~ ~ Items[{Slot:19b}].components."minecraft:custom_data".leMinions run function le_minions:minions/ui/action/upgrades/varied/replace {slot:"20",other:"19",pos:"19"}
 execute if score #slot_level leMinions.temp matches 4.. unless data entity @s data.leMinions.ui.upgrades.20 if data block ~ ~ ~ Items[{Slot:19b}] unless data block ~ ~ ~ Items[{Slot:19b}].components."minecraft:custom_data".leMinions run function le_minions:minions/ui/action/upgrades/varied/start {slot:"20",other:"19",pos:"19"}
 execute if score #slot_level leMinions.temp matches ..3 unless data entity @s data.leMinions.ui.upgrades.20 if data block ~ ~ ~ Items[{Slot:19b}] unless data block ~ ~ ~ Items[{Slot:19b}].components."minecraft:custom_data".leMinions run function le_minions:minions/level/slot/refuse {level:"4"}
+
+# Appearance
+execute if data block ~ ~ ~ Items[{Slot:12b}] unless data block ~ ~ ~ Items[{Slot:12b}].components."minecraft:custom_data".leMinions run function le_minions:minions/look/input

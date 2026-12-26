@@ -19,19 +19,27 @@
                 }
             }
         },
-        "title": "First Lapis Minion",
+        "title": "Lapis Minion",
         "description": [
             "",
             {
-                "text": "Craft your first ",
+                "text": "Craft a ",
                 "color": "gray"
             },
             {
-                "text": "Lapis",
+                "text": "Lapis Minion",
                 "color": "aqua"
             },
             {
-                "text": " Minion",
+                "text": " and place it on a ",
+                "color": "gray"
+            },
+            {
+                "text": "barrel",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
                 "color": "gray"
             }
         ],

@@ -14,7 +14,7 @@
         "description": [
             "",
             {
-                "text": "Plant and harvest ",
+                "text": "Harvest ",
                 "color": "gray"
             },
             {
@@ -22,7 +22,23 @@
                 "color": "aqua"
             },
             {
-                "text": " with 7 minions.",
+                "text": " and catch ",
+                "color": "gray"
+            },
+            {
+                "text": "fish",
+                "color": "aqua"
+            },
+            {
+                "text": ".",
+                "color": "gray"
+            },
+            {
+                "text": "\nTo collect: ",
+                "color": "yellow"
+            },
+            {
+                "text": "8 minions",
                 "color": "gray"
             }
         ],

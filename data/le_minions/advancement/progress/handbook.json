@@ -1,0 +1,48 @@
+{
+    "parent": "le_minions:progress/root",
+    "display": {
+        "icon": {
+            "id": "minecraft:written_book"
+        },
+        "title": "A Guide to Little Helpers",
+        "description": [
+            "",
+            {
+                "text": "Receive the ",
+                "color": "gray"
+            },
+            {
+                "text": "Minion Handbook",
+                "color": "aqua"
+            },
+            {
+                "text": ", with every recipe.",
+                "color": "gray"
+            },
+            {
+                "text": "\nLost it? ",
+                "color": "yellow"
+            },
+            {
+                "text": "Open ",
+                "color": "gray"
+            },
+            {
+                "text": "/trigger leMinions.config",
+                "color": "aqua"
+            },
+            {
+                "text": " and look under More.",
+                "color": "gray"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "received": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

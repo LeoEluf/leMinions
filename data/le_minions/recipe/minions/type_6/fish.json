@@ -1,0 +1,58 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.fish",
+    "category": "redstone",
+    "pattern": [
+        "aba",
+        "cdc",
+        "aba"
+    ],
+    "key": {
+        "a": [
+            "minecraft:cod"
+        ],
+        "b": [
+            "minecraft:nautilus_shell"
+        ],
+        "c": [
+            "minecraft:water_bucket"
+        ],
+        "d": [
+            "minecraft:fishing_rod"
+        ]
+    },
+    "result": {
+        "id": "minecraft:dolphin_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:dolphin_spawn_egg",
+                    "type": "6",
+                    "material": "fish",
+                    "time_action": "500",
+                    "level_schema": "1"
+                }
+            },
+            "minecraft:item_name": "§bFisher Minion",
+            "minecraft:lore": [
+                "§8≈ FISHING MINION",
+                " ",
+                "§8§oPatience, then dinner.",
+                " ",
+                "§7Catches: §fFish, junk, treasure",
+                "§7Needs: §f8 water around it",
+                " ",
+                "§e▶ §7Place on top of a §fbarrel",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

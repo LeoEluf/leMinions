@@ -8,15 +8,15 @@
         "description": [
             "",
             {
-                "text": "Give a minion some ",
+                "text": "Put ",
                 "color": "gray"
             },
             {
-                "text": "fuel",
+                "text": "coal",
                 "color": "aqua"
             },
             {
-                "text": ".",
+                "text": " or other fuel in a minion.",
                 "color": "gray"
             }
         ],

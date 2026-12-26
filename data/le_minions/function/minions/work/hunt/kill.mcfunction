@@ -10,6 +10,7 @@ data modify storage le_minions:stats loot_queue set from storage le_minions:stat
 function le_minions:minions/work/hunt/loot/sum
 execute store result score #loot_free leMinions.temp run data get entity @s data.leMinions.max_storage 1
 execute store result score #stock_used leMinions.temp run data get entity @s data.leMinions.item_count 1
+scoreboard players operation #made_from leMinions.temp = #stock_used leMinions.temp
 scoreboard players operation #loot_free leMinions.temp -= #stock_used leMinions.temp
 execute if score #loot_total leMinions.temp > #loot_free leMinions.temp run return run function le_minions:minions/work/hunt/loot/wait
 $data remove entity @s data.leMinions.hunt.mobs[{n:$(n)}]
@@ -21,6 +22,11 @@ data modify storage le_minions:stats loot_queue set from storage le_minions:stat
 function le_minions:minions/work/hunt/loot/deposit
 function le_minions:minions/level/xp
 function le_minions:minions/work/hunt/loot/event with storage le_minions:stats loot_event
+# Statistics: every unit credited above, before the Compactor. Then the experience of the mob.
+execute store result score #made leMinions.temp run data get entity @s data.leMinions.item_count
+scoreboard players operation #made leMinions.temp -= #made_from leMinions.temp
+function le_minions:minions/stats/made
+function le_minions:minions/work/hunt/exp/add
 execute if function le_minions:minions/upgrades/effects/compactor/active run function le_minions:minions/upgrades/effects/compactor/run
 tag @s add leMinions.ui_dirty
 $execute if entity @s[tag=leMinions.hunt_body] run function le_minions:minions/work/hunt/gone {n:$(n),effect:1}

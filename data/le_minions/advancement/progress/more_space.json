@@ -8,15 +8,15 @@
         "description": [
             "",
             {
-                "text": "Install a ",
+                "text": "Put a ",
                 "color": "gray"
             },
             {
-                "text": "storage upgrade",
+                "text": "chest",
                 "color": "aqua"
             },
             {
-                "text": ".",
+                "text": " or other storage in a minion.",
                 "color": "gray"
             }
         ],

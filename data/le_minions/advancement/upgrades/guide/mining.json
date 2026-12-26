@@ -1,0 +1,63 @@
+{
+    "parent": "le_minions:upgrades/root",
+    "display": {
+        "icon": {
+            "id": "minecraft:iron_pickaxe"
+        },
+        "title": "Rich Veins",
+        "description": [
+            "",
+            {
+                "text": "Place a ",
+                "color": "gray"
+            },
+            {
+                "text": "mining minion",
+                "color": "aqua"
+            },
+            {
+                "text": " to unlock:",
+                "color": "gray"
+            },
+            {
+                "text": "\n• ",
+                "color": "white"
+            },
+            {
+                "text": "Fortune",
+                "color": "aqua"
+            },
+            {
+                "text": "\n• ",
+                "color": "white"
+            },
+            {
+                "text": "Silk Touch",
+                "color": "aqua"
+            },
+            {
+                "text": "\n• ",
+                "color": "white"
+            },
+            {
+                "text": "Smelter",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "done": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "rewards": {
+        "recipes": [
+            "le_minions:upgrades/smelter",
+            "le_minions:upgrades/fortune",
+            "le_minions:upgrades/silk_touch"
+        ]
+    }
+}

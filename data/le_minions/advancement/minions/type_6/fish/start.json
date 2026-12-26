@@ -1,0 +1,85 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:cod"
+        },
+        "title": "Recipe: Fisher Minion",
+        "description": [
+            "",
+            {
+                "text": "Items to gather:",
+                "color": "gray"
+            },
+            {
+                "text": "\n4× ",
+                "color": "white"
+            },
+            {
+                "text": "Raw Cod",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Nautilus Shell",
+                "color": "aqua"
+            },
+            {
+                "text": "\n2× ",
+                "color": "white"
+            },
+            {
+                "text": "Water Bucket",
+                "color": "aqua"
+            },
+            {
+                "text": "\n1× ",
+                "color": "white"
+            },
+            {
+                "text": "Fishing Rod",
+                "color": "aqua"
+            },
+            {
+                "text": "\n\nTo unlock: ",
+                "color": "yellow"
+            },
+            {
+                "text": "get ",
+                "color": "gray"
+            },
+            {
+                "text": "Raw Cod",
+                "color": "aqua"
+            }
+        ],
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false
+    },
+    "parent": "le_minions:minions/farm",
+    "criteria": {
+        "material": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:cod"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "material"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "le_minions:minions/type_6/fish"
+        ]
+    }
+}

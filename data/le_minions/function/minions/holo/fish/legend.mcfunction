@@ -1,0 +1,3 @@
+# Actionbar summary, for the viewers only.
+execute if score #holo_red leMinions.temp matches 1.. run return run title @a[tag=leMinions.holo_viewer] actionbar [{text:"Water: ",color:"red"},{score:{name:"#holo_water",objective:"leMinions.temp"},color:"red"},{text:", needs ",color:"red"},{score:{name:"#fish_min",objective:"leMinions.temp"},color:"red"}]
+title @a[tag=leMinions.holo_viewer] actionbar [{text:"Ready. Water: ",color:"green"},{score:{name:"#holo_water",objective:"leMinions.temp"},color:"green"},{text:", needs ",color:"gray"},{score:{name:"#fish_min",objective:"leMinions.temp"},color:"gray"}]

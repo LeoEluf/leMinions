@@ -26,6 +26,7 @@ scoreboard objectives add leMinions.holo dummy
 scoreboard objectives add leMinions.holo_view dummy
 scoreboard objectives add leMinions.player_id dummy
 scoreboard objectives add leMinions.actor dummy
+scoreboard objectives add leMinions.rate_min dummy
 
 #Default score values
 # Minion levels: total XP for levels 2 to 5, and the base ticks worth 1 XP.
@@ -38,6 +39,8 @@ scoreboard players set #xp_ticks leMinions.temp 200
 scoreboard players set #xp_pending_actions leMinions.temp 30
 scoreboard players set #64 leMinions.temp 64
 scoreboard players set #100 leMinions.temp 100
+scoreboard players set #1200 leMinions.temp 1200
+scoreboard players set #7200 leMinions.temp 7200
 scoreboard players set #20 leMinions.temp 20
 scoreboard players set #10 leMinions.temp 10
 scoreboard players set #8 leMinions.temp 8
@@ -45,12 +48,14 @@ scoreboard players set #2 leMinions.temp 2
 # Rare work events: 1 chance in this number per productive action (0 turns them off).
 scoreboard players set #event_chance leMinions.temp 100
 scoreboard players set #-1 leMinions.temp -1
+# Most experience points a mob minion can hold (1395 = levels 0 to 30).
+scoreboard players set #exp_max leMinions.temp 1395
 
 # Minimum ticks between accepted hits of one player on minion mobs (10 = 0.5 s; 0 turns the cooldown off).
 scoreboard players set #hit_cooldown leMinions.temp 10
 
 # Raise when a release adds a marker migration. Markers whose cached revision differs rerun minions/schema_gate.
-scoreboard players set #schema_rev leMinions.temp 18
+scoreboard players set #schema_rev leMinions.temp 19
 
 execute unless score #peace_epoch leMinions.temp matches -2147483648..2147483647 run scoreboard players set #peace_epoch leMinions.temp 0
 
@@ -85,6 +90,7 @@ execute unless score .pause_f2 leMinions.config matches -2147483648..2147483647 
 execute unless score .pause_f3 leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_f3 leMinions.config 0
 execute unless score .pause_f4 leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_f4 leMinions.config 0
 execute unless score .pause_f5 leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_f5 leMinions.config 0
+execute unless score .pause_f6 leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_f6 leMinions.config 0
 execute unless score .pause_hostile leMinions.config matches -2147483648..2147483647 run scoreboard players set .pause_hostile leMinions.config 0
 execute unless score .export_pause leMinions.config matches -2147483648..2147483647 run scoreboard players set .export_pause leMinions.config 0
 execute unless score .has_manager leMinions.config matches -2147483648..2147483647 run scoreboard players set .has_manager leMinions.config 0

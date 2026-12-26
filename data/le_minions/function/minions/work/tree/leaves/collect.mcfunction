@@ -20,5 +20,7 @@ scoreboard players set #leaf_credited leMinions.temp 0
 execute store result score #leaf_credited leMinions.temp run function le_minions:minions/storage/change with storage le_minions:stats leaf_change
 data remove storage le_minions:stats leaf_change
 execute unless score #leaf_credited leMinions.temp matches 1 run return 0
+scoreboard players operation #made leMinions.temp = #leaf_total leMinions.temp
+function le_minions:minions/stats/made
 $execute as @e[type=item,tag=leMinions.leaf_drop] if items entity @s contents $(sapling) if score #leaf_total leMinions.temp matches 1.. run function le_minions:minions/work/tree/leaves/take
 return 1

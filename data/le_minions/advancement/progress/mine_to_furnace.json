@@ -8,7 +8,7 @@
         "description": [
             "",
             {
-                "text": "See a ",
+                "text": "Let a minion with ",
                 "color": "gray"
             },
             {
@@ -16,7 +16,7 @@
                 "color": "aqua"
             },
             {
-                "text": " produce a smelted item.",
+                "text": " smelt an item.",
                 "color": "gray"
             }
         ],

@@ -9,6 +9,7 @@ execute if data entity @s data.leMinions{type:"2"} run data modify storage le_mi
 execute if data entity @s data.leMinions{type:"3"} run data modify storage le_minions:panel e.fam set value 3
 execute if data entity @s data.leMinions{type:"4"} run data modify storage le_minions:panel e.fam set value 4
 execute if data entity @s data.leMinions{type:"5"} run data modify storage le_minions:panel e.fam set value 5
+execute if data entity @s data.leMinions{type:"6"} run data modify storage le_minions:panel e.fam set value 6
 execute store result storage le_minions:panel e.x int 1 run data get entity @s Pos[0]
 execute store result storage le_minions:panel e.y int 1 run data get entity @s Pos[1]
 execute store result storage le_minions:panel e.z int 1 run data get entity @s Pos[2]

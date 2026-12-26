@@ -41,4 +41,5 @@ execute if entity @s[tag=!leMinions.power_off] if score @s leMinions.capacity ma
 execute if entity @s[tag=leMinions.export,tag=!leMinions.power_off] unless score .export_pause leMinions.config matches 1 if score @s leMinions.maintenance = #maintenance leMinions.temp positioned ~ ~-2 ~ run function le_minions:minions/storage/export/start
 
 # Rebuild the menu only while a player can reach it; the dirty tag waits otherwise.
+execute if score #nearby leMinions.temp matches 1 unless score @s leMinions.rate_min = #minute leMinions.temp run function le_minions:minions/stats/minute
 execute if score #nearby leMinions.temp matches 1 if entity @s[tag=leMinions.ui_dirty] positioned ~ ~-1 ~ run function le_minions:minions/ui/refresh

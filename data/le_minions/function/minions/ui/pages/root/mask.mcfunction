@@ -26,6 +26,7 @@ execute if data entity @s data.leMinions{type:"2"} run data modify storage le_mi
 execute if data entity @s data.leMinions{type:"3"} run data modify storage le_minions:ui head.tag set value "§8✿ FARMING"
 execute if data entity @s data.leMinions{type:"4"} run data modify storage le_minions:ui head.tag set value "§8♣ TREE"
 execute if data entity @s data.leMinions{type:"5"} run data modify storage le_minions:ui head.tag set value "§8⚔ MOB"
+execute if data entity @s data.leMinions{type:"6"} run data modify storage le_minions:ui head.tag set value "§8≈ FISHING"
 execute store result score #time_action leMinions.temp run data get entity @s data.leMinions.time_action 10
 scoreboard players operation #time_action leMinions.temp /= #20 leMinions.temp
 execute store result storage le_minions:ui head.time_action float 0.1 run scoreboard players get #time_action leMinions.temp
@@ -33,13 +34,19 @@ data modify storage le_minions:ui head.time_action_txt set string storage le_min
 function le_minions:minions/ui/pages/root/models/minion_head/init with storage le_minions:ui head
 
 #Holographic plan (slot 3)
-data modify storage le_minions:ui mask[{Slot:3b}] set value {Slot:3b,id:"minecraft:stick",components:{"minecraft:custom_data":{leMinions:{cmd:"execute positioned ~ ~1 ~ run function le_minions:minions/ui/action/holo_plan"}},"minecraft:item_model":"minecraft:spyglass","minecraft:item_name":"§b◎ Holographic Plan","minecraft:lore":["§7Shows the work area for §f8s§7."," ","§a■ Green §7ready to work","§c■ Red §7no soil or support","§e■ Yellow §7something in the way"," ","§8Only you see the particles.","§e▶ §7Click: show area"]}}
+data modify storage le_minions:ui mask[{Slot:3b}] set value {Slot:3b,id:"minecraft:stick",components:{"minecraft:custom_data":{leMinions:{cmd:"execute positioned ~ ~1 ~ run function le_minions:minions/ui/action/holo_plan"}},"minecraft:item_model":"minecraft:spyglass","minecraft:item_name":"§b◎ Holographic Plan","minecraft:lore":["§7Shows the work area for §f8s§7."," ","§a■ Green §7ready to work","§c■ Red §7no soil, support or water","§e■ Yellow §7something in the way"," ","§8Only you see the particles."," ","§e▶ §7Click: show area"]}}
 
 #Power (slot 5): ON/OFF button with the status lines
 function le_minions:minions/ui/pages/root/models/power/button
 
 #Planting side (wood minions only; slot 22 is a filler icon for the other types)
 execute if data entity @s data.leMinions{type:"4"} run function le_minions:minions/ui/pages/root/models/tree/side
+
+#Stored mob experience (slot 13, mob minions only)
+execute if data entity @s data.leMinions{type:"5"} run function le_minions:minions/ui/pages/root/models/mob_exp/button
+
+#Appearance (slot 12)
+function le_minions:minions/ui/pages/root/models/look/button
 
 #Items Display (2x3 block: slots 6,7 / 15,16 / 24,25)
 function le_minions:minions/ui/pages/root/models/items_display/start
@@ -65,4 +72,4 @@ function le_minions:minions/ui/pages/root/models/storage_management/progress
 data remove storage le_minions:ui stock_summary
 
 #Remove Minion
-data modify storage le_minions:ui mask[{Slot:26b}] set value {Slot:26b,id:"stick",components:{"minecraft:custom_data":{leMinions:{cmd:"execute positioned ~ ~1 ~ run function le_minions:minions/ui/action/remove/start"}},"item_model":"barrier","minecraft:item_name":"§c✖ Pick Up Minion","minecraft:lore":["§7Gives back the minion","§7and everything it holds."," ","§e▶ §7Click: pick up"]}}
+data modify storage le_minions:ui mask[{Slot:26b}] set value {Slot:26b,id:"stick",components:{"minecraft:custom_data":{leMinions:{cmd:"execute positioned ~ ~1 ~ run function le_minions:minions/ui/action/remove/start"}},"item_model":"barrier","minecraft:item_name":"§c✖ Pick Up Minion","minecraft:lore":["§7You get back everything."," ","§e▶ §7Click: pick up"]}}

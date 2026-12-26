@@ -14,15 +14,23 @@
         "description": [
             "",
             {
-                "text": "From coal to netherite, dig up every ",
+                "text": "Dig up ",
                 "color": "gray"
             },
             {
-                "text": "ore",
+                "text": "ores",
                 "color": "aqua"
             },
             {
-                "text": " with 11 minions.",
+                "text": ", from coal to netherite.",
+                "color": "gray"
+            },
+            {
+                "text": "\nTo collect: ",
+                "color": "yellow"
+            },
+            {
+                "text": "11 minions",
                 "color": "gray"
             }
         ],

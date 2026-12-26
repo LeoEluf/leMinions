@@ -1,5 +1,5 @@
 ###type 2
-data modify storage le_minions:stats 2.layout set value "'§e▶ §7Place on a §fbarrel§7.', '§7Blocks go at §fbarrel height§7,', '§7around it. Each spot needs a', '§fsolid block below§7.', '§7Leave those spots §fempty§7.'"
+data modify storage le_minions:stats 2.layout set value "'§e▶ §7Place on: §fBarrel', '§b◎ §7Height: §fLevel with barrel', '§a✔ §7Needs: §fEmpty space around', '§6⬇ §7Below: §fSolid blocks'"
 
 data modify storage le_minions:stats 2.gravel set value {time_action: 200, color: "986894", profile: {id:[I;-179913475,-335461343,-1225947364,1674420365],properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGEzNzAwODk2MTE3ZmQ5NDg4OWIwMjE2ZDEyNGYxZTY3ZTRmMGU5Y2EzYjA0ZDE2OGY4NDlhMjk3YmUyMDQ3ZCJ9fX0="}]}, name: "§bGravel", block: "gravel", item: "gravel", count: 1, tool: "minecraft:wooden_shovel", sounds: {place: "playsound minecraft:block.gravel.place block @a[distance=..20,tag=!leMinions.mute_work] ~ ~ ~ 1 1 1", break: "playsound minecraft:block.gravel.break block @a[distance=..20,tag=!leMinions.mute_work] ~ ~ ~ 1 1 1"}}
 

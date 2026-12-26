@@ -4,6 +4,8 @@ execute as @e[tag=leMinions.minion_setup,tag=!leMinions.minion,type=marker] at @
 
 # Rotate background barrel reads across eight ticks.
 execute store result score #maintenance leMinions.temp run time query gametime
+scoreboard players operation #minute leMinions.temp = #maintenance leMinions.temp
+scoreboard players operation #minute leMinions.temp /= #1200 leMinions.temp
 scoreboard players operation #maintenance leMinions.temp %= #8 leMinions.temp
 
 # Each player marks the minions inside its own block interaction range (player/reach/).
@@ -27,6 +29,10 @@ execute as @e[tag=leMinions.minion_display,type=text_display,scores={leMinions.t
 # Personal preferences of new players, and queued actionbar alerts.
 execute as @a[tag=!leMinions.prefs] run function le_minions:panel/prefs_init
 execute if score #al_pending leMinions.temp matches 1.. run function le_minions:panel/alerts/flush
+
+# Minion Handbook of players who never received it.
+execute unless score #book_wait leMinions.temp matches 1.. run function le_minions:handbook/check
+scoreboard players remove #book_wait leMinions.temp 1
 
 #config
 execute as @a[scores={leMinions.config=1..},tag=!leMinions.panel_req] run function le_minions:panel/request

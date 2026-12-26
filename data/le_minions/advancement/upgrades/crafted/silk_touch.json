@@ -1,24 +1,30 @@
 {
+    "parent": "le_minions:upgrades/recipe/silk_touch",
     "display": {
         "icon": {
-            "id": "minecraft:feather",
-            "components": {
-                "minecraft:enchantment_glint_override": true
-            }
+            "id": "minecraft:feather"
         },
-        "title": "First Silk Touch Upgrade",
+        "title": "Silk Touch",
         "description": [
             "",
             {
-                "text": "Craft your first ",
+                "text": "Stores the ",
                 "color": "gray"
             },
             {
-                "text": "Silk Touch",
+                "text": "mined block",
                 "color": "aqua"
             },
             {
-                "text": " upgrade",
+                "text": " itself.",
+                "color": "gray"
+            },
+            {
+                "text": "\nWorks with: ",
+                "color": "yellow"
+            },
+            {
+                "text": "ores, glowstone, clay, amethyst",
                 "color": "gray"
             }
         ],
@@ -26,7 +32,6 @@
         "show_toast": true,
         "announce_to_chat": true
     },
-    "parent": "le_minions:upgrades/silk_touch",
     "criteria": {
         "craft_upgrade": {
             "trigger": "minecraft:recipe_crafted",
@@ -41,6 +46,6 @@
         ]
     ],
     "rewards": {
-        "function": "le_minions:sound/craft_minion"
+        "function": "le_minions:progress/upgrades/crafted"
     }
 }

@@ -14,6 +14,7 @@ execute if score #v leMinions.temp matches 10 run return run function le_minions
 execute if score #v leMinions.temp matches 12 run return run function le_minions:panel/diag/filters
 execute if score #v leMinions.temp matches 13 run return run function le_minions:panel/page/status
 execute if score #v leMinions.temp matches 14 run return run function le_minions:panel/page/links
+execute if score #v leMinions.temp matches 15 run return run function le_minions:handbook/request
 # 7: show problems · 8: view all minions.
 execute if score #v leMinions.temp matches 7..8 run scoreboard players set @s leMinions.f_fam 0
 execute if score #v leMinions.temp matches 7..8 run scoreboard players set @s leMinions.f_page 1

@@ -39,6 +39,8 @@ execute if entity @s[tag=leMinions.hunter] at @s run function le_minions:minions
 execute if data entity @s data.leMinions{type:"1",material:"snow"} run function le_minions:minions/head_refresh
 # Rev 18: work sounds copied into the marker gain the personal mute filter.
 execute unless entity @s[tag=leMinions.hunter] run function le_minions:panel/migrate_sounds with entity @s data.leMinions
+# Rev 19: the hourly rate starts measuring; the total starts at zero.
+function le_minions:minions/stats/rate_start
 tag @s remove leMinions.migration_pending
 scoreboard players operation @s leMinions.schema_rev = #schema_rev leMinions.temp
 return 1

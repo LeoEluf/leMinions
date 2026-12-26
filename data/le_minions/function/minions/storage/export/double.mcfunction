@@ -1,0 +1,20 @@
+# Executor: minion marker, positioned at the half of a double chest below its barrel. The other half is clockwise from
+# the facing for type=left and counterclockwise for type=right.
+execute if block ~ ~ ~ #le_minions:export_target[facing=north,type=left] positioned ~1 ~ ~ if block ~ ~ ~ #le_minions:export_target[facing=north,type=right] if data block ~ ~ ~ LootTable run return run scoreboard players set #export_loot leMinions.temp 1
+execute if block ~ ~ ~ #le_minions:export_target[facing=south,type=left] positioned ~-1 ~ ~ if block ~ ~ ~ #le_minions:export_target[facing=south,type=right] if data block ~ ~ ~ LootTable run return run scoreboard players set #export_loot leMinions.temp 1
+execute if block ~ ~ ~ #le_minions:export_target[facing=east,type=left] positioned ~ ~ ~1 if block ~ ~ ~ #le_minions:export_target[facing=east,type=right] if data block ~ ~ ~ LootTable run return run scoreboard players set #export_loot leMinions.temp 1
+execute if block ~ ~ ~ #le_minions:export_target[facing=west,type=left] positioned ~ ~ ~-1 if block ~ ~ ~ #le_minions:export_target[facing=west,type=right] if data block ~ ~ ~ LootTable run return run scoreboard players set #export_loot leMinions.temp 1
+execute if block ~ ~ ~ #le_minions:export_target[facing=north,type=right] positioned ~-1 ~ ~ if block ~ ~ ~ #le_minions:export_target[facing=north,type=left] if data block ~ ~ ~ LootTable run return run scoreboard players set #export_loot leMinions.temp 1
+execute if block ~ ~ ~ #le_minions:export_target[facing=south,type=right] positioned ~1 ~ ~ if block ~ ~ ~ #le_minions:export_target[facing=south,type=left] if data block ~ ~ ~ LootTable run return run scoreboard players set #export_loot leMinions.temp 1
+execute if block ~ ~ ~ #le_minions:export_target[facing=east,type=right] positioned ~ ~ ~-1 if block ~ ~ ~ #le_minions:export_target[facing=east,type=left] if data block ~ ~ ~ LootTable run return run scoreboard players set #export_loot leMinions.temp 1
+execute if block ~ ~ ~ #le_minions:export_target[facing=west,type=right] positioned ~ ~ ~1 if block ~ ~ ~ #le_minions:export_target[facing=west,type=left] if data block ~ ~ ~ LootTable run return run scoreboard players set #export_loot leMinions.temp 1
+function le_minions:minions/storage/export/container
+execute if score #exported leMinions.temp matches 1 run return 1
+execute if block ~ ~ ~ #le_minions:export_target[facing=north,type=left] positioned ~1 ~ ~ if block ~ ~ ~ #le_minions:export_target[facing=north,type=right] run return run function le_minions:minions/storage/export/container
+execute if block ~ ~ ~ #le_minions:export_target[facing=south,type=left] positioned ~-1 ~ ~ if block ~ ~ ~ #le_minions:export_target[facing=south,type=right] run return run function le_minions:minions/storage/export/container
+execute if block ~ ~ ~ #le_minions:export_target[facing=east,type=left] positioned ~ ~ ~1 if block ~ ~ ~ #le_minions:export_target[facing=east,type=right] run return run function le_minions:minions/storage/export/container
+execute if block ~ ~ ~ #le_minions:export_target[facing=west,type=left] positioned ~ ~ ~-1 if block ~ ~ ~ #le_minions:export_target[facing=west,type=right] run return run function le_minions:minions/storage/export/container
+execute if block ~ ~ ~ #le_minions:export_target[facing=north,type=right] positioned ~-1 ~ ~ if block ~ ~ ~ #le_minions:export_target[facing=north,type=left] run return run function le_minions:minions/storage/export/container
+execute if block ~ ~ ~ #le_minions:export_target[facing=south,type=right] positioned ~1 ~ ~ if block ~ ~ ~ #le_minions:export_target[facing=south,type=left] run return run function le_minions:minions/storage/export/container
+execute if block ~ ~ ~ #le_minions:export_target[facing=east,type=right] positioned ~ ~ ~-1 if block ~ ~ ~ #le_minions:export_target[facing=east,type=left] run return run function le_minions:minions/storage/export/container
+execute if block ~ ~ ~ #le_minions:export_target[facing=west,type=right] positioned ~ ~ ~1 if block ~ ~ ~ #le_minions:export_target[facing=west,type=left] run return run function le_minions:minions/storage/export/container

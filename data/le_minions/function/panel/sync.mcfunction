@@ -8,6 +8,7 @@ execute if score .pause_f2 leMinions.config matches 1 if data entity @s data.leM
 execute if score .pause_f3 leMinions.config matches 1 if data entity @s data.leMinions{type:"3"} run scoreboard players set #bulk leMinions.temp 1
 execute if score .pause_f4 leMinions.config matches 1 if data entity @s data.leMinions{type:"4"} run scoreboard players set #bulk leMinions.temp 1
 execute if score .pause_f5 leMinions.config matches 1 if data entity @s data.leMinions{type:"5"} run scoreboard players set #bulk leMinions.temp 1
+execute if score .pause_f6 leMinions.config matches 1 if data entity @s data.leMinions{type:"6"} run scoreboard players set #bulk leMinions.temp 1
 execute if score .pause_hostile leMinions.config matches 1 if entity @s[tag=leMinions.hostile] run scoreboard players set #bulk leMinions.temp 1
 execute if score #bulk leMinions.temp matches 1 if entity @s[tag=!leMinions.bulk_off] run function le_minions:panel/sync_pause
 execute if score #bulk leMinions.temp matches 0 if entity @s[tag=leMinions.bulk_off] run function le_minions:panel/sync_resume

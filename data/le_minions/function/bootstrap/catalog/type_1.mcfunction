@@ -5,7 +5,7 @@
 ### §2 - Uncommon
 ### §b - Common
 
-data modify storage le_minions:stats 1.layout set value "'§e▶ §7Place on a §fbarrel§7.', '§7It places and mines blocks at', '§fbarrel height§7, around it.', '§7Leave those spots §fempty§7.', '§8§oOther blocks are skipped.'"
+data modify storage le_minions:stats 1.layout set value "'§e▶ §7Place on: §fBarrel', '§b◎ §7Height: §fLevel with barrel', '§a✔ §7Needs: §fEmpty space around', '§d✦ §7Skips: §fOther blocks'"
 
 data modify storage le_minions:stats 1.cobblestone set value {time_action: 200, color: "11579568", profile: {id:[I;1085844244,-1446688870,-1996481596,2086116866],properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjljMzhmZTRmYzk4YTI0ODA3OWNkMDRjNjViNmJmZjliNDUwMTdmMTY0NjBkYWIzYzM0YzE3YmZjM2VlMWQyZiJ9fX0="}]}, name: "§bCobblestone", block: "cobblestone", item: "cobblestone", count: 1, tool: "minecraft:wooden_pickaxe", sounds: {place: "playsound minecraft:block.stone.place block @a[distance=..20,tag=!leMinions.mute_work] ~ ~ ~ 1 1 1", break: "playsound minecraft:block.stone.break block @a[distance=..20,tag=!leMinions.mute_work] ~ ~ ~ 1 1 1"}}
 

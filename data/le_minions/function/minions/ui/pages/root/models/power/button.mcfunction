@@ -8,8 +8,7 @@ execute if entity @s[tag=leMinions.power_off] run return run function le_minions
 function le_minions:minions/ui/pages/root/models/power/status
 execute if data entity @s data.leMinions.rare_events run function le_minions:minions/ui/pages/root/models/power/events with entity @s data.leMinions
 data modify storage le_minions:ui mask[{Slot:5b}].components."minecraft:lore" append value ' '
-data modify storage le_minions:ui mask[{Slot:5b}].components."minecraft:lore" append value '§7Turning it off stops work,'
-data modify storage le_minions:ui mask[{Slot:5b}].components."minecraft:lore" append value '§7growth, export and sounds.'
-data modify storage le_minions:ui mask[{Slot:5b}].components."minecraft:lore" append value '§7The menu and pickup still work.'
+data modify storage le_minions:ui mask[{Slot:5b}].components."minecraft:lore" append value '§7Off stops: §fwork, export, sounds'
+data modify storage le_minions:ui mask[{Slot:5b}].components."minecraft:lore" append value '§7Still works: §fmenu and pickup'
 data modify storage le_minions:ui mask[{Slot:5b}].components."minecraft:lore" append value ' '
 data modify storage le_minions:ui mask[{Slot:5b}].components."minecraft:lore" append value '§e▶ §7Click: turn off'

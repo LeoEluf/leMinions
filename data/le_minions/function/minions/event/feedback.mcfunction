@@ -4,6 +4,7 @@ execute if data entity @s data.leMinions{type:"2"} run data modify storage le_mi
 execute if data entity @s data.leMinions{type:"3"} run data modify storage le_minions:stats event.label set value "Bountiful harvest"
 execute if data entity @s data.leMinions{type:"4"} run data modify storage le_minions:stats event.label set value "Exceptional tree"
 execute if data entity @s data.leMinions{type:"5"} run data modify storage le_minions:stats event.label set value "Prized quarry"
+execute if data entity @s data.leMinions{type:"6"} run data modify storage le_minions:stats event.label set value "Big catch"
 data modify storage le_minions:stats event.name set from entity @s data.leMinions.stats.name
 
 # Local counter, shown in the menu's On/Off button. It stays with this placed minion only.

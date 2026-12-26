@@ -13,3 +13,4 @@ execute if score @s leMinions.f_fam matches 2 unless score #fam leMinions.temp m
 execute if score @s leMinions.f_fam matches 3 unless score #fam leMinions.temp matches 3 run scoreboard players set #m leMinions.temp 0
 execute if score @s leMinions.f_fam matches 4 unless score #fam leMinions.temp matches 4 run scoreboard players set #m leMinions.temp 0
 execute if score @s leMinions.f_fam matches 5 unless score #fam leMinions.temp matches 5 run scoreboard players set #m leMinions.temp 0
+execute if score @s leMinions.f_fam matches 6 unless score #fam leMinions.temp matches 6 run scoreboard players set #m leMinions.temp 0

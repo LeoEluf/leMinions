@@ -1,5 +1,5 @@
 {
-    "parent": "le_minions:progress/root",
+    "parent": "le_minions:progress/handbook",
     "display": {
         "icon": {
             "id": "minecraft:player_head",
@@ -448,6 +448,12 @@
             "conditions": {
                 "recipes": "le_minions:minions/type_5/slime"
             }
+        },
+        "fish": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:minions/type_6/fish"
+            }
         }
     },
     "requirements": [
@@ -519,7 +525,8 @@
             "mob_creeper",
             "mob_blaze",
             "mob_enderman",
-            "mob_slime"
+            "mob_slime",
+            "fish"
         ]
     ],
     "rewards": {

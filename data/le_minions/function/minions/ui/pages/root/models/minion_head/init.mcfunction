@@ -12,7 +12,8 @@ data modify storage le_minions:ui level_text set value {}
 data modify storage le_minions:ui level_text.name set from storage le_minions:ui head.name
 function le_minions:minions/level/menu/head
 
-# Click hint and command
+# Click hint and command, always after an empty line
+data modify storage le_minions:ui head_item.components.lore append value ' '
 execute unless data entity @s data.leMinions.ui{help:1b} run data modify storage le_minions:ui head_item.components.lore append value '§e▶ §7Click: help'
 execute if data entity @s data.leMinions.ui{help:1b} run data modify storage le_minions:ui head_item.components.lore append value '§e▶ §7Click: stats'
 data modify storage le_minions:ui head_item.components."minecraft:custom_data".leMinions.cmd set value "function le_minions:minions/ui/action/toggle_help"

@@ -82,12 +82,15 @@ data modify storage le_minions:stats admin.list.t5 append value {type:"5",materi
 data modify storage le_minions:stats admin.list.t5 append value {type:"5",material:"blaze",spawn_egg:"minecraft:blaze_spawn_egg",time_action:"1500"}
 data modify storage le_minions:stats admin.list.t5 append value {type:"5",material:"enderman",spawn_egg:"minecraft:enderman_spawn_egg",time_action:"1800"}
 data modify storage le_minions:stats admin.list.t5 append value {type:"5",material:"slime",spawn_egg:"minecraft:slime_spawn_egg",time_action:"900"}
+data modify storage le_minions:stats admin.eggs."6".fish set value {type:"6",material:"fish",spawn_egg:"minecraft:dolphin_spawn_egg",time_action:"500"}
+data modify storage le_minions:stats admin.list.t6 set value [{type:"6",material:"fish",spawn_egg:"minecraft:dolphin_spawn_egg",time_action:"500"}]
 data modify storage le_minions:stats admin.list.all set value []
 data modify storage le_minions:stats admin.list.all append from storage le_minions:stats admin.list.t1[]
 data modify storage le_minions:stats admin.list.all append from storage le_minions:stats admin.list.t2[]
 data modify storage le_minions:stats admin.list.all append from storage le_minions:stats admin.list.t3[]
 data modify storage le_minions:stats admin.list.all append from storage le_minions:stats admin.list.t4[]
 data modify storage le_minions:stats admin.list.all append from storage le_minions:stats admin.list.t5[]
+data modify storage le_minions:stats admin.list.all append from storage le_minions:stats admin.list.t6[]
 # Upgrade items, index = trigger value - 2000. Varied items are copied from their own catalog.
 data modify storage le_minions:stats admin.upg append value {}
 data modify storage le_minions:stats admin.upg[-1].item set from storage le_minions:stats upgrades.varied[{id:"discard_seeds_saplings"}].item

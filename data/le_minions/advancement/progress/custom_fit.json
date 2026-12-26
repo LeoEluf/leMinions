@@ -8,15 +8,15 @@
         "description": [
             "",
             {
-                "text": "Install a ",
+                "text": "Put a crafted ",
                 "color": "gray"
             },
             {
-                "text": "minion upgrade",
+                "text": "upgrade",
                 "color": "aqua"
             },
             {
-                "text": ".",
+                "text": " in a minion.",
                 "color": "gray"
             }
         ],

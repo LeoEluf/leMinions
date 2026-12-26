@@ -14,7 +14,7 @@
         "description": [
             "",
             {
-                "text": "Quarry the ",
+                "text": "Quarry ",
                 "color": "gray"
             },
             {
@@ -22,7 +22,15 @@
                 "color": "aqua"
             },
             {
-                "text": " with 15 minions.",
+                "text": ".",
+                "color": "gray"
+            },
+            {
+                "text": "\nTo collect: ",
+                "color": "yellow"
+            },
+            {
+                "text": "15 minions",
                 "color": "gray"
             }
         ],
