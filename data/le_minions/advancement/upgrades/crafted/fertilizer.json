@@ -1,0 +1,59 @@
+{
+    "parent": "le_minions:upgrades/recipe/fertilizer",
+    "display": {
+        "icon": {
+            "id": "minecraft:bone_meal"
+        },
+        "title": "Fertilizer",
+        "description": [
+            "",
+            {
+                "text": "Turns spare ",
+                "color": "gray"
+            },
+            {
+                "text": "seeds",
+                "color": "aqua"
+            },
+            {
+                "text": " into ",
+                "color": "gray"
+            },
+            {
+                "text": "bone meal",
+                "color": "aqua"
+            },
+            {
+                "text": " for nearby crops.",
+                "color": "gray"
+            },
+            {
+                "text": "\nWorks with: ",
+                "color": "yellow"
+            },
+            {
+                "text": "wheat and beetroot",
+                "color": "gray"
+            }
+        ],
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "craft_upgrade": {
+            "trigger": "minecraft:recipe_crafted",
+            "conditions": {
+                "recipes": "le_minions:upgrades/fertilizer"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "craft_upgrade"
+        ]
+    ],
+    "rewards": {
+        "function": "le_minions:progress/upgrades/crafted"
+    }
+}

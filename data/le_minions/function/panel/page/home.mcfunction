@@ -11,7 +11,7 @@ tellraw @s ["",{"text":"  ","color":"gray"},{"text":"Visual","color":"aqua","und
 tellraw @s ["",{"text":"  ","color":"gray"},{"text":"Sounds & alerts","color":"aqua","underlined":true,"hover_event":{"action":"show_text","value":"Your own sounds and hotbar alerts"},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 5"}}]
 tellraw @s ""
 tellraw @s ["",{"text":"More","color":"#CCCCFF","bold":true,"hover_event":{"action":"show_text","value":"About LeMinions"}}]
-tellraw @s ["",{"text":"  ","color":"gray"},{"text":"Minion Handbook","color":"aqua","underlined":true,"hover_event":{"action":"show_text","value":"Get another copy of the help book. Only you receive it."},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 15"}}]
+tellraw @s ["",{"text":"  ","color":"gray"},{"text":"Minion Handbook","color":"aqua","underlined":true,"hover_event":{"action":"show_text","value":"Get the help book, or update the one you carry. Only you receive it."},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 15"}}]
 tellraw @s ["",{"text":"  ","color":"gray"},{"text":"Links","color":"aqua","underlined":true,"hover_event":{"action":"show_text","value":"Download pages, source code and bug reports"},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 14"}}]
 tellraw @s ["",{"text":"  ","color":"gray"},{"text":"Help","color":"aqua","underlined":true,"hover_event":{"action":"show_text","value":"How resuming and permissions work"},"click_event":{"action":"run_command","command":"/trigger leMinions.config set 2"}}]
 tellraw @s ""

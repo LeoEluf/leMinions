@@ -17,6 +17,8 @@ execute at @s run particle minecraft:wax_on ~ ~1 ~ 0.5 0.5 0.5 2 25 normal @a[ta
 execute at @s run particle minecraft:wax_on ~ ~1 ~ 0.5 0.5 0.5 2 6 normal @a[tag=leMinions.part_reduced]
 execute at @s run particle minecraft:happy_villager ~ ~1 ~ 0.4 0.5 0.4 0 15 normal @a[tag=!leMinions.part_off,tag=!leMinions.part_reduced]
 execute at @s run particle minecraft:happy_villager ~ ~1 ~ 0.4 0.5 0.4 0 4 normal @a[tag=leMinions.part_reduced]
+execute if data entity @s data.leMinions.bonus.rare at @s run particle minecraft:end_rod ~ ~1 ~ 0.4 0.5 0.4 0.03 12 normal @a[tag=!leMinions.part_off,tag=!leMinions.part_reduced]
+execute if data entity @s data.leMinions.bonus.rare at @s run particle minecraft:end_rod ~ ~1 ~ 0.4 0.5 0.4 0.03 3 normal @a[tag=leMinions.part_reduced]
 execute at @s run function le_minions:sound/rare_event
 execute at @s run function le_minions:minions/event/display with storage le_minions:stats event
 execute store result score #now leMinions.temp run time query gametime

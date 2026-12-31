@@ -42,6 +42,14 @@
             {
                 "text": "Full Tree Cut",
                 "color": "aqua"
+            },
+            {
+                "text": "\n• ",
+                "color": "white"
+            },
+            {
+                "text": "Fertilizer",
+                "color": "aqua"
             }
         ],
         "frame": "task",
@@ -56,7 +64,8 @@
     "rewards": {
         "recipes": [
             "le_minions:upgrades/discard_seeds_saplings",
-            "le_minions:upgrades/full_tree_cut"
+            "le_minions:upgrades/full_tree_cut",
+            "le_minions:upgrades/fertilizer"
         ]
     }
 }

@@ -17,4 +17,5 @@ execute store result entity @s data.leMinions.xp int 1 run scoreboard players ge
 data modify entity @s data.leMinions.xp_rem set value 0
 function le_minions:minions/level/apply
 tag @s add leMinions.ui_dirty
+function le_minions:minions/display/state
 $tellraw @a[tag=leMinions.admin_now] {text:"[Admin] Level set to $(level).",color:"green"}

@@ -19,6 +19,6 @@ execute if function le_minions:minions/upgrades/effects/pantry/active run functi
 function le_minions:minions/ui/pages/root/models/items_display/loop
 # Three slots are always shown. More types than that: slot 17 lists the rest; fewer: the free ones say so.
 execute if data storage le_minions:ui stock_display.entries[0] run function le_minions:minions/ui/pages/root/models/items_display/more
-execute if function le_minions:minions/upgrades/effects/pantry/active run function le_minions:minions/ui/pantry/empty
+execute if data storage le_minions:ui pantry_edit run function le_minions:minions/ui/pantry/empty
 function le_minions:minions/ui/pages/root/models/items_display/empty
 data remove storage le_minions:ui stock_display

@@ -13,6 +13,7 @@ data modify storage le_minions:stats pantry.add set value {}
 data modify storage le_minions:stats pantry.add.id set from entity @s data.leMinions.stats.seed_item
 execute if data storage le_minions:stats pantry.add.id run function le_minions:minions/ui/pantry/add with storage le_minions:stats pantry.add
 execute if data entity @s data.leMinions{type:"3",material:"wheat"} run function le_minions:minions/ui/pantry/add {id:"wheat_seeds"}
+execute if function le_minions:minions/upgrades/effects/fertilizer/active run function le_minions:minions/ui/pantry/add {id:"bone_meal"}
 execute if data entity @s data.leMinions{type:"5"} run function le_minions:minions/ui/pantry/mob with entity @s data.leMinions
 execute if data entity @s data.leMinions{type:"6"} run function le_minions:minions/ui/pantry/mob with entity @s data.leMinions
 data modify storage le_minions:stats pantry.queue set from storage le_minions:stats pantry.cands

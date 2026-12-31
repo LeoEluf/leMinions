@@ -43,11 +43,18 @@ scoreboard players set #seed_applied leMinions.temp 1
 execute if score #seed_max leMinions.temp matches 1.. store result score #seed_applied leMinions.temp run function le_minions:minions/storage/reward/seed
 execute if score #seed_applied leMinions.temp matches 1 if data entity @s data.leMinions.stats.secondary_item run function le_minions:minions/storage/reward/secondary
 execute if score #seed_applied leMinions.temp matches 1 run function le_minions:minions/event/roll
+# Bonus: chance of one more unit of the primary product, after the seeds took their reserved slot.
+execute if score #seed_applied leMinions.temp matches 1 if data entity @s data.leMinions.bonus.yield run data modify storage le_minions:stats perk_in set value {}
+execute if score #seed_applied leMinions.temp matches 1 if data entity @s data.leMinions.bonus.yield run data modify storage le_minions:stats perk_in.id set from storage le_minions:stats event.id
+execute if score #seed_applied leMinions.temp matches 1 if data entity @s data.leMinions.bonus.yield run function le_minions:minions/perks/yield
+
 # Statistics: every unit credited above, before the Compactor.
 execute store result score #made leMinions.temp run data get entity @s data.leMinions.item_count
 scoreboard players operation #made leMinions.temp -= #made_from leMinions.temp
 function le_minions:minions/stats/made
 execute unless score #seed_applied leMinions.temp matches 1 run return fail
+# Upgrade: spare seeds become bone meal.
+execute if entity @s[tag=leMinions.fertilizer] run function le_minions:minions/upgrades/effects/fertilizer/convert
 # Upgrade: pack complete groups into blocks.
 execute if function le_minions:minions/upgrades/effects/compactor/active run function le_minions:minions/upgrades/effects/compactor/run
 return 1

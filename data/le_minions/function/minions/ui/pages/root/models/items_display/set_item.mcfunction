@@ -1,2 +1,4 @@
-# pages/root/models/items_display/set_item.mcfunction
-$data modify storage le_minions:ui mask[{Slot:$(slot)b}] set value {Slot:$(slot)b,count:$(take),id:"$(id)",components:{"minecraft:custom_data":{leMinions:{cmd:'function le_minions:minions/ui/action/take_item {item:"$(id)",count:$(take)}'}},"minecraft:lore":['§7Stored: §f$(count)',' ','§e▶ §7Click: take $(take)']}}
+# Arguments: slot, id, count, take, half. The icon keeps the real amount as its count (ui/right_click works with any count;
+# with 1 item, left and right click both take it).
+$data modify storage le_minions:ui mask[{Slot:$(slot)b}] set value {Slot:$(slot)b,count:$(take),id:"$(id)",components:{"minecraft:custom_data":{leMinions:{cmd:'function le_minions:minions/ui/action/take_item {item:"$(id)",count:$(take)}',rcmd:'function le_minions:minions/ui/action/take_item {item:"$(id)",count:$(half)}',scmd:'function le_minions:minions/ui/action/collect_all/give_entry {item:"$(id)"}'}},"minecraft:lore":['§7Stored: §f$(count)',' ','§e▶ §7Click: take $(take)','§e▶ §7Right-click: take half ($(half))','§e▶ §7Shift-click: take all']}}
+$execute if data storage le_minions:ui mask[{Slot:$(slot)b,count:1}] run data remove storage le_minions:ui mask[{Slot:$(slot)b}].components."minecraft:lore"[3]

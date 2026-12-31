@@ -21,27 +21,28 @@ Inspired by Hypixel SkyBlock, LeMinions adds craftable helpers for mining, gathe
 
 ## Installation
 
-1. Download the [current source archive](https://github.com/LeoEluf/leMinions/archive/refs/heads/main.zip) and extract it.
-2. Move the extracted `leMinions-main` folder into your world's `datapacks` folder. `pack.mcmeta` and `data/` must be directly inside that folder.
+1. Download the ZIP from the [latest release](https://github.com/LeoEluf/leMinions/releases/latest).
+2. Move it into your world's `datapacks` folder. There is no need to extract it. If you prefer a folder, `pack.mcmeta` and `data/` must be directly inside it.
 3. Enter the world and run `/reload`. Use `/datapack list enabled` to confirm that LeMinions loaded.
 
-For an existing installation, make a world backup first and replace the old LeMinions folder. Keep only one copy of the datapack enabled.
+For an existing installation, make a world backup first and remove the old LeMinions ZIP or folder. Keep only one copy of the datapack enabled.
 
 ## Getting started
 
 1. Craft a minion from its recipe. Recipe advancements help reveal the available types.
 2. Place a barrel with free space above it, then use the minion item on top of the barrel.
-3. Prepare the surrounding work area: click the minion head in the menu to read what it needs.
+3. Prepare the surrounding work area: point at the minion head in the menu to read what it needs.
 4. Open the barrel to collect resources, equip storage and fuel, or configure extraction.
 
 For a quick demonstration, watch the [LeMinions video](https://youtu.be/j01QNZviIbw).
 
 ## Minion Handbook
 
-Every player receives a help book once, on the first visit to a world with the datapack. Worlds that already had LeMinions count too. It covers the first steps, the barrel menu, levels, the settings panel and fixes for common problems, and it has a page with the 3×3 recipe of each of the 69 minions and 11 upgrades. Click the underlined text to move between pages.
+Every player receives a help book once, on the first visit to a world with the datapack. Worlds that already had LeMinions count too. It covers the first steps, levels, storage and fuel items, chest export and the settings panel, and it has a page with the 3×3 recipe of each of the 69 minions and 12 upgrades. Click the underlined text to move between pages.
 
 - With a full inventory the book waits until you free one slot.
 - Lost it? Open `/trigger leMinions.config` and pick **Minion Handbook** under More.
+- When a new edition comes out, a message with a link appears once to whoever carries an older one. The link, **Update this book** on the first page and the panel rewrite the book in the same slot and keep the name you gave it. Books in chests or on lecterns stay as they are until you carry them. The very first books have no link: use the message or the panel.
 - Bedrock players on a Geyser server may not be able to click the shortcuts or see the item icons. The index shows page numbers and the recipes use letters for that reason.
 
 ## Minions
@@ -59,7 +60,7 @@ Some minions store more than one resource type. For example, Prismarine can yiel
 
 ### Tree minions
 
-A tree minion grows one small tree of its species on a spot you choose. The spot is 2 blocks from the barrel on the chosen side (north, east, south or west), at the minion's height, with dirt, grass, moss or mud below it and a free 3 × 3 column of air 6 blocks high above it. Click slot 13 in the barrel menu to change the side (North → East → South → West → All positions); a short particle burst marks the new spot, or all four spots for **All positions**. A tree already growing or being cut finishes on its old side first.
+A tree minion grows one small tree of its species on a spot you choose. The spot is 2 blocks from the barrel on the chosen side (north, east, south or west), at the minion's height, with dirt, grass, moss or mud below it and a free 3 × 3 column of air 6 blocks high above it. Click slot 23 in the barrel menu to change the side (North → East → South → West → All positions); a short particle burst marks the new spot, or all four spots for **All positions**. A tree already growing or being cut finishes on its old side first.
 
 With **All positions**, each of the four spots keeps its own tree and the spots take turns, one action each, in button order. A spot that is blocked, unloaded or without soil is skipped and the minion works another spot in the same action. Neighbouring spots share one corner leaf, so two trees on neighbouring sides cannot stand at the same time: the second one waits as a sapling until the first is cut. This mode does not make the minion faster; it spreads the same actions over more spots. Switching back to one side lets the other trees finish first; no tree, log or sapling display is lost.
 
@@ -131,11 +132,11 @@ All controls fit on one shared 27-slot barrel page (slots are numbered 0–26, l
 
 ```text
 ┌─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┬─────┐
-│ ST1 │ ST2 │     │ PLAN│ HEAD│ ON  │     │ IT1 │ ALL │
+│ ST1 │ ST2 │     │     │ HEAD│     │     │ IT1 │ ALL │
 ├─────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┤
-│ FL1 │ FL2 │     │ LOOK│ SIDE│     │     │ IT2 │ MORE│
+│ FL1 │ FL2 │     │ MOVE│ PLAN│ BONU│     │ IT2 │ MORE│
 ├─────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┤
-│ UP1 │ UP2 │     │     │ EXT │     │     │ IT3 │ PICK│
+│ UP1 │ UP2 │     │ LOOK│ EXT │ SIDE│     │ IT3 │ PICK│
 └─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┘
 ```
 
@@ -143,20 +144,34 @@ All controls fit on one shared 27-slot barrel page (slots are numbered 0–26, l
 |:--|:--|:--|
 | 0–1 | Storage upgrades | Insert, replace or remove capacity upgrades. A green pane is empty, iron bars are locked, a glint means equipped. |
 | 2, 11, 20 and 6, 15, 24 | Separators | Split the menu into upgrades, minion and products. With Pantry installed, slot 20 is its edit button. |
-| 3 | Holographic plan | Shows the work area with particles. |
-| 4 | Minion head | Shows action time and storage with their base and upgrade parts, the total produced and the items per hour, work area, level and XP. Click to switch to the placement help. |
-| 5 | On/Off | Lime dye: on. Red dye: off. Off stops production, growth, chest export and work effects; the menu, collecting and pickup keep working. |
-| 7, 16, 25 | Products | Three resource types and their stored amounts. Click to take up to a stack. Pantry can pin which product each one shows. |
-| 8 | Collect all | Shows storage use and collects as many resources as fit in your inventory. |
+| 4 | Minion head | Shows the state, the placement help and, below it, action time and storage with their base and upgrade parts, the total produced and the items per hour, work area, level and XP. Click to turn the minion on or off. Off stops production, growth, chest export and work effects; the menu, collecting and pickup keep working. |
+| 7, 16, 25 | Products | Three resource types and their stored amounts. Click takes up to a stack, right-click takes half of that, Shift-click takes all of the product. Pantry can pin which product each one shows. |
+| 8 | Collect all | Shows storage use and collects as many resources as fit in your inventory. Right-click takes one stack of each product. |
 | 9–10 | Fuel | Speed upgrades; both bonuses apply, up to an 80% reduction. |
-| 12 | Appearance | Place a dye, a head, helmet or carved pumpkin, or a tool to change how the minion looks. Click to go back to the default look. |
-| 13 | Planting side or mob XP | Tree minions: shows and rotates the tree side and the state of each tree. Mob minions: stored XP; click to take all of it. |
-| 17 | More items | Only with more than three types: lists the rest; each click takes the first of them. |
+| 12 | Move minion | Takes the minion to another place with everything it has. While it is being moved, click for 30 more seconds or right-click to cancel. See [Moving a minion](#moving-a-minion). |
+| 13 | Holographic plan | Shows the work area with particles. While it runs, right-click hides it. |
+| 14 | Bonuses | With a milestone prize waiting, one click receives it. With a level choice waiting: click marks the next option, right-click chooses it, and the same slot asks for confirmation. Otherwise it lists the bonuses of the minion and the next milestone. |
+| 17 | More items | Only with more than three types. Click moves the » mark down the list; right-click takes a stack of the marked item, Shift-click takes all of it. |
 | 18–19 | Upgrades | Accept minion upgrade items. Click an installed upgrade to get it back. |
+| 21 | Appearance | Place a dye, a head, helmet or carved pumpkin, a tool or a renamed name tag to change how the minion looks. Click cycles between clothes, head, hand and name; right-click resets the marked one; Shift-click resets all. Anything that is not the default is named in green. |
 | 22 | Chest export | Toggle automatic transfer to the container directly below the minion barrel. |
-| 26 | Pick up minion | Removes the minion and returns its contents and equipped upgrades. |
+| 23 | Planting side or mob XP | Tree minions: click cycles the listed sides, right-click goes back. Mob minions: stored XP; click takes all, right-click takes half. |
+| 26 | Pick up minion | The first click asks for confirmation. Click again to remove the minion and get its contents and equipped upgrades back; right-click, any other button or closing the barrel cancels. |
+
+Buttons with a right-click action show a stack of 3; without one they show a single item. Every click acts at once; only Pick Up Minion and level bonuses ask for a second one.
 
 If your inventory or the receiving container is full, untransferred resources remain in the minion's storage. Decorative icons are interface elements, not stored resources.
+
+### Moving a minion
+
+Click **Move Minion**, close the barrel, look at the new place and press **Shift** (sneak). You have 30 seconds, and the place can be up to 20 blocks from the current one, in the same dimension.
+
+- An outline that only you see shows where the barrel goes: green is fine, red is refused, and the text above the hotbar says why.
+- The barrel takes the free space in front of the block you look at. For a farm or a tree, look into a hole in the soil. For the Fisher, look at the water.
+- The barrel and the minion need free space, and no other minion may be within 3 blocks.
+- The minion keeps its stock, upgrades, level, XP, name, looks and pins. It stops working until you finish or cancel.
+- A growing tree stays behind: its logs and leaves remain in the world. Mobs disappear and spawn again at the new place.
+- Press Shift on its own place, right-click the button or wait to cancel. Shift does not count while you fly.
 
 ### Export destinations
 
@@ -168,24 +183,26 @@ Chest, trapped chest, copper chests, double chests, barrel and shulker boxes. In
 
 ### Mob XP
 
-Mob minions store the vanilla XP of each mob: all of it when you land the killing blow, half when the minion does. Click the bottle in slot 13 to take it. A minion holds up to 1,395 points (levels 0 to 30) and keeps working when full. The points go straight to you, so they do not repair Mending items. Stored XP stays with the minion when picked up.
+Mob minions store the vanilla XP of each mob: all of it when you land the killing blow, half when the minion does. Click the bottle in slot 23 to take it, or right-click to take half. A minion holds up to 1,395 points (levels 0 to 30) and keeps working when full. The points go straight to you, so they do not repair Mending items. Stored XP stays with the minion when picked up.
 
 ### Appearance
 
-One dye colors the clothes and is used up. Hats and tools are kept as they are, with names, enchantments and wear, and come back when you replace them or click the slot. Production never changes. The look stays with the minion when picked up.
+One dye colors the clothes and is used up. Hats and tools are kept as they are, with names, enchantments and wear, and come back when you replace them or remove them from the slot. Production never changes. The look stays with the minion when picked up.
+
+The text above a minion can show its name: Off, Type, or Type and level, chosen for the whole world in the Visual page of the settings panel. The default is type and level. A name tag renamed in an anvil and placed in the Appearance slot sets a nickname, shown instead of the type, and is used up. Messages such as **Storage full** appear above the name.
 
 ## Upgrades
 
-A level 1 minion holds **32 items** and the base grows with its level (see below). Each of the two storage slots adds its own capacity; the maximum at level 5 with two shulker box upgrades is **1,024 items**.
+A level 1 minion holds **32 items** and the base grows with its level (see below). Each of the two storage slots adds its own capacity; the maximum at level 5 with two shulker box upgrades is **480 items**.
 
 | Storage item | Added capacity | Capacity with one |
 |:--|--:|--:|
-| Chest | +128 | 192 |
-| Barrel | +128 | 192 |
-| Trapped Chest | +160 | 224 |
-| Hopper | +192 | 256 |
-| Ender Chest | +320 | 384 |
-| Shulker Box | +448 | 512 |
+| Hopper | +32 | 64 |
+| Chest | +48 | 80 |
+| Barrel | +64 | 96 |
+| Trapped Chest | +96 | 128 |
+| Ender Chest | +128 | 160 |
+| Shulker Box | +192 | 224 |
 
 | Fuel item | Action interval reduction |
 |:--|--:|
@@ -202,7 +219,9 @@ Placing a stack in an upgrade slot equips one item and gives the rest back: to y
 
 ## Configuration and testing
 
-**Discard Seeds & Saplings** (Wood, Wheat and Beetroot minions) is crafted from 4 cactus, 2 hoppers, 2 composters and a lava bucket. While installed, seeds are not stored and saplings from the minion's own trees stay on the ground; replanting still works.
+**Discard Seeds & Saplings** (Wood, Wheat and Beetroot minions) is crafted from 4 cactus, 2 hoppers, 2 composters and a lava bucket. While installed, seeds are not stored and saplings from the minion's own trees stay on the ground; replanting still works. It cannot be installed with Fertilizer.
+
+**Fertilizer** (Wheat and Beetroot minions) is crafted from 4 bone blocks, 2 hay bales, 2 composters and a diamond hoe. Every 8 stored seeds become 1 bone meal, up to 16 kept. Every 30 seconds it spends 1 bone meal for each of up to 4 farming minions within 16 blocks, itself included: wheat, carrot, potato, beetroot and sweet berries. Each one gets a growth boost, holds up to 4, and uses one per action on a growing plant, as with bone meal in your hand. Minions that are off, paused or full receive nothing, and nothing is spent when nobody can receive. While installed, chest export leaves the bone meal, and the seeds until the 16 are stored. It cannot be installed with Discard Seeds & Saplings.
 
 **Full Tree Cut** (Wood minions) is crafted from 4 blocks of redstone, 2 sticky pistons, 2 observers and a diamond axe. The minion cuts all logs that fit in one action, then rests for half of the time saved.
 
@@ -220,7 +239,7 @@ Placing a stack in an upgrade slot equips one item and gives the rest back: to y
 
 **Kitchen** (Cow, Sheep, Pig, Chicken, Rabbit and Fisher minions) is crafted from 4 bricks, 2 smokers, 2 campfires and a flint and steel. New beef, mutton, porkchop, chicken, rabbit, cod and salmon are stored cooked. Meat already stored is not changed, and meat that already dropped cooked stays as it is.
 
-**Pantry** (every minion) is crafted from 4 barrels, 2 item frames, 2 comparators and an ender chest. Click an empty product slot to pin a product there; click again for the next one. A pinned product with nothing stored shows 0. To change a slot that holds items, turn on the edit button (slot 20). Products that are not pinned stay reachable through the other slots and **+N**. Pins stay with the minion after reload, pickup and reinstall. Removing the upgrade restores the automatic order. Pins reserve no space and filter nothing.
+**Pantry** (every minion) is crafted from 4 barrels, 2 item frames, 2 comparators and an ender chest. Turn on the edit button (slot 20), then click a product slot to cycle the product pinned there, or right-click for the previous one. Pins only change while editing. A pinned product with nothing stored shows an empty slot with its name. Products that are not pinned stay reachable through the other slots and **+N**. Pins stay with the minion after reload, pickup and reinstall. Removing the upgrade restores the automatic order. Pins reserve no space and filter nothing.
 
 **More Mobs** (mob minions) is crafted from 4 hay bales, 2 golden carrots, 2 golden apples and a name tag. Up to 2 more mobs are alive at once (5, or 7 with Wider Area) and the action time is 15% shorter, about 18% more products. It stacks with Wider Area (about 47% more than a plain 5×5). The first hunt after installing takes a little longer while the area fills.
 
@@ -235,11 +254,11 @@ Working minions have a 1% chance per productive action of a rare event that adds
 | Page | What it does |
 |---|---|
 | Home | A short index: Minions (Status, Minion list, Pause & export), Settings (Visual, Sounds & alerts) and More (Minion Handbook, Links, Help). |
-| Minion Handbook | Gives another copy of the help book, only to you. |
+| Minion Handbook | Gives the help book, or updates the one you carry; only to you. |
 | Status | How many minions are installed, working, paused, full, blocked or failing to export. |
 | Minion list | Every registered minion, five per page, with filters by state and family, **Details** and **Locate**. |
 | Pause & export | Pause or resume all minions, hostile mob minions and chest export; **By family** has one row per family. Every action asks for confirmation first. |
-| Visual | Animations, rotation and text displays (for everyone), particles (only you), and a **Mobs & performance** page with mob details, distance and the Quality, Balanced and Light profiles. |
+| Visual | Animations, rotation, text displays and names (for everyone), particles (only you), and a **Mobs & performance** page with mob details, distance and the Quality, Balanced and Light profiles. |
 | Sounds & alerts | Your own sounds (minion work, mobs, interface, warnings) and hotbar alerts. Discreet mob sounds skip the spawn sound and only play within 6 blocks; volume itself is not changed. |
 | Links | CurseForge, Modrinth, GitHub and bug reports. |
 | Help | How resuming and permissions work. |
@@ -258,24 +277,33 @@ The commands still work: `/function le_minions:minions/admin/give_all` and `/fun
 
 ## Updating a world
 
-Replace the old datapack and run `/reload`. Loaded minions migrate immediately; minions in unloaded chunks migrate when their chunks load. The migration retains stock, equipped upgrades, extraction and seed settings, and production progress. Running `/reload` again is supported.
+Back up the world, replace the old datapack and run `/reload`. Loaded minions migrate immediately; minions in unloaded chunks migrate when their chunks load. The migration retains stock, equipped upgrades, extraction and seed settings, and production progress. Running `/reload` again is supported.
 
-The update of 2026-12-15 also applies the new balance to placed minions once: action times and yields from the tables above, and the new values of equipped storage and fuel upgrades. Stock is kept. If a minion now holds more than its new capacity, it pauses with a full storage until you collect some items.
+Updating from 1.5 or older also applies the current balance to placed minions once: action times and yields from the tables above, and the values of equipped storage and fuel upgrades. Stock is kept. If a minion now holds more than its new capacity, it pauses with a full storage until you collect some items.
+
+Version 1.7 lowers the storage of levels and storage upgrades and raises the XP needed for each level. No minion loses items, levels or upgrades. One that holds more than its new capacity pauses until you collect, and its storage upgrade can only be removed after that.
 
 Check a few existing minions after updating, including one in a chunk that was initially unloaded. Some minions still use the head of another resource as a placeholder.
 
 ## What's new in 1.7
 
 - **Minion Handbook:** an illustrated help book with every recipe, given once to each player.
+- **Level bonuses:** choose one of three bonuses at each level from 2 to 5.
+- **Milestones:** four production goals per minion, each with a prize.
+- **Move Minion:** take a placed minion up to 20 blocks away with everything it has.
+- **Names:** type, level or your own nickname above each minion.
+- **Fertilizer** upgrade: wheat and beetroot minions turn seeds into bone meal for nearby farms.
+- New menu layout, with right-click and Shift-click actions and a confirmation before picking a minion up.
 - New **Fisher** minion: catches fish, junk and treasure from the water around its barrel.
 - Export to double chests, copper chests, barrels and shulker boxes.
 - Total produced and items per hour in the minion head.
 - Mob minions store the XP of their kills; take it from the menu.
 - Dyes, hats and tools change how a minion looks.
 - New upgrades tab: four branches, the recipe of each upgrade, then the upgrade.
+- Rebalanced storage and level XP: see [Updating a world](#updating-a-world).
 - Placed minions from 1.4.3, 1.5 and 1.6 migrate on load and keep their stock, level and upgrades.
 
-See the [changelog](CHANGELOG.md) for the full list.
+See the [release notes](https://github.com/LeoEluf/leMinions/releases) for the full list.
 
 ## License
 
@@ -301,14 +329,42 @@ The "Minion Upgrades" tab has four branches: any minion, mining, farming and tre
 
 ## Minion levels
 
-Minions earn XP when an action adds items to their storage: 1 XP per 10 seconds of base time of its successful actions; preparation (placing, tilling, planting, growing) is counted when the next item is stored. Total XP for levels 2 to 5: 30, 100, 260 and 650. The level multiplier is applied before fuel.
+Minions earn XP when an action adds items to their storage: 1 XP per 10 seconds of base time of its successful actions; preparation (placing, tilling, planting, growing) is counted when the next item is stored. Total XP for levels 2 to 5: 50, 200, 650 and 2,000. The level multiplier is applied before fuel.
 
 | Level | Title | Action time | Base capacity | Opens |
 |--:|:--|--:|--:|:--|
 | 1 | Apprentice | ×1.60 | 32 | 1 storage, 1 fuel, 1 upgrade slot |
-| 2 | Worker | ×1.35 | 48 | 2nd storage slot |
-| 3 | Experienced | ×1.15 | 64 | 2nd fuel slot |
-| 4 | Veteran | ×1.00 | 96 | 2nd upgrade slot |
-| 5 | Master | ×0.85 | 128 | — |
+| 2 | Worker | ×1.35 | 40 | 2nd storage slot |
+| 3 | Experienced | ×1.15 | 48 | 2nd fuel slot |
+| 4 | Veteran | ×1.00 | 64 | 2nd upgrade slot |
+| 5 | Master | ×0.85 | 96 | — |
 
-Picking a minion up keeps its level and XP in the egg. Minions placed (and eggs crafted) before levels existed are level 4.
+### Level bonuses
+
+Each level from 2 to 5 lets you choose one of three bonuses, drawn for that minion. A choice is permanent, and it waits as long as you like: the minion keeps working with **★ Choice waiting** above it.
+
+| Bonus | Levels 2 to 4 | Level 5 |
+|:--|:--|:--|
+| Deep Pockets | +16 storage | +32 storage |
+| Quick Hands | 5% faster | 8% faster |
+| Lucky Find | +50% rare events | +100% rare events |
+| Fast Learner | +25% level XP | not offered |
+| Bonus Yield (not for mobs) | 3% chance of an extra product | 6% |
+| Trophy Hunter (mobs only) | +25% stored mob XP | +50% |
+
+The same bonus can be chosen again at another level and adds up. Bonuses never make an action faster than once per second. Minions that already had levels have one choice waiting for each level from 2 up.
+
+### Milestones
+
+Each minion has four goals for the total it has produced. They depend on the minion: about 10, 40, 120 and 300 hours of basic work. The head in the menu shows the next one.
+
+| Milestone | Cobblestone | Iron | Prize |
+|:--|--:|--:|---|
+| Bronze | 2,000 | 350 | +16 storage |
+| Silver | 8,000 | 1,400 | Rare events add the whole yield instead of half |
+| Gold | 25,000 | 4,000 | +32 storage; chest export moves two stacks at a time |
+| Diamond | 60,000 | 10,000 | +5% chance of an extra product (mob minions: one more mob at once); a frame around the name |
+
+**✦ Prize waiting** appears above the minion until somebody takes the prize in its menu, and it only counts from then on. Minions that already passed a goal have their prizes waiting. Each prize is given once, also after picking the minion up.
+
+Picking a minion up keeps its level, XP and bonuses in the egg. Minions placed (and eggs crafted) before levels existed are level 4.

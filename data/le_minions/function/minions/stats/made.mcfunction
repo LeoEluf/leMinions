@@ -3,6 +3,8 @@
 execute unless score #made leMinions.temp matches 1.. run return 0
 execute store result score #made_total leMinions.temp run data get entity @s data.leMinions.made
 execute store result entity @s data.leMinions.made int 1 run scoreboard players operation #made_total leMinions.temp += #made leMinions.temp
+# Milestones: one comparison per credit. No goal score = nothing left to reach.
+execute if score #made_total leMinions.temp >= @s leMinions.goal run function le_minions:minions/milestones/reached
 # data.leMinions.rate = {from, b:[{m,n}]}: units per game minute (m), last 10 minutes only. It stays with the placed minion.
 execute store result score #rate_min leMinions.temp run time query gametime
 scoreboard players operation #rate_min leMinions.temp /= #1200 leMinions.temp

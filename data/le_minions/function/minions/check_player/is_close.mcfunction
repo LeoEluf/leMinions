@@ -2,6 +2,9 @@
 execute if entity @s[tag=leMinions.new_minion] run return 0
 execute if entity @s[tag=leMinions.ui_ambiguous] positioned ~ ~-1 ~ run return run function le_minions:minions/check_player/changed
 
+# Closing the barrel cancels an open confirmation.
+execute if entity @s[tag=leMinions.confirming] unless block ~ ~-1 ~ minecraft:barrel[open=true] run function le_minions:minions/ui/confirm/clear
+
 # Snapshot the block entity once; the other comparisons use storage.
 data modify storage le_minions:ui current set value []
 data modify storage le_minions:ui current set from block ~ ~-1 ~ Items

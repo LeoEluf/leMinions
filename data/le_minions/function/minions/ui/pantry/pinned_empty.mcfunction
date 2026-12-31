@@ -1,0 +1,3 @@
+# Pinned product with nothing stored, outside edit mode: it looks empty and has no click, so a player who keeps clicking
+# to collect never changes the pin.
+$data modify storage le_minions:ui mask[{Slot:$(slot)b}] set value {Slot:$(slot)b,id:"minecraft:stick",count:1,components:{"minecraft:custom_data":{leMinions:{empty:1b}},"minecraft:item_model":"minecraft:item_frame","minecraft:item_name":{text:"Empty: ",color:"dark_gray",extra:[{translate:"item.minecraft.$(id)",fallback:""},{translate:"block.minecraft.$(id)",fallback:""}]},"minecraft:lore":['§7Nothing to collect yet.','§8✔ Slot pinned to this product']}}

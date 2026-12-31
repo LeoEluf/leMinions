@@ -23,6 +23,9 @@ execute as @e[tag=leMinions.minion,type=marker] at @s run function le_minions:mi
 #holographic plan
 execute as @e[tag=leMinions.holo,type=marker] at @s run function le_minions:minions/holo/loop
 
+#moving mode
+execute as @e[tag=leMinions.moving,type=marker] at @s run function le_minions:minions/move/loop
+
 #display
 execute as @e[tag=leMinions.minion_display,type=text_display,scores={leMinions.timer=1..}] run function le_minions:minions/display/loop
 

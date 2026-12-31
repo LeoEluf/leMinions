@@ -1,5 +1,6 @@
 # Executor: player. #v = setting. World options need permission and are announced; the others are personal.
 execute if score #v leMinions.temp matches 110..119 run return run function le_minions:panel/world
+execute if score #v leMinions.temp matches 128..130 run return run function le_minions:panel/world
 execute if score #v leMinions.temp matches 125..127 run return run function le_minions:panel/profile
 execute if score #v leMinions.temp matches 120 run tag @s remove leMinions.part_off
 execute if score #v leMinions.temp matches 120 run tag @s remove leMinions.part_reduced

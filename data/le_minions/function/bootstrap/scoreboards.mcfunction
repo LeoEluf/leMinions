@@ -27,13 +27,21 @@ scoreboard objectives add leMinions.holo_view dummy
 scoreboard objectives add leMinions.player_id dummy
 scoreboard objectives add leMinions.actor dummy
 scoreboard objectives add leMinions.rate_min dummy
+# Moving mode: ticks left and who is choosing the place (minions/move/).
+scoreboard objectives add leMinions.move dummy
+scoreboard objectives add leMinions.move_by dummy
 
+# Fertilizer upgrade: charges a farming minion holds, and ticks until the next pulse of a minion with the upgrade.
+scoreboard objectives add leMinions.fert dummy
+scoreboard objectives add leMinions.fert_wait dummy
+# Next milestone of the minion, in products (perks/sync).
+scoreboard objectives add leMinions.goal dummy
 #Default score values
 # Minion levels: total XP for levels 2 to 5, and the base ticks worth 1 XP.
-scoreboard players set #xp_2 leMinions.temp 30
-scoreboard players set #xp_3 leMinions.temp 100
-scoreboard players set #xp_4 leMinions.temp 260
-scoreboard players set #xp_5 leMinions.temp 650
+scoreboard players set #xp_2 leMinions.temp 50
+scoreboard players set #xp_3 leMinions.temp 200
+scoreboard players set #xp_4 leMinions.temp 650
+scoreboard players set #xp_5 leMinions.temp 2000
 scoreboard players set #xp_ticks leMinions.temp 200
 # Preparation time waiting for a product is capped at this many base actions (about one full 24-block area).
 scoreboard players set #xp_pending_actions leMinions.temp 30
@@ -45,6 +53,7 @@ scoreboard players set #20 leMinions.temp 20
 scoreboard players set #10 leMinions.temp 10
 scoreboard players set #8 leMinions.temp 8
 scoreboard players set #2 leMinions.temp 2
+scoreboard players set #4 leMinions.temp 4
 # Rare work events: 1 chance in this number per productive action (0 turns them off).
 scoreboard players set #event_chance leMinions.temp 100
 scoreboard players set #-1 leMinions.temp -1
@@ -55,15 +64,21 @@ scoreboard players set #exp_max leMinions.temp 1395
 scoreboard players set #hit_cooldown leMinions.temp 10
 
 # Raise when a release adds a marker migration. Markers whose cached revision differs rerun minions/schema_gate.
-scoreboard players set #schema_rev leMinions.temp 19
+scoreboard players set #schema_rev leMinions.temp 26
 
 execute unless score #peace_epoch leMinions.temp matches -2147483648..2147483647 run scoreboard players set #peace_epoch leMinions.temp 0
+
+# Edition of the Minion Handbook, and the last one each player was checked for (handbook/notice).
+scoreboard objectives add leMinions.book_seen dummy
+function le_minions:handbook/rev
 
 #Config
 execute unless score .events leMinions.config matches -2147483648..2147483647 run scoreboard players set .events leMinions.config 1
 execute unless score .sound leMinions.config matches -2147483648..2147483647 run scoreboard players set .sound leMinions.config 1
 execute unless score .animation leMinions.config matches -2147483648..2147483647 run scoreboard players set .animation leMinions.config 1
 execute unless score .rotation leMinions.config matches -2147483648..2147483647 run scoreboard players set .rotation leMinions.config 1
+# Names above minions: 0 off, 1 type, 2 type and level. On from the start, also in worlds that already have minions.
+execute unless score .nametag leMinions.config matches 0..2 run scoreboard players set .nametag leMinions.config 2
 execute unless score .text_display leMinions.config matches -2147483648..2147483647 run scoreboard players set .text_display leMinions.config 1
 
 # Panel: personal view state, alert queue, locate and per-marker sync.

@@ -10,6 +10,7 @@ execute if score #exp_top leMinions.temp > #exp_gain leMinions.temp run function
 data remove storage le_minions:stats exp_roll
 # From here on in half points.
 execute if entity @a[tag=leMinions.striker] run scoreboard players operation #exp_gain leMinions.temp *= #2 leMinions.temp
+execute if data entity @s data.leMinions.bonus.mob_xp run function le_minions:minions/perks/mob_xp
 execute store result score #exp_bank leMinions.temp run data get entity @s data.leMinions.xp_bank
 execute store result score #exp_rem leMinions.temp run data get entity @s data.leMinions.xp_bank_rem
 scoreboard players operation #exp_bank leMinions.temp *= #2 leMinions.temp

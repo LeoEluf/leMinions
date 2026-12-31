@@ -11,6 +11,9 @@ execute store result storage le_minions:stats varied.count int 1 run scoreboard 
 function le_minions:minions/ui/action/upgrades/update_return_item with storage le_minions:stats varied
 # The compactor also converts the stock already held, which frees room in a full minion.
 execute if data storage le_minions:stats varied.def{id:"compactor"} run function le_minions:minions/upgrades/effects/compactor/run
+function le_minions:minions/work/fert/sync
+# Seeds already held.
+execute if entity @s[tag=leMinions.fertilizer] run function le_minions:minions/upgrades/effects/fertilizer/convert
 function le_minions:minions/work/area/sync
 execute if data entity @s data.leMinions{type:"5"} if data entity @s data.leMinions.hunt{v:2} run function le_minions:minions/work/hunt/retrim
 scoreboard players reset @s leMinions.capacity

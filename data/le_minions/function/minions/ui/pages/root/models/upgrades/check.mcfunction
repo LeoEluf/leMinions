@@ -21,4 +21,4 @@ execute if score #slot_level leMinions.temp matches 4.. unless data entity @s da
 execute if score #slot_level leMinions.temp matches ..3 unless data entity @s data.leMinions.ui.upgrades.20 if data block ~ ~ ~ Items[{Slot:19b}] unless data block ~ ~ ~ Items[{Slot:19b}].components."minecraft:custom_data".leMinions run function le_minions:minions/level/slot/refuse {level:"4"}
 
 # Appearance
-execute if data block ~ ~ ~ Items[{Slot:12b}] unless data block ~ ~ ~ Items[{Slot:12b}].components."minecraft:custom_data".leMinions run function le_minions:minions/look/input
+execute if data block ~ ~ ~ Items[{Slot:21b}] unless data block ~ ~ ~ Items[{Slot:21b}].components."minecraft:custom_data".leMinions run function le_minions:minions/look/input

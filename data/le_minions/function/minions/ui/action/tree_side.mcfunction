@@ -7,8 +7,10 @@ execute if data entity @s data.leMinions.wood{dir:"east"} run scoreboard players
 execute if data entity @s data.leMinions.wood{dir:"south"} run scoreboard players set #tree_side leMinions.temp 2
 execute if data entity @s data.leMinions.wood{dir:"west"} run scoreboard players set #tree_side leMinions.temp 3
 execute if data entity @s data.leMinions.wood{dir:"all"} run scoreboard players set #tree_side leMinions.temp 4
-scoreboard players add #tree_side leMinions.temp 1
-execute if score #tree_side leMinions.temp matches 5.. run scoreboard players set #tree_side leMinions.temp 0
+# One step ahead, or one back with #tree_back 1 (tree_side_back): five options, so 4 ahead = 1 back.
+execute unless score #tree_back leMinions.temp matches 1 run scoreboard players add #tree_side leMinions.temp 1
+execute if score #tree_back leMinions.temp matches 1 run scoreboard players add #tree_side leMinions.temp 4
+execute if score #tree_side leMinions.temp matches 5.. run scoreboard players remove #tree_side leMinions.temp 5
 
 execute if score #tree_side leMinions.temp matches 0 run data modify entity @s data.leMinions.wood.dir set value "north"
 execute if score #tree_side leMinions.temp matches 1 run data modify entity @s data.leMinions.wood.dir set value "east"

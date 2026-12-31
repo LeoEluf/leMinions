@@ -1,5 +1,5 @@
-# Executor: minion marker, positioned at the barrel. Takes one unit of the stack in slot 12 and redraws the minion.
-data modify storage le_minions:stats look.take set value {pos:12}
+# Executor: minion marker, positioned at the barrel. Takes one unit of the stack in slot 21 and redraws the minion.
+data modify storage le_minions:stats look.take set value {pos:21}
 data modify storage le_minions:stats look.take.count set from storage le_minions:stats look.stack.count
 function le_minions:minions/ui/action/upgrades/update_return_item with storage le_minions:stats look.take
 data remove storage le_minions:stats look

@@ -3,6 +3,7 @@
 execute unless data entity @s data.leMinions.level run return 0
 execute store result score #xp_rem leMinions.temp run data get entity @s data.leMinions.xp_rem
 execute store result score #xp_base leMinions.temp run data get entity @s data.leMinions.stats.time_action
+execute if data entity @s data.leMinions.bonus.xp run function le_minions:minions/perks/xp
 scoreboard players operation #xp_rem leMinions.temp += #xp_base leMinions.temp
 scoreboard players operation #xp_gain leMinions.temp = #xp_rem leMinions.temp
 scoreboard players operation #xp_gain leMinions.temp /= #xp_ticks leMinions.temp

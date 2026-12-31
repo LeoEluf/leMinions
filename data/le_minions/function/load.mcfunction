@@ -4,6 +4,8 @@ function le_minions:bootstrap/catalog/upgrades
 function le_minions:bootstrap/catalog/varied_upgrades
 function le_minions:bootstrap/catalog/pantry
 function le_minions:bootstrap/catalog/areas
+function le_minions:bootstrap/catalog/perks
+function le_minions:bootstrap/catalog/milestones
 function le_minions:bootstrap/catalog/routine
 function le_minions:bootstrap/catalog/looks
 function le_minions:bootstrap/catalog/type_1

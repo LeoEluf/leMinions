@@ -4,5 +4,7 @@ tag @s remove leMinions.warned
 scoreboard players operation @a[tag=this_player,limit=1] leMinions.holo_view = @s leMinions.id
 scoreboard players set @s leMinions.holo 160
 tag @s add leMinions.holo
+# The button gains or loses its right click.
+tag @s add leMinions.ui_dirty
 function le_minions:minions/holo/sound/start
 function le_minions:minions/holo/pulse

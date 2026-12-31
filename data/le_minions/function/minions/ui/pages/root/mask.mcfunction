@@ -33,19 +33,25 @@ execute store result storage le_minions:ui head.time_action float 0.1 run scoreb
 data modify storage le_minions:ui head.time_action_txt set string storage le_minions:ui head.time_action 0 -1
 function le_minions:minions/ui/pages/root/models/minion_head/init with storage le_minions:ui head
 
-#Holographic plan (slot 3)
-data modify storage le_minions:ui mask[{Slot:3b}] set value {Slot:3b,id:"minecraft:stick",components:{"minecraft:custom_data":{leMinions:{cmd:"execute positioned ~ ~1 ~ run function le_minions:minions/ui/action/holo_plan"}},"minecraft:item_model":"minecraft:spyglass","minecraft:item_name":"§b◎ Holographic Plan","minecraft:lore":["§7Shows the work area for §f8s§7."," ","§a■ Green §7ready to work","§c■ Red §7no soil, support or water","§e■ Yellow §7something in the way"," ","§8Only you see the particles."," ","§e▶ §7Click: show area"]}}
+#Move the minion (slot 12)
+function le_minions:minions/ui/pages/root/models/move/button
 
-#Power (slot 5): ON/OFF button with the status lines
-function le_minions:minions/ui/pages/root/models/power/button
+#Holographic plan (slot 13).
+data modify storage le_minions:ui mask[{Slot:13b}] set value {Slot:13b,id:"minecraft:stick",count:1,components:{"minecraft:custom_data":{leMinions:{cmd:"execute positioned ~ ~1 ~ run function le_minions:minions/ui/action/holo_plan"}},"minecraft:item_model":"minecraft:spyglass","minecraft:item_name":"§b◎ Holographic Plan","minecraft:lore":["§7Shows the work area for §f8s§7."," ","§a■ Green §7ready to work","§c■ Red §7no soil, support or water","§e■ Yellow §7something in the way"," ","§8Only you see the particles."," ","§e▶ §7Click: show the area"]}}
+execute if entity @s[tag=leMinions.holo] run data modify storage le_minions:ui mask[{Slot:13b}].count set value 3
+execute if entity @s[tag=leMinions.holo] run data modify storage le_minions:ui mask[{Slot:13b}].components."minecraft:custom_data".leMinions.rcmd set value "execute positioned ~ ~1 ~ run function le_minions:minions/ui/action/holo_stop"
+execute if entity @s[tag=leMinions.holo] run data modify storage le_minions:ui mask[{Slot:13b}].components."minecraft:lore" append value "§e▶ §7Right-click: hide it"
 
-#Planting side (wood minions only; slot 22 is a filler icon for the other types)
+#Level choices and bonuses (slot 14)
+function le_minions:minions/ui/pages/root/models/perks/button
+
+#Planting side (slot 23, wood minions only; a filler icon for the other types)
 execute if data entity @s data.leMinions{type:"4"} run function le_minions:minions/ui/pages/root/models/tree/side
 
-#Stored mob experience (slot 13, mob minions only)
+#Stored mob experience (slot 23, mob minions only)
 execute if data entity @s data.leMinions{type:"5"} run function le_minions:minions/ui/pages/root/models/mob_exp/button
 
-#Appearance (slot 12)
+#Appearance (slot 21)
 function le_minions:minions/ui/pages/root/models/look/button
 
 #Items Display (2x3 block: slots 6,7 / 15,16 / 24,25)
@@ -69,7 +75,11 @@ execute if score #summary_used leMinions.temp matches ..0 run data modify storag
 execute if score #summary_used leMinions.temp matches 1.. if score #summary_free leMinions.temp matches 0 run data modify storage le_minions:ui stock_summary merge value {model:"lime_bundle",title:"§a§l⬇ Collect All",state:"§a✔ Storage full",action:"§e▶ §7Click: collect all"}
 function le_minions:minions/ui/pages/root/models/storage_management/summary with storage le_minions:ui stock_summary
 function le_minions:minions/ui/pages/root/models/storage_management/progress
+# Nothing to collect: no second action, so a single unit.
+execute if score #summary_used leMinions.temp matches ..0 run data modify storage le_minions:ui mask[{Slot:8b}].count set value 1
+execute if score #summary_used leMinions.temp matches ..0 run data remove storage le_minions:ui mask[{Slot:8b}].components."minecraft:custom_data".leMinions.rcmd
+execute if score #summary_used leMinions.temp matches 1.. run data modify storage le_minions:ui mask[{Slot:8b}].components."minecraft:lore" append value '§e▶ §7Right-click: one stack of each'
 data remove storage le_minions:ui stock_summary
 
 #Remove Minion
-data modify storage le_minions:ui mask[{Slot:26b}] set value {Slot:26b,id:"stick",components:{"minecraft:custom_data":{leMinions:{cmd:"execute positioned ~ ~1 ~ run function le_minions:minions/ui/action/remove/start"}},"item_model":"barrier","minecraft:item_name":"§c✖ Pick Up Minion","minecraft:lore":["§7You get back everything."," ","§e▶ §7Click: pick up"]}}
+function le_minions:minions/ui/pages/root/models/pickup/button

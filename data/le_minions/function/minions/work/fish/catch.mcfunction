@@ -27,6 +27,10 @@ data modify storage le_minions:stats loot_queue set from storage le_minions:stat
 function le_minions:minions/work/hunt/loot/deposit
 function le_minions:minions/level/xp
 function le_minions:minions/work/hunt/loot/event with storage le_minions:stats loot_event
+# Bonus: chance of one more of the same catch.
+execute if data entity @s data.leMinions.bonus.yield run data modify storage le_minions:stats perk_in set value {}
+execute if data entity @s data.leMinions.bonus.yield run data modify storage le_minions:stats perk_in.id set string storage le_minions:stats loot_all[0].id 10
+execute if data entity @s data.leMinions.bonus.yield run function le_minions:minions/perks/yield
 execute store result score #made leMinions.temp run data get entity @s data.leMinions.item_count
 scoreboard players operation #made leMinions.temp -= #made_from leMinions.temp
 function le_minions:minions/stats/made

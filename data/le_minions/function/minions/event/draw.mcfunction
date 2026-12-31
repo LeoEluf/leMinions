@@ -3,7 +3,8 @@ scoreboard players set #event_roll leMinions.temp 1
 $execute if score #event_max leMinions.temp matches 2.. store result score #event_roll leMinions.temp run random value 1..$(chance)
 execute unless score #event_roll leMinions.temp matches 1 run return 0
 
-scoreboard players operation #event_bonus leMinions.temp /= #2 leMinions.temp
+# Silver milestone: the whole yield instead of half.
+execute unless data entity @s data.leMinions.bonus.rare run scoreboard players operation #event_bonus leMinions.temp /= #2 leMinions.temp
 execute if score #event_bonus leMinions.temp matches ..0 run scoreboard players set #event_bonus leMinions.temp 1
 execute store result score #event_free leMinions.temp run data get entity @s data.leMinions.max_storage 1
 execute store result score #stock_used leMinions.temp run data get entity @s data.leMinions.item_count 1

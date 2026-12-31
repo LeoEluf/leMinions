@@ -25,6 +25,9 @@ execute if block ~ ~-3 ~ hopper positioned ~ ~-3 ~ run function le_minions:minio
 execute if score #nearby leMinions.temp matches 1 run function le_minions:minions/check_player/is_close
 execute if score #nearby leMinions.temp matches 0 run function le_minions:minions/check_player/background
 execute unless entity @s[tag=leMinions.working] run return 0
+# Being moved (minions/move/): only the menu keeps going.
+execute if entity @s[tag=leMinions.moving] if score #nearby leMinions.temp matches 1 if entity @s[tag=leMinions.ui_dirty] positioned ~ ~-1 ~ run function le_minions:minions/ui/refresh
+execute if entity @s[tag=leMinions.moving] run return 0
 
 execute if entity @s[tag=leMinions.minion_setup] run function le_minions:minions/while_setup
 
@@ -40,6 +43,8 @@ execute if entity @s[tag=!leMinions.power_off] if score @s leMinions.capacity ma
 # Each exporting minion uses its own maintenance phase, so exports spread across eight ticks.
 execute if entity @s[tag=leMinions.export,tag=!leMinions.power_off] unless score .export_pause leMinions.config matches 1 if score @s leMinions.maintenance = #maintenance leMinions.temp positioned ~ ~-2 ~ run function le_minions:minions/storage/export/start
 
+# Fertilizer upgrade: gives charges to the farming minions around it.
+execute if score @s leMinions.maintenance = #maintenance leMinions.temp if entity @s[tag=leMinions.fertilizer,tag=!leMinions.power_off] run function le_minions:minions/upgrades/effects/fertilizer/pulse
 # Rebuild the menu only while a player can reach it; the dirty tag waits otherwise.
 execute if score #nearby leMinions.temp matches 1 unless score @s leMinions.rate_min = #minute leMinions.temp run function le_minions:minions/stats/minute
 execute if score #nearby leMinions.temp matches 1 if entity @s[tag=leMinions.ui_dirty] positioned ~ ~-1 ~ run function le_minions:minions/ui/refresh

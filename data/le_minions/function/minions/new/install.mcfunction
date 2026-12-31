@@ -17,9 +17,6 @@ summon marker ~ ~ ~ {Tags:["leMinions.minion","leMinions.working","leMinions.new
 scoreboard players add .global leMinions.id 1
 scoreboard players operation @e[tag=leMinions.new_minion,limit=3,sort=nearest] leMinions.id = .global leMinions.id
 
-#text
-execute as @e[tag=leMinions.new_minion,limit=1,sort=nearest,type=marker] at @s run function le_minions:minions/display/time {text: "§a✔ Ready to work", time: "100"}
-
 #marker data
 data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions merge from entity @s data
 
@@ -27,7 +24,7 @@ execute if data entity @s data{type:"1"} run data modify entity @e[tag=leMinions
 execute if data entity @s data{type:"2"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value -1
 execute if data entity @s data{type:"3"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value 0
 execute if data entity @s data{type:"6"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value -1
-# Wood minions start with the north planting side; the menu button in slot 13 changes it.
+# Wood minions start with the north planting side; the menu button in slot 23 changes it.
 execute if data entity @s data{type:"4"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.wood set value {dir:"north"}
 
 # Mob minions: the tag lets the tick find them without reading NBT.
@@ -60,6 +57,9 @@ data remove storage le_minions:stats temp
 execute as @e[tag=leMinions.new_minion,limit=1,type=marker] at @s if data entity @s data.leMinions.look run function le_minions:minions/look/apply
 # The hourly rate starts now; the total produced came with the egg.
 execute as @e[tag=leMinions.new_minion,limit=1,type=marker] run function le_minions:minions/stats/rate_start
+
+#text: the name needs the stats, the level and the look
+execute as @e[tag=leMinions.new_minion,limit=1,sort=nearest,type=marker] at @s run function le_minions:minions/display/time {text: "§a✔ Ready to work", time: "100"}
 
 #start menu
 execute as @e[tag=leMinions.new_minion,limit=1,sort=nearest,type=marker] at @s run function le_minions:minions/ui/pages/root/open
