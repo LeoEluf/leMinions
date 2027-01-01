@@ -3,7 +3,7 @@ data modify storage le_minions:stats chat.prefix set value [{"color":"#9FE2BF","
 
 data modify storage le_minions:stats dp_version.version set value 1.7
 data modify storage le_minions:stats dp_version.text set value "1.7"
-tellraw @a [{"nbt":"chat.prefix", "storage": "le_minions:stats","interpret": true}," §b>§r Currently running on version ",{"nbt":"dp_version.text", "storage": "le_minions:stats","color": "aqua", interpret: true}," (Java 26.4)!"]
+tellraw @a [{"nbt":"chat.prefix", "storage": "le_minions:stats","interpret": true}," §b>§r Currently running on version ",{"nbt":"dp_version.text", "storage": "le_minions:stats","color": "aqua", interpret: true}," (Java 26.4.x)!"]
 
 #links
 tellraw @a [{"nbt":"chat.prefix", "storage": "le_minions:stats","interpret": true}," §b>§r Access ", {"text":"§b§ncurseforge.com/minecraft/data-packs/leminions","click_event":{"action":"open_url","url":"https://www.curseforge.com/minecraft/data-packs/leminions"},"hover_event":{"action":"show_text","value":["§eClick to open"]}}, " for more information!"]

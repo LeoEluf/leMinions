@@ -7,7 +7,7 @@
 **Little helpers that produce and collect resources in your Minecraft world.**
 
 [![Version](https://img.shields.io/badge/version-1.7-57c7b6)](https://github.com/LeoEluf/leMinions)
-![Minecraft Java](https://img.shields.io/badge/Minecraft_Java-26.4-5f9d46)
+![Minecraft Java](https://img.shields.io/badge/Minecraft_Java-26.4_%7C_26.4.1-5f9d46)
 ![Minions](https://img.shields.io/badge/minions-69-7f67d5)
 [![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 
@@ -17,7 +17,7 @@
 
 Inspired by Hypixel SkyBlock, LeMinions adds craftable helpers for mining, gathering, farming, trees, mobs and fishing. Place one on a barrel, prepare its work area, then manage production from the barrel's 27-slot interface.
 
-> **Version 1.7 targets Minecraft Java 26.4.** The datapack includes recipes and advancements for all 69 minions.
+> **Version 1.7 supports Minecraft Java 26.4 and 26.4.1.** The datapack includes recipes and advancements for all 69 minions.
 
 ## Installation
 
